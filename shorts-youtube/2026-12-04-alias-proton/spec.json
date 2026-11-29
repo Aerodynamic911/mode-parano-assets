@@ -1,0 +1,70 @@
+{
+ "slug": "alias-proton",
+ "musique": "Liftoff",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "E-MAIL",
+   "lignes": [
+    "Arrête de donner",
+    "ta *vraie* adresse e-mail"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "lignes": [
+    "Chaque inscription",
+    "la *diffuse* un peu plus"
+   ],
+   "sous": [
+    "Fuite, revente, spam."
+   ]
+  },
+  {
+   "duree": 4.0,
+   "num": 1,
+   "lignes": [
+    "Crée un",
+    "*alias*"
+   ],
+   "sous": [
+    "Une adresse jetable qui redirige",
+    "vers ta vraie boîte."
+   ]
+  },
+  {
+   "duree": 4.0,
+   "num": 2,
+   "lignes": [
+    "Un alias",
+    "*par site*"
+   ],
+   "sous": [
+    "Si le spam arrive,",
+    "tu sais qui a laissé fuiter."
+   ]
+  },
+  {
+   "duree": 4.0,
+   "num": 3,
+   "lignes": [
+    "Supprime-le",
+    "*en 1 clic*"
+   ],
+   "sous": [
+    "Ta vraie adresse reste cachée."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Commente",
+    "*PROTON*"
+   ],
+   "sous": [
+    "Je t'envoie l'offre en message.",
+    "Partenariat avec Proton."
+   ]
+  }
+ ]
+}
