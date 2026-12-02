@@ -1,0 +1,60 @@
+{
+ "slug": "nouveau-numero-meme-arnaque",
+ "musique": "Apogee",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "ARNAQUE",
+   "lignes": [
+    "« Coucou, c'est mon",
+    "*nouveau numéro* »"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Ne réponds *pas*",
+    "tout de suite"
+   ],
+   "sous": [
+    "Ou pose une question dont",
+    "lui seul connaît la réponse."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Appelle sur son",
+    "numéro *habituel*"
+   ],
+   "sous": [
+    "Pas sur le nouveau."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "N'envoie *jamais* d'argent",
+    "avant d'être sûr"
+   ],
+   "sous": [
+    "Identifie la personne",
+    "d'abord."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "On t'a déjà fait",
+    "ce *coup-là* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

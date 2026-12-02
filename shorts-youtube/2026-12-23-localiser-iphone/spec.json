@@ -1,0 +1,58 @@
+{
+ "slug": "localiser-iphone",
+ "musique": "Friction",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "REGLAGE 30 S",
+   "lignes": [
+    "Téléphone perdu ?",
+    "*Localiser* d'abord"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Ouvre les",
+    "*Réglages*"
+   ],
+   "sous": [
+    "Touche ton nom, en haut."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Va dans",
+    "*« Localiser »*"
+   ],
+   "sous": [
+    "Puis « Localiser mon iPhone »."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Active-le",
+    "*ce soir*"
+   ],
+   "sous": [
+    "Tu pourras le retrouver",
+    "ou l'effacer à distance."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Tu l'as *activé* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

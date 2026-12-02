@@ -1,0 +1,61 @@
+{
+ "slug": "qui-lit-tes-mails",
+ "musique": "Overload",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "E-MAILS",
+   "lignes": [
+    "Qui peut *lire*",
+    "tes e-mails ?"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Pas de secrets",
+    "dans un *e-mail*"
+   ],
+   "sous": [
+    "Ni mot de passe,",
+    "ni photo de papiers."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Active la",
+    "*double* authentification"
+   ],
+   "sous": [
+    "Sur ta boîte mail",
+    "en priorité."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Moi, j'utilise",
+    "*Proton Mail*"
+   ],
+   "sous": [
+    "Pour mes e-mails."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Qu'as-tu déjà envoyé",
+    "par *e-mail* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio",
+    "Partenariat avec Proton"
+   ]
+  }
+ ]
+}

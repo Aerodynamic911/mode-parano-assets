@@ -1,0 +1,61 @@
+{
+ "slug": "meme-mot-de-passe",
+ "musique": "Overload",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "COMPTE PIRATE",
+   "lignes": [
+    "Même mot de passe",
+    "partout = *danger*"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Un compte tombe,",
+    "*tous* tombent"
+   ],
+   "sous": [
+    "Un pirate teste le même",
+    "mot de passe ailleurs."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Un mot de passe",
+    "*par compte*"
+   ],
+   "sous": [
+    "Long et unique, comme",
+    "le conseille la CNIL."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Moi, j'utilise",
+    "*Proton Pass*"
+   ],
+   "sous": [
+    "Pour ne pas les retenir."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Combien de comptes",
+    "partagent le *même* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio",
+    "Partenariat avec Proton"
+   ]
+  }
+ ]
+}

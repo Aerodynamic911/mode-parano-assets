@@ -1,0 +1,60 @@
+{
+ "slug": "photos-famille-cloud",
+ "musique": "Liftoff",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "PHOTOS",
+   "lignes": [
+    "Tes photos de famille",
+    "dans le *cloud* ?"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Protège ton compte",
+    "avec la *double* authentification"
+   ],
+   "sous": [
+    "Qui a le compte a les photos."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Garde une *copie*",
+    "ailleurs"
+   ],
+   "sous": [
+    "Un disque externe,",
+    "par exemple."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Moi, j'utilise",
+    "*Proton Drive*"
+   ],
+   "sous": [
+    "Pour mes fichiers."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Où sont tes photos",
+    "de *famille* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio",
+    "Partenariat avec Proton"
+   ]
+  }
+ ]
+}

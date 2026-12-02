@@ -1,0 +1,58 @@
+{
+ "slug": "whatsapp-groupes",
+ "musique": "Flow",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "REGLAGE 30 S",
+   "lignes": [
+    "Ajouté à un groupe",
+    "*d'inconnus* ?"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Ouvre *Paramètres*",
+    "dans WhatsApp"
+   ],
+   "sous": [
+    "Puis « Confidentialité »."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Touche",
+    "*« Groupes »*"
+   ],
+   "sous": [
+    "Qui peut t'ajouter."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Choisis",
+    "*« Mes contacts »*"
+   ],
+   "sous": [
+    "Fini les groupes d'arnaque."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Tu t'es déjà fait",
+    "*ajouter* sans accord ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

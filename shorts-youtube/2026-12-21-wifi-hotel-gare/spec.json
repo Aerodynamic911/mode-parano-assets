@@ -1,0 +1,61 @@
+{
+ "slug": "wifi-hotel-gare",
+ "musique": "Eclipse",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "WI-FI PUBLIC",
+   "lignes": [
+    "Wi-Fi de l'hôtel",
+    "ou de la *gare* ?"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Pas de banque",
+    "sur ce *réseau*"
+   ],
+   "sous": [
+    "Passe en 4G ou 5G",
+    "pour l'essentiel."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Vérifie le *nom*",
+    "du réseau"
+   ],
+   "sous": [
+    "Demande-le à l'accueil.",
+    "Un faux réseau existe."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Moi, j'utilise",
+    "*Proton VPN*"
+   ],
+   "sous": [
+    "Quand je n'ai pas le choix."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Tu te connectes à",
+    "n'importe quel *Wi-Fi* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio",
+    "Partenariat avec Proton"
+   ]
+  }
+ ]
+}

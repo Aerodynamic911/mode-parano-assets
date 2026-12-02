@@ -1,0 +1,60 @@
+{
+ "slug": "arnaque-vinted",
+ "musique": "Eclipse",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "ARNAQUE VINTED",
+   "lignes": [
+    "Il te propose de",
+    "*quitter* Vinted ?"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Reste *sur* la",
+    "plateforme"
+   ],
+   "sous": [
+    "Messages et paiement",
+    "dans l'appli."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Ne paie *jamais*",
+    "une société de livraison"
+   ],
+   "sous": [
+    "Ce n'est pas un service",
+    "financier."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Un lien ou un délai",
+    "qui *presse* ?"
+   ],
+   "sous": [
+    "N'ouvre rien : signale-le."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "On t'a déjà proposé",
+    "de *quitter* l'appli ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "whatsapp-deux-etapes",
+ "musique": "Apogee",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "REGLAGE 30 S",
+   "lignes": [
+    "WhatsApp : un réglage",
+    "contre le *piratage*"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Ouvre *Paramètres*",
+    "dans WhatsApp"
+   ],
+   "sous": [
+    "Puis « Compte »."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Touche « Vérification",
+    "en *deux étapes* »"
+   ],
+   "sous": [
+    "Active-la."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Choisis un code",
+    "à *six chiffres*"
+   ],
+   "sous": [
+    "Il sera demandé si on tente",
+    "de reprendre ton compte."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Ton WhatsApp est-il",
+    "*verrouillé* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

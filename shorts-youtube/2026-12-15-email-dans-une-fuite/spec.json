@@ -1,0 +1,61 @@
+{
+ "slug": "email-dans-une-fuite",
+ "musique": "Liftoff",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "FUITE DE DONNEES",
+   "lignes": [
+    "Ton e-mail est",
+    "dans une *fuite* ?"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Change le mot de passe",
+    "du compte *touché*"
+   ],
+   "sous": [
+    "Et partout où tu l'as",
+    "réutilisé."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Active la",
+    "*double* authentification"
+   ],
+   "sous": [
+    "Un code en plus,",
+    "même si le mot de passe fuit."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Moi, j'utilise des",
+    "*alias* Proton Pass"
+   ],
+   "sous": [
+    "Une adresse par site."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Ton e-mail est-il",
+    "déjà *tombé* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio",
+    "Partenariat avec Proton"
+   ]
+  }
+ ]
+}

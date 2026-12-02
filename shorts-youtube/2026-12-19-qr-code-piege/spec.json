@@ -1,0 +1,61 @@
+{
+ "slug": "qr-code-piege",
+ "musique": "Apogee",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "ARNAQUE",
+   "lignes": [
+    "Ce *QR code*",
+    "est-il fiable ?"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Regarde s'il y a",
+    "un *autocollant*"
+   ],
+   "sous": [
+    "Un QR code collé par-dessus",
+    "un autre : mauvais signe."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Vérifie l'adresse",
+    "*affichée*"
+   ],
+   "sous": [
+    "Elle doit correspondre",
+    "au site attendu."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Faux avis de passage ?",
+    "*Ne scanne pas*"
+   ],
+   "sous": [
+    "Vérifie d'abord le suivi",
+    "du colis."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Tu scannes sans",
+    "*réfléchir* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

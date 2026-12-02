@@ -1,0 +1,61 @@
+{
+ "slug": "faux-conseiller-bancaire",
+ "musique": "Friction",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "ARNAQUE",
+   "lignes": [
+    "Ton « conseiller »",
+    "t'appelle : *raccroche*"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Ne donne *jamais*",
+    "un code reçu"
+   ],
+   "sous": [
+    "Ni mot de passe,",
+    "ni code par SMS."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Ne valide rien",
+    "que tu n'as *pas lancé*"
+   ],
+   "sous": [
+    "Même si on te dit",
+    "que c'est urgent."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Contacte ta banque",
+    "*toi-même*"
+   ],
+   "sous": [
+    "Par ses moyens habituels,",
+    "pas par le numéro de l'appel."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Tu as déjà reçu",
+    "cet *appel* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

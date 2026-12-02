@@ -1,0 +1,59 @@
+{
+ "slug": "mises-a-jour-auto",
+ "musique": "Flow",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "REGLAGE 30 S",
+   "lignes": [
+    "Un réglage, ce soir :",
+    "les *mises à jour*"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Ouvre les",
+    "*Réglages*"
+   ],
+   "sous": [
+    "Puis « Général »."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Touche « Mise à jour",
+    "logicielle »"
+   ],
+   "sous": [
+    "Puis « Mises à jour automatiques »."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Active-les,",
+    "*c'est fini*"
+   ],
+   "sous": [
+    "Les noms des menus peuvent varier",
+    "selon ta version."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Tu les as déjà",
+    "*activées* ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}

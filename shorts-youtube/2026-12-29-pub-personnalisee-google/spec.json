@@ -1,0 +1,59 @@
+{
+ "slug": "pub-personnalisee-google",
+ "musique": "Flow",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "REGLAGE 30 S",
+   "lignes": [
+    "Coupe la pub",
+    "*personnalisée* Google"
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 1,
+   "lignes": [
+    "Va sur",
+    "*myaccount.google.com*"
+   ],
+   "sous": [
+    "Connecte-toi à ton compte."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 2,
+   "lignes": [
+    "Cherche le centre de",
+    "préférences des *annonces*"
+   ],
+   "sous": [
+    "Les noms des menus peuvent",
+    "varier selon ta version."
+   ]
+  },
+  {
+   "duree": 3.5,
+   "num": 3,
+   "lignes": [
+    "Désactive la",
+    "*personnalisation*"
+   ],
+   "sous": [
+    "Moins de profilage",
+    "publicitaire."
+   ]
+  },
+  {
+   "duree": 4.5,
+   "lignes": [
+    "Tu l'as *déjà* coupée ?"
+   ],
+   "sous": [
+    "Dis-le en commentaire ↓",
+    "La checklist gratuite est dans ma bio"
+   ]
+  }
+ ]
+}
