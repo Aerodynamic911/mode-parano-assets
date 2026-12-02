@@ -14,7 +14,21 @@ const TOOLS={
   ["Très peu de données","D'après Signal : ton numéro pour l'inscription, le minimum technique, pas de pub et pas de suivi. Ton historique reste sur ton appareil."],
   ["Pour démarrer","Installe l'appli depuis le magasin officiel, inscris-toi, puis invite un proche. Elle ne sert que si tes contacts l'utilisent aussi."],
   ["Les limites","Un numéro de téléphone est demandé à l'inscription, et tes données techniques peuvent être transférées vers les États-Unis et d'autres pays, selon sa politique."]],
-  cta:["Enregistre ce post","Rendez-vous mercredi prochain à 12h30 pour un nouvel outil."]}};
+  cta:["Enregistre ce post","Rendez-vous mercredi prochain à 12h30 pour un nouvel outil."]},
+ 'instagram-2026-12/82-outil-2fas':{kicker:"L'OUTIL DU MERCREDI",title:"Un code à chaque connexion&nbsp;: où le ranger&nbsp;?",sub:"2FAS : gratuit, sans compte, open source.",
+  steps:[["C'est quoi ?","Une appli d'authentification : elle affiche les codes de la double authentification. D'après le site, elle est gratuite et open source."],
+  ["Sans compte","D'après le site, l'appli est anonyme et ne demande aucun compte pour fonctionner. Elle marche aussi hors connexion."],
+  ["Si ton téléphone casse","Tu peux activer la synchronisation avec ton iCloud ou ton Google Drive. Le site la présente comme une protection contre la perte de tes codes."],
+  ["Pour démarrer","Installe l'appli depuis le magasin officiel de ton téléphone. Puis, dans les réglages de sécurité d'un compte, choisis la double authentification et suis les étapes."],
+  ["Les limites","La sauvegarde n'est pas automatique : c'est à toi de l'activer. L'appli envoie des rapports de plantage anonymes, désactivables dans les réglages de l'appareil."]],
+  cta:["Enregistre ce post","Rendez-vous mercredi prochain à 12h30 pour un nouvel outil."]},
+ 'instagram-2026-12/83-outil-proton-vpn':{kicker:"L'OUTIL DU MERCREDI",title:"Que sait ton VPN de ce que tu fais&nbsp;?",sub:"Proton VPN : ce que dit le site, et ce qu'il ne promet pas.",
+  steps:[["C'est quoi ?","Un VPN fait passer ta connexion par un serveur intermédiaire. D'après le site, Proton VPN est édité depuis la Suisse, hors UE et États-Unis."],
+  ["Pas de journaux","Proton VPN dit ne conserver aucun journal de ton activité en ligne. D'après le site, cette politique a été vérifiée par des experts indépendants."],
+  ["Code ouvert, coupure","D'après le site, toutes les applis sont open source. Un kill switch coupe ta connexion si celle du VPN s'interrompt."],
+  ["Pour démarrer","Installe l'appli depuis le site officiel de Proton ou le magasin de ton téléphone. Moi, j'utilise Drive, Pass et Mail tous les jours, et le VPN 1 à 2 fois par semaine."],
+  ["Les limites","Un VPN ne te rend pas anonyme : d'après le site, le service peut voir ton activité en ligne. Tout repose sur la confiance dans sa politique."]],
+  cta:["Commente TUNNEL","et je t'envoie le lien en message privé. Rendez-vous mercredi prochain à 12h30 pour un nouvel outil.","Partenariat"]}};
 const css=`*{margin:0;box-sizing:border-box}body{background:#070D0A;color:#F5F7F6;font-family:Inter;position:relative}
 .br{position:absolute;top:70px;width:100%;text-align:center;font:700 30px Poppins;color:#00C46A}
 .dots{position:absolute;bottom:62px;width:100%;display:flex;justify-content:center;gap:12px}.dots i{width:14px;height:14px;border-radius:50%;background:#3a403d}.dots i.on{background:#00C46A}
@@ -29,7 +43,7 @@ for(const [dir,T] of Object.entries(TOOLS)){
  const dots=i=>slides.map((_,j)=>`<i class="${j==i?'on':''}"></i>`).join('');
  for(let i=0;i<slides.length;i++){const x=slides[i];
   const body=`${x.t!='step'?'<div class="br">mode.parano</div>':''}<div class="c ${x.t=='step'?'st':'ctr'}">`+
-  (x.t=='cover'?`<div class="k">${T.kicker}</div><h1>${T.title}</h1><p>${T.sub}</p><div class="sw">SWIPE  ›</div>`:x.t=='step'?`<div class="n">${x.n}</div><h1>${x.h}</h1><p>${x.p}</p>`:`<h1>${T.cta[0]}</h1><p>${T.cta[1]}</p>`)+`</div><div class="dots">${dots(i)}</div>`;
+  (x.t=='cover'?`<div class="k">${T.kicker}</div><h1>${T.title}</h1><p>${T.sub}</p><div class="sw">SWIPE  ›</div>`:x.t=='step'?`<div class="n">${x.n}</div><h1>${x.h}</h1><p>${x.p}</p>`:`<h1>${T.cta[0]}</h1><p>${T.cta[1]}</p>${T.cta[2]?`<div class="sw">${T.cta[2]}</div>`:''}`)+`</div><div class="dots">${dots(i)}</div>`;
   await pg.setContent(`<html><body style="width:1080px;height:1350px"><style>${css}</style>${body}</body></html>`);await pg.waitForTimeout(150);
   await pg.screenshot({path:`${dir}/0${i+1}.jpg`,type:'jpeg',quality:92});}}
 await b.close()})();
