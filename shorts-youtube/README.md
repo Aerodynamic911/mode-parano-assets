@@ -30,3 +30,24 @@ Notes : chaque Short se termine par un appel à s'abonner (décision de Julien, 
 ## Musique (depuis le 27/11/2026)
 Passages de 28 s de Solauw Sound dans `../musique/` (voir `../musique/README.md`). `make_short.py` les intègre (clé « musique » du spec.json, sinon choix automatique) et dessine « ♪ Solauw Sound · Titre » en bas de l'image ; `ajoute_musique.py` fait la même chose sur une vidéo déjà faite. Description YouTube : ajouter la ligne « Musique : Solauw Sound – Titre ».
 Vidéos refaites avec musique le 27/11 (fichier `short-musique.mp4`, le `short.mp4` d'origine est gardé) et reprogrammées dans Metricool : Reel IG 28/11 12h30 (faux proche, Liftoff) ; Shorts YouTube 28/11 comptes-oublies (Eclipse), 30/11 sauvegarde-3-2-1 (Flow), 02/12 permissions-applis (Friction) ; TikTok 28/11 mots-de-passe-top (Overload), 30/11 double-authentification (Apogee), 02/12 telephone-ecoute (Eclipse), 04/12 maman-probleme (Liftoff).
+
+## Lot du 05/12/2026 au 02/01/2027 (tâche du 02/12, 15 Shorts, YouTube 18h15, sans videoThumbnailUrl)
+Miniatures `miniature.jpg` à ajouter à la main dans YouTube Studio (rappel push à 18h27). Ligne éditoriale du 01/12 : arnaques du quotidien et réglages faciles ; Proton en dernier réflexe, 1 Short sur 3 (en fait 5 sur 15).
+
+| Date | Sujet | Dossier | Proton | Id Metricool | Statut |
+|---|---|---|---|---|---|
+| 2026-12-05 | 30 secondes : active les mises à jour automatiques | `2026-12-05-mises-a-jour-auto` | aucun | 451084126 | programmé |
+| 2026-12-07 | Faux conseiller bancaire : raccroche, voici pourquoi | `2026-12-07-faux-conseiller-bancaire` | aucun | 451084154 | programmé |
+| 2026-12-09 | Même mot de passe partout : un compte piraté, tous piratés | `2026-12-09-meme-mot-de-passe` | Proton Pass | 451084186 | programmé |
+| 2026-12-11 | WhatsApp : active ce réglage en 30 secondes | `2026-12-11-whatsapp-deux-etapes` | aucun | 451084223 | programmé |
+| 2026-12-13 | Vinted : s'il te demande de quitter l'appli, méfie-toi | `2026-12-13-arnaque-vinted` | aucun | 451084243 | programmé |
+| 2026-12-15 | Ton e-mail est dans une fuite ? 3 réflexes | `2026-12-15-email-dans-une-fuite` | Proton Pass | 451084278 | programmé |
+| 2026-12-17 | WhatsApp : stop aux groupes d'inconnus, 30 secondes | `2026-12-17-whatsapp-groupes` | aucun | 451084319 | programmé |
+| 2026-12-19 | QR code piégé : 3 réflexes avant de scanner | `2026-12-19-qr-code-piege` | aucun | 451085082 | programmé |
+| 2026-12-21 | Wi-Fi de l'hôtel ou de la gare : 3 réflexes | `2026-12-21-wifi-hotel-gare` | Proton VPN | 451085130 | programmé |
+| 2026-12-23 | iPhone perdu ou volé : active ça ce soir | `2026-12-23-localiser-iphone` | aucun | 451085167 | programmé |
+| 2026-12-25 | Faux colis de fin d'année : ne clique pas ! | `2026-12-25-faux-colis-fin-annee` | aucun | 451085199 | programmé |
+| 2026-12-27 | Qui peut lire tes e-mails ? 3 réflexes | `2026-12-27-qui-lit-tes-mails` | Proton Mail | 451085228 | programmé |
+| 2026-12-29 | Google : coupe la publicité personnalisée en 30 secondes | `2026-12-29-pub-personnalisee-google` | aucun | 451085271 | programmé |
+| 2026-12-31 | « C'est mon nouveau numéro » : l'arnaque du faux proche | `2026-12-31-nouveau-numero-meme-arnaque` | aucun | 451085301 | programmé |
+| 2027-01-02 | Tes photos de famille dans le cloud : 3 réflexes | `2027-01-02-photos-famille-cloud` | Proton Drive | 451085341 | programmé |
