@@ -1,0 +1,412 @@
+[
+ {
+  "num": 72,
+  "dir": "72-parents-seniors",
+  "date": "2026-12-19",
+  "kw": "PARENTS",
+  "flow": true,
+  "disc": false,
+  "board": "Arnaques & Phishing",
+  "cover": {
+   "k": "PARENTS",
+   "h": "Avant Noël, préviens tes parents",
+   "p": "5 arnaques qui visent les seniors, et la parade de chacune."
+  },
+  "steps": [
+   [
+    "Le faux enfant en difficulté",
+    "« Coucou maman, j’ai changé de numéro. » Ne réponds pas : appelle ton enfant sur son numéro habituel avant d’envoyer le moindre euro."
+   ],
+   [
+    "Le faux conseiller bancaire",
+    "Une banque ne demande jamais tes codes. Au moindre doute, raccroche et rappelle toi-même, via le numéro de ta carte."
+   ],
+   [
+    "Le faux colis",
+    "Un SMS de livreur avec un lien ? Ne clique pas. Passe par le site officiel du transporteur et transfère le SMS au 33700."
+   ],
+   [
+    "Le faux support technique",
+    "Un écran affiche « virus, appelez ce numéro » ? N’appelle pas. Éteins puis rallume l’appareil."
+   ],
+   [
+    "La règle commune",
+    "Personne de sérieux ne te presse. Raccroche, respire, appelle un proche. Trop tard ? Préviens ta banque tout de suite."
+   ]
+  ],
+  "hook": "Ce soir, c’est le repas de famille. Ta mère te dit : « J’ai reçu un message de ton frère, il a changé de numéro et il a besoin d’un petit service. »",
+  "ctx": "Avant Noël, les arnaques visent surtout les parents et grands-parents. Voici les 5 à leur expliquer, et la parade de chacune.",
+  "swipe": "Swipe pour les 5 arnaques et leurs parades.",
+  "hashtags": "#arnaque #seniors #cybersécurité #famille #vieprivée",
+  "seo": "arnaques seniors Noël, faux proche, faux conseiller bancaire, faux colis"
+ },
+ {
+  "num": 73,
+  "dir": "73-telephone-noel",
+  "date": "2026-12-22",
+  "kw": "EMBALLER",
+  "flow": false,
+  "disc": true,
+  "board": "Réseaux",
+  "cover": {
+   "k": "EMBALLER",
+   "h": "Le téléphone offert à Noël : 5 réglages avant de l’emballer",
+   "p": "10 minutes, avant que le cadeau change de mains."
+  },
+  "steps": [
+   [
+    "Mets un code solide",
+    "iPhone : Réglages, Face ID et code. Android : Paramètres, Sécurité, Verrouillage de l’écran. Évite 0000."
+   ],
+   [
+    "Crée son compte avec double protection",
+    "iPhone : Réglages, ton nom, Connexion et sécurité. Android : un compte Google avec validation en deux étapes."
+   ],
+   [
+    "Active « Localiser »",
+    "iPhone : Réglages, ton nom, Localiser. Android : Paramètres, Sécurité, Localiser. Un téléphone perdu se retrouve."
+   ],
+   [
+    "Mises à jour automatiques",
+    "iPhone : Réglages, Général, Mise à jour logicielle. Android : Paramètres, Système, Mises à jour logicielles."
+   ],
+   [
+    "Lance la sauvegarde",
+    "iPhone : Réglages, ton nom, iCloud, Sauvegarde iCloud. Android : la sauvegarde de ton compte Google."
+   ]
+  ],
+  "hook": "Le téléphone est emballé, le ruban est posé. Et il est encore tout neuf : aucun réglage de sécurité.",
+  "ctx": "Offrir un téléphone, c’est aussi lui régler 5 choses avant. Ça prend 10 minutes, ça évite bien des soucis.",
+  "swipe": "Swipe pour les 5 réglages, iPhone et Android.",
+  "hashtags": "#noël #iphone #android #cybersécurité #vieprivée",
+  "seo": "téléphone offert Noël, réglages iPhone Android, localiser mon téléphone, sauvegarde"
+ },
+ {
+  "num": 74,
+  "dir": "74-console-noel",
+  "date": "2026-12-25",
+  "kw": "SAPIN",
+  "flow": false,
+  "disc": true,
+  "board": "Réseaux",
+  "cover": {
+   "k": "SAPIN",
+   "h": "La console sous le sapin : 5 réglages avant la première partie",
+   "p": "Dépenses, chat avec des inconnus, temps de jeu."
+  },
+  "steps": [
+   [
+    "Crée un compte enfant rattaché au tien",
+    "Un compte famille (PlayStation, Microsoft, Nintendo) te laisse régler le reste à distance."
+   ],
+   [
+    "Mets un plafond de dépenses",
+    "PS5 : Paramètres, Famille et contrôle parental, Gestion de la famille, « Limite mensuelle des dépenses ». Dans l’appli PlayStation Family, le plafond est à 0 par défaut, selon Sony."
+   ],
+   [
+    "Limite qui peut lui écrire",
+    "PS5 : « Communication et contenu créé par l’utilisateur ». Sur Switch, l’appli de contrôle parental restreint les communications en jeu."
+   ],
+   [
+    "Fixe un temps de jeu",
+    "Switch : limite quotidienne jusqu’à 6 h, jour par jour. PS5 : « Paramètres du temps de jeu ». Xbox : appli Microsoft Family Safety."
+   ],
+   [
+    "Choisis l’âge des jeux",
+    "Sur Switch, trois niveaux (Adolescent, Enfant, Jeune enfant) ou un réglage personnalisé selon l’âge des logiciels."
+   ]
+  ],
+  "hook": "25 décembre, 7 h du matin : l’enfant déchire le papier cadeau et branche la console. Elle est ouverte à tout : achats, inconnus, parties sans fin.",
+  "ctx": "Avant la première partie, 5 réglages de contrôle parental à faire ce soir, ou ce matin avec un café.",
+  "swipe": "Swipe pour les 5 réglages.",
+  "hashtags": "#noël #console #contrôleparental #cybersécurité #famille",
+  "seo": "console de jeux Noël, contrôle parental PS5 Switch Xbox, limite de dépenses enfant"
+ },
+ {
+  "num": 75,
+  "dir": "75-faux-colis-noel",
+  "date": "2026-12-28",
+  "kw": "LIVRAISON",
+  "flow": true,
+  "disc": false,
+  "board": "Arnaques & Phishing",
+  "cover": {
+   "k": "LIVRAISON",
+   "h": "Le SMS du faux livreur de Noël",
+   "p": "Tu attends un colis. Il arrive pile au bon moment. Le piège aussi."
+  },
+  "steps": [
+   [
+    "Le SMS arrive au bon moment",
+    "En décembre, tout le monde attend un colis. Les escrocs comptent là-dessus."
+   ],
+   [
+    "Ne clique sur aucun lien",
+    "Aucune société sérieuse ne demande des données par ce type de message, rappelle Cybermalveillance."
+   ],
+   [
+    "Va sur le site officiel toi-même",
+    "Ouvre l’appli ou le site du transporteur, ou ton compte boutique. Tape l’adresse toi-même."
+   ],
+   [
+    "Vérifie l’adresse exacte",
+    "Un seul caractère changé et c’est un faux site. N’installe aucune appli hors des magasins officiels."
+   ],
+   [
+    "Transfère au 33700",
+    "Transfère le SMS au 33700 (gratuit). Si tu as cliqué : fais opposition à ta carte et change tes mots de passe."
+   ]
+  ],
+  "hook": "Il est 18 h, tu reçois un SMS : « Votre colis est en attente, confirmez votre adresse. » Justement, tu attends des cadeaux.",
+  "ctx": "Les faux SMS de livraison explosent avant les fêtes. Voici les 5 réflexes à avoir.",
+  "swipe": "Swipe pour les 5 réflexes.",
+  "hashtags": "#arnaque #colis #phishing #cybersécurité #noël",
+  "seo": "faux SMS livraison colis, arnaque colis Noël, 33700, phishing"
+ },
+ {
+  "num": 76,
+  "dir": "76-reglages-android",
+  "date": "2026-12-31",
+  "kw": "ANDROID",
+  "flow": false,
+  "disc": true,
+  "board": "Wi-Fi public & Sécurité",
+  "cover": {
+   "k": "ANDROID",
+   "h": "Android : 5 réglages à faire ce soir",
+   "p": "Pour entrer dans la nouvelle année avec un téléphone plus sûr."
+  },
+  "steps": [
+   [
+    "Ouvre « Sécurité et confidentialité »",
+    "Paramètres, Sécurité et confidentialité (Android 13 et plus). Un résumé t’indique si tout va bien."
+   ],
+   [
+    "Verrouille l’écran",
+    "Paramètres, Sécurité, Verrouillage de l’écran. Choisis un code solide."
+   ],
+   [
+    "Vérifie Play Protect",
+    "Play Store, ton profil, Play Protect, puis « Analyser les applications avec Play Protect »."
+   ],
+   [
+    "Fais les mises à jour",
+    "Paramètres, Système, Mises à jour logicielles. Les délais varient selon le fabricant."
+   ],
+   [
+    "Ouvre le Tableau de bord Confidentialité",
+    "Il montre quelles applis utilisent micro, caméra, position. Retire ce qui est inutile."
+   ]
+  ],
+  "hook": "31 décembre. Avant de sortir, une dernière chose : ton téléphone Android est-il vraiment réglé pour 2027 ?",
+  "ctx": "5 réglages simples, sans rien installer, pour sécuriser ton Android ce soir.",
+  "swipe": "Swipe pour les 5 réglages pas à pas.",
+  "hashtags": "#android #réglages #cybersécurité #vieprivée #téléphone",
+  "seo": "réglages Android sécurité, Play Protect, verrouillage écran, tableau de bord confidentialité"
+ },
+ {
+  "num": 77,
+  "dir": "77-vinted-leboncoin",
+  "date": "2027-01-03",
+  "kw": "OCCASION",
+  "flow": false,
+  "disc": false,
+  "board": "Arnaques & Phishing",
+  "cover": {
+   "k": "OCCASION",
+   "h": "Vinted, Leboncoin : le faux acheteur de janvier",
+   "p": "Tu revends un cadeau en double ? Lis ça avant de répondre."
+  },
+  "steps": [
+   [
+    "Il veut payer tout de suite",
+    "Un acheteur très pressé, qui ne pose aucune question, c’est un signal d’alerte."
+   ],
+   [
+    "Reste dans la messagerie de l’appli",
+    "S’il te demande de passer sur WhatsApp ou par e-mail, méfie-toi."
+   ],
+   [
+    "Ne clique pas sur son lien de paiement",
+    "« Clique pour recevoir ton argent » : ne le fais pas. Vérifie les paiements depuis ton appli."
+   ],
+   [
+    "Ne donne jamais de code reçu par SMS",
+    "Un code reçu par SMS ne se communique à personne, rappelle Cybermalveillance."
+   ],
+   [
+    "Signale et garde les preuves",
+    "Signale l’annonce à la plateforme, garde les captures. Argent perdu : appelle ta banque tout de suite."
+   ]
+  ],
+  "hook": "Après Noël, tu mets en vente le pull reçu en double. Dix minutes plus tard : « Je le prends ! Je paye tout de suite. »",
+  "ctx": "Janvier, c’est la saison des reventes, et des faux acheteurs. Voici les 5 réflexes à avoir.",
+  "swipe": "Swipe pour les 5 réflexes.",
+  "hashtags": "#vinted #leboncoin #arnaque #cybersécurité #revente",
+  "seo": "arnaque Vinted Leboncoin, faux acheteur, lien de paiement, revente"
+ },
+ {
+  "num": 78,
+  "dir": "78-reglages-tiktok",
+  "date": "2027-01-06",
+  "kw": "TIKTOK",
+  "flow": false,
+  "disc": true,
+  "board": "Réseaux",
+  "cover": {
+   "k": "TIKTOK",
+   "h": "TikTok : 5 réglages à faire ce soir",
+   "p": "Compte, messages, appareils : 10 minutes."
+  },
+  "steps": [
+   [
+    "Passe en compte privé",
+    "Profil, menu, Paramètres et confidentialité, Confidentialité, puis « Compte privé »."
+   ],
+   [
+    "Choisis qui peut t’écrire",
+    "Confidentialité, Messages directs. Limite aux personnes que tu connais, ou à personne."
+   ],
+   [
+    "Active la double vérification",
+    "Cherche la rubrique Sécurité dans les paramètres et active la vérification en deux étapes."
+   ],
+   [
+    "Contrôle tes appareils",
+    "Dans la même rubrique, repère les appareils connectés et retire ceux que tu ne reconnais pas."
+   ],
+   [
+    "Limite les annonces personnalisées",
+    "Regarde les options d’annonces personnalisées dans les paramètres et limite ce que tu peux."
+   ]
+  ],
+  "hook": "Ton ado, ton neveu ou toi-même passez des heures sur TikTok. Et le compte est ouvert à tout le monde.",
+  "ctx": "5 réglages à faire ce soir pour décider qui te voit, qui t’écrit et qui est connecté.",
+  "swipe": "Swipe pour les 5 réglages.",
+  "hashtags": "#tiktok #réglages #vieprivée #cybersécurité #ados",
+  "seo": "réglages TikTok confidentialité, compte privé, messages directs, sécurité"
+ },
+ {
+  "num": 79,
+  "dir": "79-reglages-youtube",
+  "date": "2027-01-09",
+  "kw": "YOUTUBE",
+  "flow": false,
+  "disc": true,
+  "board": "VPN & Confidentialité",
+  "cover": {
+   "k": "YOUTUBE",
+   "h": "YouTube : 5 réglages à faire ce soir",
+   "p": "Historique, abonnements, playlists : qui voit quoi."
+  },
+  "steps": [
+   [
+    "Mets l’historique en pause",
+    "Sur ordinateur : myactivity.google.com/product/youtube, onglet « Commandes », puis « Désactiver »."
+   ],
+   [
+    "Supprime automatiquement",
+    "Mon activité, Historique YouTube, Gérer l’historique, Suppression automatique, puis choisis une durée."
+   ],
+   [
+    "Gère l’historique des recherches",
+    "Dans Mon activité YouTube, décoche « Inclure vos recherches sur YouTube »."
+   ],
+   [
+    "Garde tes abonnements privés",
+    "Photo de profil, Paramètres, Confidentialité, « Garder mes abonnements privés »."
+   ],
+   [
+    "Règle tes playlists",
+    "Choisis Publique, Non répertoriée ou Privée. « Non répertoriée » : toute personne avec le lien peut la voir."
+   ]
+  ],
+  "hook": "YouTube sait ce que tu regardes, ce que tu cherches et à quelle heure. Et tes abonnements sont peut-être visibles.",
+  "ctx": "5 réglages à faire ce soir pour reprendre la main sur ton historique et ce que les autres voient.",
+  "swipe": "Swipe pour les 5 réglages.",
+  "hashtags": "#youtube #historique #vieprivée #cybersécurité #réglages",
+  "seo": "réglages YouTube confidentialité, historique, abonnements privés, playlists"
+ },
+ {
+  "num": 80,
+  "dir": "80-ecran-bloque",
+  "date": "2027-01-12",
+  "kw": "ECRAN",
+  "flow": false,
+  "disc": false,
+  "board": "Arnaques & Phishing",
+  "cover": {
+   "k": "ECRAN",
+   "h": "Ton père t’appelle : « Mon ordinateur affiche un virus »",
+   "p": "Le faux support technique, en 5 réflexes."
+  },
+  "steps": [
+   [
+    "N’appelle pas le numéro affiché",
+    "Cybermalveillance est clair : surtout, n’appelez pas le numéro indiqué à l’écran."
+   ],
+   [
+    "Écran bloqué ? Appuie sur Échap",
+    "Sinon, éteins puis redémarre l’appareil."
+   ],
+   [
+    "Si on t’appelle, raccroche",
+    "Les vraies entreprises, comme Microsoft, n’appellent jamais d’elles-mêmes."
+   ],
+   [
+    "Ne suis aucune consigne au téléphone",
+    "Aucune manipulation dictée par un inconnu, aucun logiciel installé à sa demande."
+   ],
+   [
+    "Signale et protège-toi",
+    "Signale sur cybermalveillance.gouv.fr. Si tu as payé : préviens ta banque et porte plainte."
+   ]
+  ],
+  "hook": "Ton père t’appelle, paniqué : « Une page rouge dit que mon ordinateur est infecté. Je dois appeler un numéro. »",
+  "ctx": "C’est le faux support technique. Voici les 5 réflexes à lui donner, à lui ou à n’importe qui.",
+  "swipe": "Swipe pour les 5 réflexes.",
+  "hashtags": "#arnaque #faussupport #seniors #cybersécurité #famille",
+  "seo": "faux support technique, écran virus, arnaque ordinateur, Cybermalveillance"
+ },
+ {
+  "num": 81,
+  "dir": "81-valider-operation",
+  "date": "2027-01-15",
+  "kw": "VALIDER",
+  "flow": true,
+  "disc": false,
+  "board": "Arnaques & Phishing",
+  "cover": {
+   "k": "VALIDER",
+   "h": "Ton « banquier » t’appelle : ne valide rien",
+   "p": "Le faux conseiller bancaire, version appli."
+  },
+  "steps": [
+   [
+    "« On bloque une fraude »",
+    "Une banque n’a besoin d’aucune action de ta part pour bloquer une transaction, selon la Banque de France."
+   ],
+   [
+    "Il te demande un code",
+    "Ni code, ni mot de passe, ni identifiant : une banque ne les demande jamais."
+   ],
+   [
+    "Il te demande de valider dans l’appli",
+    "Ne valide aucune opération que tu n’as pas initiée, même pour l’annuler, rappelle Cybermalveillance."
+   ],
+   [
+    "Raccroche et rappelle",
+    "Rappelle toi-même via l’appli ou le numéro de ta carte, jamais le numéro qui t’a appelé."
+   ],
+   [
+    "Trop tard ? Agis vite",
+    "Appelle ta banque, fais opposition, garde les preuves, porte plainte. Info Escroqueries : 0 805 805 817."
+   ]
+  ],
+  "hook": "Ton téléphone sonne. « Service fraude de votre banque : une opération suspecte est en cours. Validez dans votre appli pour l’annuler. »",
+  "ctx": "C’est la version appli du faux conseiller bancaire. Voici les 5 réflexes qui te protègent.",
+  "swipe": "Swipe pour les 5 réflexes.",
+  "hashtags": "#arnaque #banque #cybersécurité #fraude #vieprivée",
+  "seo": "faux conseiller bancaire, valider opération appli, arnaque banque, fraude"
+ }
+]
