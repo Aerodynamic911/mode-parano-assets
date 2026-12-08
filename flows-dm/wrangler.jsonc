@@ -1,0 +1,20 @@
+// Worker des flows DM Instagram de Mode Parano. Déployé par .github/workflows/flows-dm-deploy.yml.
+// Secrets (rangés par Julien dans Cloudflare, jamais ici) : META_TOKEN, APP_SECRET, VERIFY_TOKEN, GITHUB_TOKEN (facultatif).
+{
+  "name": "mp-flows-dm",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "triggers": { "crons": ["*/10 * * * *"] },
+  "vars": {
+    "IG_USER_ID": "17841448188647170",
+    "PAGE_ID": "1163345373534617",
+    "APP_ID": "1485833153193181",
+    "GRAPH_VERSION": "v26.0",
+    "PUBLIC_BASE": ""
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "mp-flows-dm", "database_id": "REMPLI_AU_DEPLOIEMENT" }
+  ],
+  "observability": { "enabled": true }
+}

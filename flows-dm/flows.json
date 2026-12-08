@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "about": "Flows DM Instagram de @mode.parano. Un flow = un mot-clé relié à SES posts (jobs publiés par l'API ou media_ids). active : false (coupé), \"test\" (seulement test_users), true (tout le monde, seulement après avoir coupé le flow Metricool du même post). Pas de prix dans les DM, pas de lien dans dm1, pas de mention d'affiliation.",
+  "test_users": [],
+  "defaults": {
+    "button_title": "Recevoir le lien 🔗",
+    "link_button": "Ouvrir le guide",
+    "public_replies": [
+      "C'est parti en DM 📩",
+      "Je t'ai envoyé ça en message privé 📩",
+      "Regarde tes messages 📩"
+    ]
+  },
+  "flows": []
+}

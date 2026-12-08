@@ -1,0 +1,44 @@
+name: Flows DM Instagram (Mode Parano)
+# Vérifie flows.json et le code ; sur main, déploie le Worker mp-flows-dm sur Cloudflare.
+# Secrets du dépôt (rangés par Julien) : CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID.
+on:
+  pull_request:
+    paths: ["flows-dm/**", ".github/workflows/flows-dm.yml"]
+  push:
+    branches: [main]
+    paths: ["flows-dm/src/**", "flows-dm/wrangler.jsonc", "flows-dm/schema.sql", ".github/workflows/flows-dm.yml"]
+  workflow_dispatch:
+concurrency: { group: flows-dm-deploy, cancel-in-progress: false }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test flows-dm/test/logic.test.mjs
+      - run: node flows-dm/check.mjs
+  deploy:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: flows-dm } }
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Secrets présents ?
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::secret CLOUDFLARE_API_TOKEN manquant"; exit 1; }
+          test -n "$CLOUDFLARE_ACCOUNT_ID" || { echo "::error::secret CLOUDFLARE_ACCOUNT_ID manquant"; exit 1; }
+      - name: Base D1 (créée si absente)
+        run: |
+          ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="mp-flows-dm") | .uuid')
+          if [ -z "$ID" ]; then npx --yes wrangler@4 d1 create mp-flows-dm >/dev/null; ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="mp-flows-dm") | .uuid'); fi
+          sed -i "s/REMPLI_AU_DEPLOIEMENT/$ID/" wrangler.jsonc
+          npx --yes wrangler@4 d1 execute mp-flows-dm --remote --file schema.sql --yes
+      - name: Déploiement
+        run: npx --yes wrangler@4 deploy
