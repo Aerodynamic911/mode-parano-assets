@@ -1,0 +1,14 @@
+{
+  "job": "2026-12-08_test-fb-reel-brouillon.json",
+  "network": "facebook",
+  "type": "reel",
+  "publish_at": null,
+  "started": "2026-12-08T19:56:59Z",
+  "page": "Mode.parano",
+  "instagram": "@mode.parano",
+  "fb_video_id": "1138037159035679",
+  "url": "https://www.facebook.com/reel/1138037159035679",
+  "state": "DRAFT",
+  "status": "ok",
+  "finished": "2026-12-08T19:57:11Z"
+}
