@@ -1,0 +1,48 @@
+{
+  "network": "facebook",
+  "metricool_id": 450658449,
+  "metricool_uuid": "7571241696676103646",
+  "publish_at": "2026-12-23T11:30:00Z",
+  "paris": "23/12 12:30",
+  "caption": "Le téléphone est emballé, le ruban est posé. Et il est encore tout neuf : aucun réglage de sécurité.\n\nOffrir un téléphone, c’est aussi lui régler 5 choses avant. Ça prend 10 minutes, ça évite bien des soucis. Les noms des menus peuvent varier selon ta version.\n\nFais défiler pour le détail.\n\nDes guides pas à pas, gratuits, sur le site : https://mode-parano.com/guides/\n\n#noël #iphone #android #cybersécurité #vieprivée",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-8792411005236829901.jpeg",
+      "meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-4888836793042866983.jpeg",
+      "meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10401105917769911921.jpeg",
+      "meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-1738639396058702743.jpeg",
+      "meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-18339768799546646083.jpeg",
+      "meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10676135139175360456.jpeg",
+      "meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-5838868946409155964.jpeg",
+      "meta-api/2026-12-23_1230_telephone-est-emballe-ruban-est_fb/07.jpeg"
+    ]
+  ]
+}

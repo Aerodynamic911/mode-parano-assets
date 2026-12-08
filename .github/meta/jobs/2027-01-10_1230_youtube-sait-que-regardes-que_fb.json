@@ -1,0 +1,48 @@
+{
+  "network": "facebook",
+  "metricool_id": 450660061,
+  "metricool_uuid": "-2310811043926357456",
+  "publish_at": "2027-01-10T11:30:00Z",
+  "paris": "10/01 12:30",
+  "caption": "YouTube sait ce que tu regardes, ce que tu cherches et à quelle heure. Et tes abonnements sont peut-être visibles.\n\n5 réglages à faire ce soir pour reprendre la main sur ton historique et ce que les autres voient. Les noms des menus peuvent varier selon ta version.\n\nFais défiler pour le détail.\n\nDes guides pas à pas, gratuits, sur le site : https://mode-parano.com/guides/\n\n#youtube #historique #vieprivée #cybersécurité #réglages",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-15831635204171570208.jpeg",
+      "meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-11778363837838370665.jpeg",
+      "meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10768933854112664149.jpeg",
+      "meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-11321492491410319584.jpeg",
+      "meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-11056115754920686931.jpeg",
+      "meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-12819468084977643328.jpeg",
+      "meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-16088849679375160346.jpeg",
+      "meta-api/2027-01-10_1230_youtube-sait-que-regardes-que_fb/07.jpeg"
+    ]
+  ]
+}

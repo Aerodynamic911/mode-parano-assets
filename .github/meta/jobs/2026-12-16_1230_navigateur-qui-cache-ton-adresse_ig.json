@@ -1,0 +1,48 @@
+{
+  "network": "instagram",
+  "metricool_id": 450801434,
+  "metricool_uuid": "-8230502064880860199",
+  "publish_at": "2026-12-16T11:30:00Z",
+  "paris": "16/12 12:30",
+  "caption": "Un navigateur qui cache ton adresse aux sites, ça existe. Aujourd'hui : Tor Browser, d'après les pages officielles du Tor Project.\n\n• D'après le site, il est gratuit et open source.\n• D'après le site, les sites voient une connexion venant du réseau Tor, pas ton adresse réelle, et par défaut il ne garde pas d'historique de navigation.\n• Le site prévient : un navigateur payant qui se dit Tor Browser est un faux. Télécharge-le seulement sur le site officiel.\n\nLa limite : même avec Tor, l'anonymat parfait est impossible, dit le site. Si tu remplis un formulaire avec ton nom ou ton e-mail, tu n'es plus anonyme pour ce site. Il peut aussi être plus lent que les autres navigateurs.\n\n🔧 L'outil du mercredi : chaque semaine à 12h30, un outil fiable, sûr et pratique.\n\nQuel outil veux-tu voir mercredi prochain ? Dis-le en commentaire.\n\nSource : torproject.org (pages consultées : téléchargement, à propos de Tor Browser, bonnes pratiques, coût, vitesse).\n\nChecklist gratuite : lien en bio.\n.\n#outildumercredi #modeparano #tor #vieprivée #cybersécurité",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-18132092882925955077.jpeg",
+      "meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10038408557450663089.jpeg",
+      "meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-14578579062001336771.jpeg",
+      "meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-2119331314380693071.jpeg",
+      "meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-8612400468478694179.jpeg",
+      "meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-9953847317643557561.jpeg",
+      "meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-15945495450396476082.jpeg",
+      "meta-api/2026-12-16_1230_navigateur-qui-cache-ton-adresse_ig/07.jpeg"
+    ]
+  ]
+}

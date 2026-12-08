@@ -1,0 +1,48 @@
+{
+  "network": "instagram",
+  "metricool_id": 450801479,
+  "metricool_uuid": "7024125966274283052",
+  "publish_at": "2026-12-30T11:30:00Z",
+  "paris": "30/12 12:30",
+  "caption": "Tes fichiers dans le cloud : et si tu les chiffrais avant de les y mettre ? Aujourd'hui : Cryptomator, d'après son site officiel.\n\n• D'après le site, c'est un outil de chiffrement open source pour le stockage en ligne : tu protèges un dossier, le « coffre », avec un mot de passe.\n• D'après le site, fichiers et noms de fichiers sont chiffrés (AES, clé de 256 bits), et quelqu'un qui regarde le dossier dans ton cloud ne peut rien conclure sur tes données.\n• D'après le site, aucune inscription à faire.\n\nLa limite : d'après les pages consultées, aucune récupération du mot de passe n'est décrite. Garde-le en lieu sûr.\n\n🔧 L'outil du mercredi : chaque semaine à 12h30, un outil fiable, sûr et pratique.\n\nQuel outil veux-tu voir mercredi prochain ? Dis-le en commentaire.\n\nSource : cryptomator.org (pages consultées : accueil, politique de confidentialité).\n\nChecklist gratuite : lien en bio.\n.\n#outildumercredi #modeparano #chiffrement #cloud #vieprivée",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-8537382589885890637.jpeg",
+      "meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-13590015692427965544.jpeg",
+      "meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10573282523646364467.jpeg",
+      "meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-18127862350788233063.jpeg",
+      "meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-6250381875730850335.jpeg",
+      "meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10788387791122100905.jpeg",
+      "meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-8584172894756417658.jpeg",
+      "meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/07.jpeg"
+    ]
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "network": "facebook",
+  "metricool_id": 446304793,
+  "metricool_uuid": "-6505671987684685693",
+  "publish_at": "2026-12-15T11:30:00Z",
+  "paris": "15/12 12:30",
+  "caption": "Ton compte Google regroupe tes e-mails, tes photos, ta position et ton historique. Ces 5 réglages te permettent de reprendre la main sur ce qui est gardé. Compte 5 minutes.\n\nFais défiler pour les 5 réglages pas à pas.\n\nLe guide complet, gratuit : https://mode-parano.com/guides/reglages-google/\n\n#google #vieprivée #cybersécurité #données",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-3592134396174735084.jpeg",
+      "meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-247568363236342102.jpeg",
+      "meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-16251743341553309693.jpeg",
+      "meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-1740910773720641303.jpeg",
+      "meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-17737801029039419884.jpeg",
+      "meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-4591022077156502934.jpeg",
+      "meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-9595886177034218276.jpeg",
+      "meta-api/2026-12-15_1230_ton-compte-google-regroupe-tes_fb/07.jpeg"
+    ]
+  ]
+}

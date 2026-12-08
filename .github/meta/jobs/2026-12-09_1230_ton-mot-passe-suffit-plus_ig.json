@@ -1,0 +1,48 @@
+{
+  "network": "instagram",
+  "metricool_id": 450771246,
+  "metricool_uuid": "-6976672540319463387",
+  "publish_at": "2026-12-09T11:30:00Z",
+  "paris": "09/12 12:30",
+  "caption": "Ton mot de passe ne suffit plus : la double authentification ajoute un code. Mais où le ranger ?\n\nAujourd'hui : 2FAS, une appli d'authentification.\n\n• D'après le site, elle est gratuite, open source et fonctionne sans compte.\n• D'après sa politique de confidentialité, les données d'authentification restent sur ton appareil et ne sont pas envoyées à ses serveurs.\n• Tu peux activer la synchronisation avec ton iCloud ou ton Google Drive pour ne pas perdre tes codes si ton téléphone est cassé ou perdu.\n\nLa limite : la sauvegarde n'est pas automatique, c'est à toi de l'activer. L'appli envoie aussi des rapports de plantage anonymes (désactivables dans les réglages de l'appareil).\n\n🔧 L'outil du mercredi : chaque semaine à 12h30, un outil fiable, sûr et pratique.\n\nQuel outil veux-tu voir mercredi prochain ? Dis-le en commentaire.\n\nSource : 2fas.com (pages consultées : accueil, 2FAS Auth, politique de confidentialité).\n\nChecklist gratuite : lien en bio.\n.\n#outildumercredi #modeparano #doubleauthentification #cybersécurité #vieprivée",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-5666602658712348353.jpeg",
+      "meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-6733966626751567759.jpeg",
+      "meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10015662719521601202.jpeg",
+      "meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-16926052373829908893.jpeg",
+      "meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-6869473078023486535.jpeg",
+      "meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-1629000760457421744.jpeg",
+      "meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-6128763950991764027.jpeg",
+      "meta-api/2026-12-09_1230_ton-mot-passe-suffit-plus_ig/07.jpeg"
+    ]
+  ]
+}

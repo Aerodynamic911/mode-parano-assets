@@ -1,0 +1,48 @@
+{
+  "network": "facebook",
+  "metricool_id": 450658512,
+  "metricool_uuid": "-7363114774169235669",
+  "publish_at": "2026-12-26T11:30:00Z",
+  "paris": "26/12 12:30",
+  "caption": "25 décembre, 7 h du matin : l’enfant déchire le papier cadeau et branche la console. Elle est ouverte à tout : achats, inconnus, parties sans fin.\n\nAvant la première partie, 5 réglages de contrôle parental à faire ce soir, ou ce matin avec un café. Les noms des menus peuvent varier selon ta version.\n\nFais défiler pour le détail.\n\nDes guides pas à pas, gratuits, sur le site : https://mode-parano.com/guides/\n\n#noël #console #contrôleparental #cybersécurité #famille",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-16320163097084700444.jpeg",
+      "meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-7408426182398727682.jpeg",
+      "meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-790207965987978600.jpeg",
+      "meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-15723574068945539893.jpeg",
+      "meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-3127287272718732851.jpeg",
+      "meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-2386931814174014480.jpeg",
+      "meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-12201766086668796902.jpeg",
+      "meta-api/2026-12-26_1230_decembre-matin-lenfant-dechire-papier_fb/07.jpeg"
+    ]
+  ]
+}

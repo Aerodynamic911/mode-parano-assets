@@ -1,0 +1,48 @@
+{
+  "network": "facebook",
+  "metricool_id": 450659095,
+  "metricool_uuid": "8767801826935587245",
+  "publish_at": "2026-12-29T11:30:00Z",
+  "paris": "29/12 12:30",
+  "caption": "Il est 18 h, tu reçois un SMS : « Votre colis est en attente, confirmez votre adresse. » Justement, tu attends des cadeaux.\n\nLes faux SMS de livraison explosent avant les fêtes. Voici les 5 réflexes à avoir.\n\nFais défiler pour le détail.\n\nDes guides pas à pas, gratuits, sur le site : https://mode-parano.com/guides/\n\n#arnaque #colis #phishing #cybersécurité #noël",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-12500029989229098978.jpeg",
+      "meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-17482975097246490708.jpeg",
+      "meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-11414076258626342117.jpeg",
+      "meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-6135949002975087759.jpeg",
+      "meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10223903767260289473.jpeg",
+      "meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-7012333583016893411.jpeg",
+      "meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-5805609382111790773.jpeg",
+      "meta-api/2026-12-29_1230_est-recois-sms-votre-colis_fb/07.jpeg"
+    ]
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "network": "facebook",
+  "metricool_id": 450660021,
+  "metricool_uuid": "-5045749175514544692",
+  "publish_at": "2027-01-07T11:30:00Z",
+  "paris": "07/01 12:30",
+  "caption": "Ton ado, ton neveu ou toi-même passez des heures sur TikTok. Et le compte est ouvert à tout le monde.\n\n5 réglages à faire ce soir pour décider qui te voit, qui t’écrit et qui est connecté. Les noms des menus peuvent varier selon ta version.\n\nFais défiler pour le détail.\n\nDes guides pas à pas, gratuits, sur le site : https://mode-parano.com/guides/\n\n#tiktok #réglages #vieprivée #cybersécurité #ados",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-5701800923607503152.jpeg",
+      "meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-4625170782494422271.jpeg",
+      "meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-13055607641874265650.jpeg",
+      "meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-17429647426110848492.jpeg",
+      "meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-2752190638637332195.jpeg",
+      "meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10659287586997962740.jpeg",
+      "meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-8334277533029358895.jpeg",
+      "meta-api/2027-01-07_1230_ton-ado-ton-neveu-toi_fb/07.jpeg"
+    ]
+  ]
+}
