@@ -8,7 +8,7 @@ TikTok et Pinterest restent sur Metricool. YouTube : voir `.github/publish/`.
 - `staging/*.json` : jobs prêts mais NON envoyés ; en déplacer un dans `jobs/` pour l'envoyer.
 - Nom des fichiers : `AAAA-MM-JJ_sujet_fb.json` / `_ig.json` (date de publication).
 - Facebook : programmé chez Facebook dès qu'un passage voit le job (10 min à 29 jours à l'avance).
-- Instagram : pas de programmation dans l'API. Le workflow tourne ~35 min avant les créneaux 12h30, 18h57 et 20h00 (Paris) et publie à l'heure exacte. Nouveau créneau = nouvelle ligne cron.
+- Instagram : pas de programmation dans l'API. Le workflow tourne ~35 min avant les créneaux 12h30 et 18h52 / 18h57 (Paris ; rendez-vous de 19h : Reel 18h52, carrousel 18h57) et publie à l'heure exacte. Nouveau créneau = nouvelle ligne cron.
 - `publish_at` est en UTC (20h00 Paris = 19:00Z en hiver, 18:00Z en été : décaler les crons le 28/03/2027).
 - Médias : adresse brute du dépôt (`https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/...`), fichier déjà sur `main`. Images Instagram en JPEG.
 - Le script vérifie que le jeton ouvre bien la page reliée à @mode.parano, sinon rien n'est envoyé.
