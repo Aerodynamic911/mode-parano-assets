@@ -5,6 +5,7 @@ TikTok, Instagram, Facebook et Pinterest restent sur Metricool.
 
 - `jobs/*.json` : un fichier par vidéo. Le workflow `youtube-publish.yml` envoie chaque job de `main` qui n'a pas encore de fichier du même nom dans `results/` (toutes les heures à :13, ou « Run workflow »). Format : en tête de `upload.py`.
 - `results/*.json` : écrit par le workflow (id et lien de la vidéo, date programmée, ou l'erreur).
+- `staging/*.json` : jobs prêts mais NON envoyés ; en déplacer un dans `jobs/` pour l'envoyer.
 - Nom des fichiers : `AAAA-MM-JJ_sujet.json` (date de publication).
 - Toute vidéo programmée part en **privée + publishAt** (`publish_at` en UTC : 18h15 à Paris = 17:15Z en hiver, 16:15Z en été). Un `publish_at` passé ou à moins de 10 min est refusé.
 - Le script vérifie à chaque envoi que le jeton ouvre bien la chaîne @mode.parano (UCFQ5CVKrsTQrYqUDiO40bMQ), sinon rien n'est envoyé.
