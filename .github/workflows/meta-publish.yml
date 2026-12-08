@@ -13,8 +13,7 @@ name: Meta publish (Mode Parano)
 on:
   schedule:
     - cron: "55 10 * * *"   # 12:30 Paris slot
-    - cron: "22 17 * * *"   # 18:57 Paris slot
-    - cron: "25 18 * * *"   # 20:00 Paris slot
+    - cron: "17 17 * * *"   # 18:52 (Reels) and 18:57 (carousels) Paris slots
   push:
     branches: [main]
     paths:
