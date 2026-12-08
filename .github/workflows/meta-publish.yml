@@ -1,0 +1,56 @@
+name: Meta publish (Mode Parano)
+
+# Publishes the job files of .github/meta/jobs/ (branch main) that have no result
+# yet in .github/meta/results/: Facebook Page + Instagram @mode.parano, with the
+# Meta Graph API (app "Channel Publisher"). TikTok and Pinterest stay on Metricool.
+# Facebook posts are scheduled at Facebook as soon as a run sees them (up to 29 days ahead).
+# Instagram cannot be scheduled through the API: the runs below start ~35 min
+# before each Instagram slot and the script waits until the exact time.
+# Times are UTC. Winter (Paris = UTC+1): 20:00 Paris = 19:00Z.
+# From 28/03/2027 (summer time) move every cron one hour earlier.
+# A new Instagram slot needs a new cron line (35 min before, IG_LEAD_MIN = 45).
+# Pushes made by Claude do not start workflows: Claude starts it with "Run workflow" (dispatch).
+on:
+  schedule:
+    - cron: "55 10 * * *"   # 12:30 Paris slot
+    - cron: "22 17 * * *"   # 18:57 Paris slot
+    - cron: "25 18 * * *"   # 20:00 Paris slot
+  push:
+    branches: [main]
+    paths:
+      - ".github/meta/jobs/**"
+  workflow_dispatch:
+
+concurrency:
+  group: meta-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Publish due jobs
+        env:
+          META_PUBLISH_TOKEN_MP: ${{ secrets.META_PUBLISH_TOKEN_MP }}
+        run: python .github/meta/publish.py
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "mode-parano-publish"
+          git config user.email "actions@users.noreply.github.com"
+          git add .github/meta/results
+          if ! git diff --cached --quiet; then
+            git commit --quiet -m "Meta publish results [skip ci]"
+            for i in 1 2 3; do git pull --quiet --rebase origin main && git push --quiet origin HEAD:main && break; sleep 5; done
+          fi
