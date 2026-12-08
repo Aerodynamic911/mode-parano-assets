@@ -1,0 +1,270 @@
+// Flows DM Instagram de Mode Parano (@mode.parano), sans Metricool.
+// Commentaire « MOT » sous un post -> DM 1 avec bouton « Recevoir le lien 🔗 »
+// -> appui sur le bouton -> DM 2 avec le lien (guide, checklist…), clic compté par /r/<flow>.
+// Réglages : flows.json du dépôt (lu en direct), routes post -> flow dans D1.
+// Secrets Cloudflare (jamais dans le dépôt) : META_TOKEN, APP_SECRET, VERIFY_TOKEN.
+import { pickFlow, allowed, parisDay, pick, checkConfig } from "./logic.js";
+
+const RAW = "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main";
+const API = "https://api.github.com/repos/Aerodynamic911/mode-parano-assets/contents";
+
+export default {
+  async fetch(req, env, ctx) {
+    const url = new URL(req.url);
+    const p = url.pathname;
+    if (p === "/webhook" && req.method === "GET") return verifyHandshake(url, env);
+    if (p === "/webhook" && req.method === "POST") return receive(req, env, ctx);
+    if (p.startsWith("/r/")) return click(p.slice(3), env, ctx);
+    if (p === "/stats.json") return stats(env);
+    if (p === "/health") return health(env);
+    return new Response("Mode Parano", { status: 404 });
+  },
+  async scheduled(_ev, env, ctx) {
+    ctx.waitUntil(Promise.all([refreshRoutes(env, true), ensureSubscribed(env)]));
+  },
+};
+
+// ---------- webhook ----------
+function verifyHandshake(url, env) {
+  const ok = url.searchParams.get("hub.mode") === "subscribe" && env.VERIFY_TOKEN &&
+    url.searchParams.get("hub.verify_token") === env.VERIFY_TOKEN;
+  return ok ? new Response(url.searchParams.get("hub.challenge") || "") : new Response("forbidden", { status: 403 });
+}
+
+let ORIGIN = "";
+async function receive(req, env, ctx) {
+  ORIGIN = new URL(req.url).origin;
+  const raw = await req.text();
+  if (!(await signatureOk(raw, req.headers.get("x-hub-signature-256"), env.APP_SECRET)))
+    return new Response("bad signature", { status: 401 });
+  let body;
+  try { body = JSON.parse(raw); } catch { return new Response("bad json", { status: 400 }); }
+  ctx.waitUntil(handle(body, env).catch((e) => log(env, { type: "error", detail: String(e).slice(0, 300) })));
+  return new Response("EVENT_RECEIVED"); // Meta veut une réponse rapide
+}
+
+async function signatureOk(raw, header, secret) {
+  if (!secret || !header || !header.startsWith("sha256=")) return false;
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const mac = new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(raw)));
+  const hex = [...mac].map((b) => b.toString(16).padStart(2, "0")).join("");
+  const given = header.slice(7);
+  if (given.length !== hex.length) return false;
+  let d = 0;
+  for (let i = 0; i < hex.length; i++) d |= hex.charCodeAt(i) ^ given.charCodeAt(i);
+  return d === 0;
+}
+
+async function handle(body, env) {
+  if (body.object !== "instagram") return;
+  for (const entry of body.entry || []) {
+    for (const ch of entry.changes || []) if (ch.field === "comments") await onComment(ch.value || {}, env);
+    for (const m of entry.messaging || []) {
+      if (m.message?.is_echo) continue;
+      const payload = m.postback?.payload || m.message?.quick_reply?.payload;
+      if (payload && payload.startsWith("FLOW:")) await onButton(payload.slice(5), m.sender?.id, env);
+    }
+  }
+}
+
+// ---------- commentaire -> DM 1 ----------
+async function onComment(v, env) {
+  const commentId = v.id, mediaId = v.media?.id, from = v.from || {};
+  if (!commentId || !mediaId || !from.id || from.id === env.IG_USER_ID) return;
+  const fresh = await env.DB.prepare("INSERT OR IGNORE INTO seen (comment_id, ts) VALUES (?, ?)").bind(commentId, now()).run();
+  if (!fresh.meta.changes) return; // Meta renvoie parfois le même événement
+  const cfg = await config(env);
+  let route = await getRoute(env, mediaId);
+  if (!route) { await refreshRoutes(env, false); route = await getRoute(env, mediaId); }
+  const flow = pickFlow(cfg.flows, route, v.text);
+  if (!flow) return;
+  const uh = await hash(from.id, env);
+  if (!allowed(flow, from.username, cfg.test_users)) return log(env, { type: "skipped", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: "flow pas encore ouvert à tous" });
+  await log(env, { type: "comment", flow_id: flow.id, media_id: mediaId, user_hash: uh });
+  const first = await env.DB.prepare("INSERT OR IGNORE INTO sent (flow_id, user_hash, ts) VALUES (?, ?, ?)").bind(flow.id, uh, now()).run();
+  if (!first.meta.changes) return log(env, { type: "skipped", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: "déjà reçu" });
+  const d = cfg.defaults || {};
+  const message = {
+    attachment: { type: "template", payload: { template_type: "button", text: flow.dm1,
+      buttons: [{ type: "postback", title: flow.button_title || d.button_title || "Recevoir le lien 🔗", payload: "FLOW:" + flow.id }] } },
+  };
+  try {
+    try {
+      await graph(env, "POST", "me/messages", { recipient: { comment_id: commentId }, message });
+    } catch (e) {
+      // Secours : même texte avec une « réponse rapide » au lieu du bouton.
+      const quick = { text: flow.dm1, quick_replies: [{ content_type: "text", title: message.attachment.payload.buttons[0].title, payload: "FLOW:" + flow.id }] };
+      await graph(env, "POST", "me/messages", { recipient: { comment_id: commentId }, message: quick });
+      await log(env, { type: "error", flow_id: flow.id, detail: "bouton refusé, réponse rapide envoyée : " + String(e).slice(0, 220) });
+    }
+    await log(env, { type: "dm_sent", flow_id: flow.id, media_id: mediaId, user_hash: uh });
+  } catch (e) {
+    await env.DB.prepare("DELETE FROM sent WHERE flow_id = ? AND user_hash = ?").bind(flow.id, uh).run();
+    return log(env, { type: "dm_error", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: String(e).slice(0, 300) });
+  }
+  const reply = pick(flow.public_replies || d.public_replies, commentId);
+  if (reply) {
+    try {
+      await graph(env, "POST", `${commentId}/replies`, { message: reply });
+      await log(env, { type: "public_reply", flow_id: flow.id, media_id: mediaId });
+    } catch (e) { await log(env, { type: "error", flow_id: flow.id, detail: "réponse publique : " + String(e).slice(0, 250) }); }
+  }
+}
+
+// ---------- bouton -> DM 2 ----------
+async function onButton(flowId, senderId, env) {
+  if (!senderId) return;
+  const cfg = await config(env);
+  const flow = cfg.flows.find((f) => f.id === flowId);
+  if (!flow) return;
+  const uh = await hash(senderId, env);
+  await log(env, { type: "button", flow_id: flow.id, user_hash: uh });
+  const base = env.PUBLIC_BASE || ORIGIN;
+  const message = {
+    attachment: { type: "template", payload: { template_type: "button", text: flow.dm2,
+      buttons: [{ type: "web_url", url: `${base}/r/${encodeURIComponent(flow.id)}`, title: flow.link_button || cfg.defaults?.link_button || "Ouvrir le guide" }] } },
+  };
+  try {
+    await graph(env, "POST", "me/messages", { recipient: { id: senderId }, message });
+    await log(env, { type: "link_sent", flow_id: flow.id, user_hash: uh });
+  } catch (e) {
+    await log(env, { type: "dm_error", flow_id: flow.id, user_hash: uh, detail: "DM 2 : " + String(e).slice(0, 280) });
+  }
+}
+
+// ---------- clic ----------
+async function click(id, env, ctx) {
+  const cfg = await config(env);
+  const flow = cfg.flows.find((f) => f.id === decodeURIComponent(id));
+  if (!flow) return Response.redirect("https://mode-parano.com/", 302);
+  ctx.waitUntil(log(env, { type: "click", flow_id: flow.id }));
+  return Response.redirect(flow.url, 302);
+}
+
+// ---------- stats (chiffres seulement, aucune donnée personnelle) ----------
+async function stats(env) {
+  const { results } = await env.DB.prepare(
+    "SELECT flow_id, day, type, COUNT(*) AS n FROM events WHERE flow_id IS NOT NULL GROUP BY flow_id, day, type ORDER BY day").all();
+  const cfg = await config(env);
+  const flows = {};
+  for (const f of cfg.flows) flows[f.id] = { keyword: f.keyword, title: f.title || "", active: f.active, totals: {}, days: {} };
+  for (const r of results) {
+    const f = (flows[r.flow_id] ||= { keyword: "?", title: "", active: false, totals: {}, days: {} });
+    f.totals[r.type] = (f.totals[r.type] || 0) + r.n;
+    (f.days[r.day] ||= {})[r.type] = r.n;
+  }
+  return json({ generated: now(), flows });
+}
+
+async function health(env) {
+  const cfg = await config(env);
+  const routes = (await env.DB.prepare("SELECT COUNT(*) AS n FROM routes").first()).n;
+  const last = await env.DB.prepare("SELECT ts, type, flow_id, detail FROM events WHERE type IN ('dm_error','error') ORDER BY id DESC LIMIT 5").all();
+  return json({ ok: true, flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, recent_errors: last.results,
+    secrets: { META_TOKEN: !!env.META_TOKEN, APP_SECRET: !!env.APP_SECRET, VERIFY_TOKEN: !!env.VERIFY_TOKEN } });
+}
+
+// ---------- réglages ----------
+let memo = null;
+async function config(env) {
+  if (memo && Date.now() - memo.t < 60_000) return memo.cfg;
+  let cfg = null;
+  try {
+    const r = await fetch(env.CONFIG_URL || `${RAW}/flows-dm/flows.json`, { cf: { cacheTtl: 60 } });
+    if (r.ok) {
+      cfg = await r.json();
+      if (checkConfig(cfg).length) cfg = null; // fichier cassé : on garde la dernière bonne copie
+      else await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES ('flows', ?)").bind(JSON.stringify(cfg)).run();
+    }
+  } catch { /* GitHub injoignable */ }
+  if (!cfg) {
+    const row = await env.DB.prepare("SELECT v FROM kv WHERE k = 'flows'").first();
+    cfg = row ? JSON.parse(row.v) : { flows: [] };
+  }
+  memo = { t: Date.now(), cfg };
+  return cfg;
+}
+
+async function getRoute(env, mediaId) {
+  return env.DB.prepare("SELECT flow_id FROM routes WHERE media_id = ?").bind(mediaId).first();
+}
+
+// Relie chaque post à son flow : media_ids écrits à la main, ou jobs publiés par l'API
+// (.github/meta/results/<job>.json -> ig_media_id). Hors cron : au plus une fois par minute.
+async function refreshRoutes(env, force) {
+  if (!force) {
+    const row = await env.DB.prepare("SELECT v FROM kv WHERE k = 'routes_at'").first();
+    if (row && Date.now() - Number(row.v) < 60_000) return;
+  }
+  await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES ('routes_at', ?)").bind(String(Date.now())).run();
+  memo = null;
+  const cfg = await config(env);
+  const known = new Map((await env.DB.prepare("SELECT media_id, source FROM routes").all()).results.map((r) => [r.source, r.media_id]));
+  const stmts = [];
+  for (const f of cfg.flows) {
+    for (const m of f.media_ids || []) stmts.push(upsertRoute(env, m, f.id, "manuel"));
+    for (const job of f.jobs || []) {
+      if (known.has(job)) { stmts.push(upsertRoute(env, known.get(job), f.id, job)); continue; }
+      const res = await jobResult(job, env);
+      if (res?.status === "ok" && res.ig_media_id) stmts.push(upsertRoute(env, res.ig_media_id, f.id, job));
+    }
+  }
+  if (stmts.length) await env.DB.batch(stmts);
+}
+
+function upsertRoute(env, mediaId, flowId, source) {
+  return env.DB.prepare("INSERT OR REPLACE INTO routes (media_id, flow_id, source, updated) VALUES (?, ?, ?, ?)").bind(String(mediaId), flowId, source, now());
+}
+
+async function jobResult(job, env) {
+  // API GitHub (pas de cache, résultat visible dès le commit), puis raw en secours.
+  if (!env.RESULTS_URL) try {
+    const r = await fetch(`${API}/.github/meta/results/${encodeURIComponent(job)}?ref=main`, {
+      headers: { "User-Agent": "mp-flows-dm", Accept: "application/vnd.github.raw+json", ...(env.GITHUB_TOKEN ? { Authorization: `Bearer ${env.GITHUB_TOKEN}` } : {}) } });
+    if (r.ok) return await r.json();
+    if (r.status === 404) return null;
+  } catch { /* secours */ }
+  const r = await fetch(`${env.RESULTS_URL || RAW + "/.github/meta/results"}/${encodeURIComponent(job)}`);
+  return r.ok ? r.json() : null;
+}
+
+// Abonne la page aux événements Instagram si ce n'est pas déjà fait (cron).
+async function ensureSubscribed(env) {
+  if (!env.META_TOKEN || !env.PAGE_ID) return;
+  try {
+    const cur = await graph(env, "GET", `${env.PAGE_ID}/subscribed_apps`);
+    const mine = (cur.data || []).find((a) => a.id === env.APP_ID);
+    const need = (env.SUBSCRIBE_FIELDS || "feed,messages,messaging_postbacks").split(",");
+    if (!mine || need.some((f) => !(mine.subscribed_fields || []).includes(f)))
+      await graph(env, "POST", `${env.PAGE_ID}/subscribed_apps`, { subscribed_fields: need.join(",") });
+  } catch (e) { await log(env, { type: "error", detail: "abonnement : " + String(e).slice(0, 250) }); }
+}
+
+// ---------- outils ----------
+async function graph(env, method, path, body) {
+  const v = env.GRAPH_VERSION || "v26.0";
+  const u = new URL(`${env.GRAPH_BASE || "https://graph.facebook.com"}/${v}/${path}`);
+  const init = { method, headers: { Authorization: `Bearer ${env.META_TOKEN}` } };
+  if (method === "GET") for (const [k, val] of Object.entries(body || {})) u.searchParams.set(k, val);
+  else { init.headers["Content-Type"] = "application/json"; init.body = JSON.stringify(body || {}); }
+  const r = await fetch(u, init);
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) {
+    const e = data.error || {};
+    throw new Error(`Graph ${r.status} ${e.code || ""}/${e.error_subcode || ""}: ${e.message || "?"}`);
+  }
+  return data;
+}
+
+async function hash(id, env) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode((env.APP_SECRET || "") + ":" + id));
+  return [...new Uint8Array(d)].slice(0, 12).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function log(env, e) {
+  return env.DB.prepare("INSERT INTO events (ts, day, flow_id, media_id, type, user_hash, detail) VALUES (?, ?, ?, ?, ?, ?, ?)")
+    .bind(now(), parisDay(), e.flow_id || null, e.media_id || null, e.type, e.user_hash || null, e.detail || null).run();
+}
+
+const now = () => new Date().toISOString().replace(/\.\d+Z$/, "Z");
+const json = (o) => new Response(JSON.stringify(o, null, 1), { headers: { "Content-Type": "application/json; charset=utf-8", "Access-Control-Allow-Origin": "*" } });

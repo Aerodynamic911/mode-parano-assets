@@ -1,0 +1,68 @@
+// Fonctions pures (testées par test/logic.test.mjs)
+
+export function norm(s) {
+  return (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase();
+}
+
+// Le mot-clé doit être un mot entier du commentaire (« box ! » oui, « boxe » non).
+export function matches(text, keyword) {
+  const t = " " + norm(text).replace(/[^A-Z0-9]+/g, " ") + " ";
+  const k = norm(keyword).replace(/[^A-Z0-9]+/g, " ").trim();
+  return k.length > 0 && t.includes(" " + k + " ");
+}
+
+// Le flow qui répond à ce commentaire sous ce post, ou null.
+// Règle de Julien : un mot-clé ne marche que sous SON post (routes media_id -> flow).
+export function pickFlow(flows, route, text) {
+  if (!route) return null;
+  const f = flows.find((x) => x.id === route.flow_id);
+  if (!f || !f.active) return null;
+  return matches(text, f.keyword) ? f : null;
+}
+
+// "test" = seulement les comptes testeurs ; true = tout le monde.
+export function allowed(flow, username, testUsers) {
+  if (flow.active === true) return true;
+  if (flow.active === "test") return (testUsers || []).map((u) => u.toLowerCase()).includes((username || "").toLowerCase());
+  return false;
+}
+
+export function parisDay(d = new Date()) {
+  return new Intl.DateTimeFormat("fr-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+}
+
+export function pick(list, seed) {
+  if (!list || !list.length) return null;
+  let h = 0;
+  for (const c of String(seed)) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return list[h % list.length];
+}
+
+// Vérifie que flows.json est utilisable ; renvoie la liste des problèmes.
+export function checkConfig(cfg) {
+  const errs = [];
+  const ids = new Set();
+  const media = new Map();
+  for (const f of cfg.flows || []) {
+    const where = `flow ${f.id || "?"}`;
+    if (!f.id) errs.push(`${where}: id manquant`);
+    if (ids.has(f.id)) errs.push(`${where}: id en double`);
+    ids.add(f.id);
+    if (!f.keyword) errs.push(`${where}: keyword manquant`);
+    if (![true, false, "test"].includes(f.active)) errs.push(`${where}: active doit être true, false ou "test"`);
+    if (!f.dm1 || f.dm1.length > 640) errs.push(`${where}: dm1 vide ou plus de 640 caractères`);
+    if (!f.dm2 || f.dm2.length > 640) errs.push(`${where}: dm2 vide ou plus de 640 caractères`);
+    if (!/^https:\/\//.test(f.url || "")) errs.push(`${where}: url https manquante`);
+    if (/\d+[,.]?\d*\s?(€|eur)/i.test((f.dm1 || "") + (f.dm2 || ""))) errs.push(`${where}: pas de prix dans les DM`);
+    const posts = (f.jobs || []).length + (f.media_ids || []).length;
+    if (!posts) errs.push(`${where}: relié à aucun post (jobs ou media_ids)`);
+    for (const m of f.media_ids || []) {
+      if (media.has(m)) errs.push(`${where}: post ${m} déjà relié au flow ${media.get(m)}`);
+      media.set(m, f.id);
+    }
+    const bt = f.button_title || cfg.defaults?.button_title || "";
+    const lb = f.link_button || cfg.defaults?.link_button || "";
+    if ([...bt].length > 20 || [...lb].length > 20) errs.push(`${where}: titre de bouton de plus de 20 caractères`);
+  }
+  return errs;
+}
