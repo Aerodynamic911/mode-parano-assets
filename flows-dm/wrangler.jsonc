@@ -11,7 +11,8 @@
     "PAGE_ID": "1163345373534617",
     "APP_ID": "1485833153193181",
     "GRAPH_VERSION": "v26.0",
-    "PUBLIC_BASE": ""
+    "PUBLIC_BASE": "https://mp-flows-dm.benichoujulien.workers.dev",
+    "PUBLIC_WEBHOOK": "https://mp-flows-dm.benichoujulien.workers.dev/webhook"
   },
   "d1_databases": [
     { "binding": "DB", "database_name": "mp-flows-dm", "database_id": "REMPLI_AU_DEPLOIEMENT" }

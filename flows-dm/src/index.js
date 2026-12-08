@@ -17,10 +17,11 @@ export default {
     if (p.startsWith("/r/")) return click(p.slice(3), env, ctx);
     if (p === "/stats.json") return stats(env);
     if (p === "/health") return health(env);
+    if (p === "/setup" && req.method === "POST") { await ensureAppSubscription(env); return health(env); }
     return new Response("Mode Parano", { status: 404 });
   },
   async scheduled(_ev, env, ctx) {
-    ctx.waitUntil(Promise.all([refreshRoutes(env, true), ensureSubscribed(env)]));
+    ctx.waitUntil(Promise.all([refreshRoutes(env, true), ensureAppSubscription(env), ensureSubscribed(env)]));
   },
 };
 
@@ -160,7 +161,8 @@ async function health(env) {
   const cfg = await config(env);
   const routes = (await env.DB.prepare("SELECT COUNT(*) AS n FROM routes").first()).n;
   const last = await env.DB.prepare("SELECT ts, type, flow_id, detail FROM events WHERE type IN ('dm_error','error') ORDER BY id DESC LIMIT 5").all();
-  return json({ ok: true, flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, recent_errors: last.results,
+  const sub = await env.DB.prepare("SELECT v FROM kv WHERE k = 'app_sub'").first();
+  return json({ ok: true, webhook_meta: sub ? JSON.parse(sub.v) : "pas encore tenté", flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, recent_errors: last.results,
     secrets: { META_TOKEN: !!env.META_TOKEN, APP_SECRET: !!env.APP_SECRET, VERIFY_TOKEN: !!env.VERIFY_TOKEN } });
 }
 
@@ -226,6 +228,29 @@ async function jobResult(job, env) {
   } catch { /* secours */ }
   const r = await fetch(`${env.RESULTS_URL || RAW + "/.github/meta/results"}/${encodeURIComponent(job)}`);
   return r.ok ? r.json() : null;
+}
+
+// Inscrit le webhook dans l'appli Meta (objet instagram) avec APP_SECRET et VERIFY_TOKEN,
+// sans que personne n'ait à recopier ces valeurs. Refait seulement si l'adresse ou les champs changent.
+const IG_FIELDS = ["comments", "messages", "messaging_postbacks"];
+async function ensureAppSubscription(env) {
+  if (!env.APP_SECRET || !env.VERIFY_TOKEN || !env.APP_ID || !env.PUBLIC_WEBHOOK) return;
+  const want = `${env.PUBLIC_WEBHOOK}|${IG_FIELDS.join(",")}`;
+  const row = await env.DB.prepare("SELECT v FROM kv WHERE k = 'app_sub'").first();
+  if (row && JSON.parse(row.v).want === want && JSON.parse(row.v).ok) return;
+  const appToken = `${env.APP_ID}|${env.APP_SECRET}`;
+  let res;
+  try {
+    const r = await fetch(`${env.GRAPH_BASE || "https://graph.facebook.com"}/${env.GRAPH_VERSION || "v26.0"}/${env.APP_ID}/subscriptions`, {
+      method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({ object: "instagram", callback_url: env.PUBLIC_WEBHOOK, fields: IG_FIELDS.join(","),
+        verify_token: env.VERIFY_TOKEN, include_values: "true", access_token: appToken }) });
+    const data = await r.json().catch(() => ({}));
+    res = r.ok ? { ok: true } : { ok: false, error: `${r.status} ${data.error?.code || ""}: ${data.error?.message || "?"}` };
+  } catch (e) { res = { ok: false, error: String(e).slice(0, 200) }; }
+  res.want = want; res.at = now();
+  if (res.error) res.error = res.error.split(env.APP_SECRET).join("***");
+  await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES ('app_sub', ?)").bind(JSON.stringify(res)).run();
 }
 
 // Abonne la page aux événements Instagram si ce n'est pas déjà fait (cron).
