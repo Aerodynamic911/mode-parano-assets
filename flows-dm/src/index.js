@@ -162,7 +162,17 @@ async function health(env) {
   const routes = (await env.DB.prepare("SELECT COUNT(*) AS n FROM routes").first()).n;
   const last = await env.DB.prepare("SELECT ts, type, flow_id, detail FROM events WHERE type IN ('dm_error','error') ORDER BY id DESC LIMIT 5").all();
   const sub = await env.DB.prepare("SELECT v FROM kv WHERE k = 'app_sub'").first();
-  return json({ ok: true, webhook_meta: sub ? JSON.parse(sub.v) : "pas encore tenté", flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, recent_errors: last.results,
+  let token = "absent";
+  if (env.META_TOKEN && env.APP_SECRET) try {
+    const r = await fetch(`${env.GRAPH_BASE || "https://graph.facebook.com"}/${env.GRAPH_VERSION || "v26.0"}/debug_token?` +
+      new URLSearchParams({ input_token: env.META_TOKEN, access_token: `${env.APP_ID}|${env.APP_SECRET}` }));
+    const d = (await r.json()).data || {};
+    token = { valid: d.is_valid, type: d.type, app_ok: d.app_id === env.APP_ID, page_ok: d.profile_id ? d.profile_id === env.PAGE_ID : undefined,
+      expires: d.expires_at ? (d.expires_at === 0 ? "jamais" : new Date(d.expires_at * 1000).toISOString()) : "jamais", scopes: d.scopes,
+      missing: ["instagram_basic", "instagram_manage_comments", "instagram_manage_messages", "pages_manage_metadata"].filter((x) => !(d.scopes || []).includes(x)),
+      error: d.error?.message };
+  } catch (e) { token = "vérification impossible : " + String(e).slice(0, 100); }
+  return json({ ok: true, webhook_meta: sub ? JSON.parse(sub.v) : "pas encore tenté", meta_token: token, flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, recent_errors: last.results,
     secrets: { META_TOKEN: !!env.META_TOKEN, APP_SECRET: !!env.APP_SECRET, VERIFY_TOKEN: !!env.VERIFY_TOKEN } });
 }
 
