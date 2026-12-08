@@ -1,0 +1,48 @@
+{
+  "network": "facebook",
+  "metricool_id": 450659144,
+  "metricool_uuid": "4604299149183962969",
+  "publish_at": "2027-01-01T11:30:00Z",
+  "paris": "01/01 12:30",
+  "caption": "31 décembre. Avant de sortir, une dernière chose : ton téléphone Android est-il vraiment réglé pour 2027 ?\n\n5 réglages simples, sans rien installer, pour sécuriser ton Android ce soir. Les noms des menus peuvent varier selon ta version.\n\nFais défiler pour le détail.\n\nDes guides pas à pas, gratuits, sur le site : https://mode-parano.com/guides/\n\n#android #réglages #cybersécurité #vieprivée #téléphone",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-15787801303138594919.jpeg",
+      "meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-4875767377277994349.jpeg",
+      "meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-5810538546531862447.jpeg",
+      "meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-9172965782549583832.jpeg",
+      "meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-178959741899903564.jpeg",
+      "meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-830945963665019666.jpeg",
+      "meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-310899074846937499.jpeg",
+      "meta-api/2027-01-01_1230_decembre-avant-sortir-une-derniere_fb/07.jpeg"
+    ]
+  ]
+}

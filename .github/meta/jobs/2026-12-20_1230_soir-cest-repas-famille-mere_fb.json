@@ -1,0 +1,48 @@
+{
+  "network": "facebook",
+  "metricool_id": 450658316,
+  "metricool_uuid": "6818347068951512008",
+  "publish_at": "2026-12-20T11:30:00Z",
+  "paris": "20/12 12:30",
+  "caption": "Ce soir, c’est le repas de famille. Ta mère te dit : « J’ai reçu un message de ton frère, il a changé de numéro et il a besoin d’un petit service. »\n\nAvant Noël, les arnaques visent surtout les parents et grands-parents. Voici les 5 à leur expliquer, et la parade de chacune.\n\nFais défiler pour le détail.\n\nDes guides pas à pas, gratuits, sur le site : https://mode-parano.com/guides/\n\n#arnaque #seniors #cybersécurité #famille #vieprivée",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-11769071197068021318.jpeg",
+      "meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10556731288713134530.jpeg",
+      "meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-7406272481356185593.jpeg",
+      "meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-2030635217879762688.jpeg",
+      "meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-10515696507561746608.jpeg",
+      "meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-369032602565356651.jpeg",
+      "meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202612/7535247-file-8025112092826285454.jpeg",
+      "meta-api/2026-12-20_1230_soir-cest-repas-famille-mere_fb/07.jpeg"
+    ]
+  ]
+}

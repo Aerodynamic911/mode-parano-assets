@@ -35,11 +35,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: .github
+          sparse-checkout: |
+            .github
+            meta-api
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install --quiet requests
+      - name: Copy job media into the repo (meta-api/)
+        run: |
+          python .github/meta/mirror.py
+          git config user.name "mode-parano-publish"
+          git config user.email "actions@users.noreply.github.com"
+          git add meta-api
+          if ! git diff --cached --quiet; then
+            git commit --quiet -m "Meta media copy [skip ci]"
+            for i in 1 2 3; do git pull --quiet --rebase origin main && git push --quiet origin HEAD:main && break; sleep 5; done
+            sleep 20
+          fi
       - name: Publish due jobs
         env:
           META_PUBLISH_TOKEN_MP: ${{ secrets.META_PUBLISH_TOKEN_MP }}
@@ -47,8 +60,6 @@ jobs:
       - name: Commit results
         if: always()
         run: |
-          git config user.name "mode-parano-publish"
-          git config user.email "actions@users.noreply.github.com"
           git add .github/meta/results
           if ! git diff --cached --quiet; then
             git commit --quiet -m "Meta publish results [skip ci]"

@@ -1,0 +1,48 @@
+{
+  "network": "facebook",
+  "metricool_id": 446304811,
+  "metricool_uuid": "-3154738720727350528",
+  "publish_at": "2026-12-17T11:30:00Z",
+  "paris": "17/12 12:30",
+  "caption": "Qui te voit, qui t'écrit, qui est connecté à ton compte Instagram ? Tout se règle en quelques minutes. Voici les 5 points à vérifier. Compte 4 minutes.\n\nFais défiler pour les 5 réglages pas à pas.\n\nLe guide complet, gratuit : https://mode-parano.com/guides/reglages-instagram/\n\n#instagram #vieprivée #cybersécurité #réseauxsociaux",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-1936484943066768369.jpeg",
+      "meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-16637563048430665137.jpeg",
+      "meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-1747631707236893797.jpeg",
+      "meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-4625740505148303728.jpeg",
+      "meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-9600240121857160439.jpeg",
+      "meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-12995047497675642988.jpeg",
+      "meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-2536705203826630784.jpeg",
+      "meta-api/2026-12-17_1230_qui-voit-qui-ecrit-qui_fb/07.jpeg"
+    ]
+  ]
+}

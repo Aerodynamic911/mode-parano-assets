@@ -1,0 +1,48 @@
+{
+  "network": "facebook",
+  "metricool_id": 446302312,
+  "metricool_uuid": "4590770165481816123",
+  "publish_at": "2026-12-10T11:30:00Z",
+  "paris": "10/12 12:30",
+  "caption": "Ta box est la porte d'entrée de tous les appareils de la maison : téléphones, ordinateurs, caméras, télévisions. Ces 5 réglages ferment les failles les plus courantes. Compte 5 minutes.\n\nFais défiler pour les 5 réglages pas à pas.\n\nLe guide complet, gratuit : https://mode-parano.com/guides/reglages-box/\n\n#box #wifi #vieprivée #cybersécurité",
+  "type": "carousel",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/07.jpeg"
+  ],
+  "source_media": [
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-4917073339797227745.jpeg",
+      "meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/01.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-18421599811573121741.jpeg",
+      "meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/02.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-1171471860567386301.jpeg",
+      "meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/03.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-9018686237638582140.jpeg",
+      "meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/04.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-3464089255101141836.jpeg",
+      "meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/05.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-9504073329001713860.jpeg",
+      "meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/06.jpeg"
+    ],
+    [
+      "https://static.metricool.com/planner/202611/7535247-file-8948663391079355094.jpeg",
+      "meta-api/2026-12-10_1230_box-est-porte-entree-tous_fb/07.jpeg"
+    ]
+  ]
+}

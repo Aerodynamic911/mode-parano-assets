@@ -14,3 +14,5 @@ TikTok et Pinterest restent sur Metricool. YouTube : voir `.github/publish/`.
 - Le script vérifie que le jeton ouvre bien la page reliée à @mode.parano, sinon rien n'est envoyé.
 - Secret : `META_PUBLISH_TOKEN_MP` (jeton de page Mode Parano, permanent). Jamais sa valeur ici.
 - Pushes faits par Claude : ils ne lancent pas le workflow, le lancer avec « Run workflow » (dispatch).
+- Médias venus de Metricool : le job liste `source_media` ([adresse Metricool, chemin du dépôt]) ; le workflow copie d'abord les fichiers dans `meta-api/<job>/` (mirror.py), puis publie avec l'adresse brute du dépôt.
+- Champs informatifs des jobs repris de Metricool (ignorés par l'envoi) : `metricool_id`, `metricool_uuid`, `paris`, `flow_keyword` (mot-clé du flow DM à relier au post publié, voir le registre mode-parano).
