@@ -1,0 +1,31 @@
+{
+  "id": "52",
+  "title": "Cartes cadeaux : l'arnaque de Noël",
+  "keyword": "CADEAU",
+  "keywords": [
+    "cadeaux"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Les arnaques de fin d'année et les bons réflexes :\n\n🎁 Cartes cadeaux : ne donne jamais les codes à quelqu'un qui te les demande par message.\n\n📦 Faux colis : vérifie sur le site officiel du transporteur, jamais via le lien du SMS.\n\n📞 Proche en détresse : rappelle-le sur son numéro habituel.\n\n🏆 Gain surprise : tu n'as rien demandé ni joué ? C'est une arnaque.\n\n💳 Paie avec un moyen sécurisé.\n\nSignale les SMS au 33700 et les arnaques sur cybermalveillance.gouv.fr.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm52",
+  "public_replies": [
+    "{username} les arnaques de fin d'année sont dans tes DM 📩",
+    "Envoyé ! Fêtes tranquilles 🎁",
+    "{username} regarde tes messages privés 👀",
+    "Personne de légitime ne paie en cartes cadeaux. Tout est en DM 🎄",
+    "C'est parti en DM ! À transférer à tes parents avant Noël 🔁",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Faux colis, faux proche, faux gain : les 3 sont en DM 🚩",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM avant de faire tes courses de Noël 🛍️"
+  ],
+  "metricool": {
+    "flow_id": 13194,
+    "post": "2026-11-28 19:05",
+    "caption": "« Maman, j'ai besoin d'un service urgent, tu peux acheter des cartes c…"
+  }
+}

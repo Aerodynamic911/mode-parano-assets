@@ -1,0 +1,29 @@
+{
+  "id": "60",
+  "title": "Gestionnaire de mots de passe (NordPass)",
+  "keyword": "NORDPASS",
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt. Appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà, comme promis ! 🔐\n\nNordPass range tes mots de passe dans un coffre chiffré : tu n'en retiens qu'un seul. Il existe une version gratuite (un appareil à la fois) et une payante pour tous tes appareils.\n\nÀ savoir avant de t'abonner :\n• les meilleurs prix demandent souvent un engagement de 2 ans ;\n• son audit indépendant date de 2020 ;\n• Bitwarden et KeePass existent en gratuit.\n\nVérifie le prix du moment sur la page. Et active la double authentification sur tes comptes importants 🙂",
+  "link_button": "Voir l'offre",
+  "url": "https://www.tkqlhce.com/click-101916059-13977273?sid=dm60",
+  "public_replies": [
+    "{username} le guide est dans tes DM 🔐",
+    "Bien reçu ! Regarde tes messages 📩",
+    "{username} avec plaisir, c'est en message privé 🙂",
+    "Un seul mot de passe à retenir, les autres sont rangés. Tout est en DM",
+    "C'est parti en DM 📲",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📩",
+    "Gratuit ou payant, les deux options sont en DM 😉",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 👀"
+  ],
+  "metricool": {
+    "flow_id": 17620,
+    "post": "2026-10-31 19:06",
+    "caption": "Un mot de passe unique pour chaque compte, c'est impossible à retenir…"
+  },
+  "a_completer": "vérifier le paramètre sid du lien NordPass (Julien)"
+}

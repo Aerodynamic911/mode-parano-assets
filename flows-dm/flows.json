@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "about": "Flows DM Instagram de @mode.parano. Un flow = un mot-clé relié à SES posts (jobs publiés par l'API ou media_ids). active : false (coupé), \"test\" (seulement test_users), true (tout le monde, seulement après avoir coupé le flow Metricool du même post). Pas de prix dans les DM, pas de lien dans dm1, pas de mention d'affiliation.",
+  "about": "Flows DM Instagram de @mode.parano. Fichier GÉNÉRÉ par build.mjs à partir de flows/*.json (un fichier par flow) et flows/_reglages.json : modifier ces fichiers, puis node flows-dm/build.mjs. Un flow = un mot-clé relié à SES posts (jobs publiés par l'API ou media_ids). active : false (coupé), \"test\" (seulement test_users), true (tout le monde, seulement après avoir coupé le flow Metricool du même post). Pas de prix dans les DM, pas de lien dans dm1, pas de mention d'affiliation. public_replies : servies à tour de rôle, {username} devient @pseudo. delays (secondes, [min, max]) : délai aléatoire avant le DM 1 (après le commentaire repéré), avant la réponse publique (après le DM 1), avant le DM 2 (après le bouton, 25 s au plus).",
   "test_users": [
     "quizzle.app"
   ],
@@ -11,7 +11,21 @@
       "C'est parti en DM 📩",
       "Je t'ai envoyé ça en message privé 📩",
       "Regarde tes messages 📩"
-    ]
+    ],
+    "delays": {
+      "dm1": [
+        60,
+        240
+      ],
+      "public": [
+        60,
+        420
+      ],
+      "dm2": [
+        4,
+        15
+      ]
+    }
   },
   "flows": [
     {
@@ -28,7 +42,1283 @@
       "url": "https://mode-parano.com/checklist/?utm_source=dmtest",
       "public_replies": [
         "Test : envoyé en DM 📩"
-      ]
+      ],
+      "fichier": "00-test.json"
+    },
+    {
+      "id": "23",
+      "title": "Sécurise ton compte Instagram",
+      "keyword": "INSTA",
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta checklist sécurité Instagram (10 min) :\n\n1️⃣ Un mot de passe unique, rien qu'à Insta (Bitwarden le crée et le retient).\n\n2️⃣ Double authentification par appli (2FAS), pas par SMS : Réglages > Sécurité.\n\n3️⃣ Activité de connexion : déconnecte tout appareil inconnu.\n\n4️⃣ Applis et sites web : retire ce que tu n'utilises plus.\n\n5️⃣ Email et téléphone de récupération à jour.\n\n⚠️ Meta ne t'enverra jamais un mail qui menace de supprimer ton compte avec un lien à cliquer.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reglages-instagram/?utm_source=dm23",
+      "public_replies": [
+        "{username} c'est parti, ta checklist sécurité est dans tes DM 📩",
+        "Envoyé en DM ! 10 minutes de réglages, des mois d'ennuis évités 🔒",
+        "{username} regarde tes messages privés, tout y est 👀",
+        "Récupérer un compte volé prend des mois. Le protéger, 10 minutes. C'est dans tes DM 📩",
+        "C'est dans ta boîte de réception ! Commence par la double authentification 😉",
+        "{username} checklist envoyée en DM, coche les 5 cases ce soir ✅",
+        "Les vieilles applis connectées, c'est la faille que tout le monde oublie. Le détail est en DM 🔍",
+        "Hop, envoyé en privé 📩 Le faux mail « violation de copyright », on en parle aussi",
+        "{username} je t'ai tout envoyé en message privé 🔐",
+        "Bien reçu ! Va voir tes DM, la checklist t'attend 📲"
+      ],
+      "metricool": {
+        "flow_id": 13157,
+        "post": "2026-09-05 19:03",
+        "caption": "Ironique de lire ça sur Instagram ? Peut-être. Indispensable ? Certain…"
+      },
+      "fichier": "23-securite-instagram.json"
+    },
+    {
+      "id": "24",
+      "title": "L'arnaque au faux support technique",
+      "keyword": "SUPPORT",
+      "keywords": [
+        "supports"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 3 règles d'or, à partager à tes proches :\n\n1️⃣ Personne n'appelle pour un virus. Microsoft, Apple, ta banque, ton opérateur : jamais.\n\n2️⃣ Jamais de prise en main à distance (AnyDesk, TeamViewer…) pour un inconnu.\n\n3️⃣ Popup alarmante = on ferme le navigateur. L'ordi va bien, la popup EST l'arnaque.\n\n🚨 Si un proche s'est fait avoir : couper internet, faire opposition à la banque, changer les mots de passe depuis un autre appareil, porter plainte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm24",
+      "public_replies": [
+        "{username} c'est dans tes DM, les 3 règles d'or 📩",
+        "Envoyé ! Transfère-le à tes parents, c'est eux qu'on vise en premier 👵👴",
+        "{username} regarde tes messages privés 👀",
+        "Microsoft ne t'appellera jamais. Jamais. Tout est en DM 📩",
+        "La popup fait peur, et la peur fait appeler. Le réflexe à avoir est dans tes DM 🧠",
+        "{username} guide envoyé en privé, à partager sans modération 🔁",
+        "C'est parti en DM ! Retiens au moins la règle n°2 😉",
+        "Hop, dans ta boîte de réception 📲",
+        "{username} envoyé ! Et si un proche s'est fait avoir, la marche à suivre y est aussi",
+        "Reçu 👍 Va voir tes DM, ça peut sauver les économies de quelqu'un"
+      ],
+      "metricool": {
+        "flow_id": 13158,
+        "post": "2026-09-08 19:05",
+        "caption": "« Votre ordinateur est infecté. Appelez immédiatement le support Micro…"
+      },
+      "fichier": "24-faux-support-technique.json"
+    },
+    {
+      "id": "25",
+      "title": "Ta box Wi-Fi",
+      "keyword": "BOX",
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le check-up de ta box en 10 minutes :\n\n1️⃣ Ouvre l'interface : 192.168.1.1 dans ton navigateur (ou l'adresse au dos de la box).\n\n2️⃣ Change le mot de passe admin, c'est le plus important.\n\n3️⃣ Chiffrement : WPA2 minimum, WPA3 si possible.\n\n4️⃣ Désactive le WPS, une faille connue.\n\n5️⃣ Active le réseau invité pour tes visiteurs.\n\n🔍 Bonus : regarde les appareils connectés. Un inconnu ? Change le mot de passe Wi-Fi.\n\nUne question sur ta box (Orange, Free, SFR, Bouygues) ? Réponds ici avec ton opérateur.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reglages-box/?utm_source=dm25",
+      "public_replies": [
+        "{username} le check-up de ta box est dans tes DM 📩",
+        "Envoyé ! 10 minutes ce soir et ton réseau est propre 🔒",
+        "{username} regarde tes messages privés 👀",
+        "admin/admin, c'est encore la norme chez beaucoup… Le correctif est en DM 😅",
+        "C'est parti en DM ! Commence par le mot de passe admin 😉",
+        "{username} envoyé, et dis-moi ton opérateur si tu bloques",
+        "Le WPS activé par défaut, on en parle dans ton DM 📲",
+        "Hop, dans ta boîte de réception 📩",
+        "{username} tout est en privé, à toi de jouer 💪",
+        "Reçu ! Va voir tes DM, ta box va te dire merci 📡"
+      ],
+      "metricool": {
+        "flow_id": 13160,
+        "post": "2026-09-11 19:04",
+        "caption": "Quand as-tu ouvert l'interface de ta box pour la dernière fois ? Jamai…"
+      },
+      "fichier": "25-box-wifi.json"
+    },
+    {
+      "id": "26",
+      "title": "Les objets connectés",
+      "keyword": "MAISON",
+      "keywords": [
+        "maisons"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. La checklist maison connectée :\n\n🔊 Enceintes : bouton mute quand tu ne t'en sers pas, historique vocal effacé souvent.\n\n📺 TV : désactive « ACR », « données d'usage » et « pubs personnalisées ».\n\n📷 Caméras : change le mot de passe d'usine, active la double authentification, coupe l'accès à distance inutile.\n\n🤖 Aspirateur robot : refuse le partage de données et la carte dans le cloud.\n\n✅ Règle d'or : chaque objet a un mot de passe d'usine. Change-les TOUS.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir la checklist",
+      "url": "https://mode-parano.com/checklist/?utm_source=dm26",
+      "public_replies": [
+        "{username} la checklist maison connectée est dans tes DM 📩",
+        "Envoyé ! Le souci, ce n'est pas les objets, c'est la config d'usine 😉",
+        "{username} regarde tes messages privés 👀",
+        "Ta TV analyse peut-être ce que tu regardes… Le réglage est en DM 📺",
+        "C'est parti en DM ! Commence par les caméras 📷",
+        "{username} envoyé en privé, un objet à la fois 💪",
+        "Hop, dans ta boîte de réception 📲",
+        "Les mots de passe d'usine, c'est la faille n°1. Tout est en DM 🔐",
+        "{username} checklist envoyée ✅",
+        "Reçu ! Va voir tes DM, ta maison sera un peu moins bavarde 🏠"
+      ],
+      "metricool": {
+        "flow_id": 13162,
+        "post": "2026-09-14 19:06",
+        "caption": "Enceinte connectée, TV intelligente, aspirateur robot, caméras, jouets…"
+      },
+      "fichier": "26-objets-connectes.json"
+    },
+    {
+      "id": "27",
+      "title": "L'arnaque à la voix clonée",
+      "keyword": "VOIX",
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le pare-feu familial en 3 règles :\n\n1️⃣ Un mot de code secret, connu de ta famille seulement. Demande d'argent urgente au téléphone ? On demande le code. Un clone de voix ne le connaît pas.\n\n2️⃣ Raccroche et rappelle ton proche sur SON numéro habituel.\n\n3️⃣ Urgence + argent = alarme. C'est LA signature de l'arnaque.\n\n👵 Parles-en à tes parents et grands-parents AVANT qu'ils reçoivent ce genre d'appel. Transfère-leur ce message.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm27",
+      "public_replies": [
+        "{username} le pare-feu familial est dans tes DM 📩",
+        "Envoyé ! 3 secondes de voix suffisent pour un clone, la parade est en DM 🎙️",
+        "{username} regarde tes messages privés 👀",
+        "C'est parti en DM ! Le mot de code, c'est à faire dès ce soir en famille 👨‍👩‍👧",
+        "La parade date d'avant internet et marche toujours. Tout est en DM 😉",
+        "{username} envoyé, à transférer à tes parents 🔁",
+        "Hop, dans ta boîte de réception 📲",
+        "Urgence + argent = alarme. Le détail est dans tes DM 🚨",
+        "{username} tout est en privé 🔒",
+        "Reçu ! Va voir tes DM et parles-en à ta famille 💬"
+      ],
+      "metricool": {
+        "flow_id": 13163,
+        "post": "2026-09-17 19:06",
+        "caption": "« Maman, j'ai eu un accident, j'ai besoin d'argent tout de suite. »…"
+      },
+      "fichier": "27-voix-clonee.json"
+    },
+    {
+      "id": "28",
+      "title": "Piraté ? Le plan d'urgence",
+      "keyword": "URGENCE",
+      "keywords": [
+        "urgences"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Voici le plan d'urgence, garde ce message.\n\nLes 60 premières minutes :\n1️⃣ Change le mot de passe DEPUIS UN AUTRE APPAREIL sain.\n2️⃣ Vérifie l'email et le téléphone de récupération, le pirate a pu les changer.\n3️⃣ « Déconnecter tous les appareils ».\n4️⃣ Change les mots de passe réutilisés, en commençant par ton email principal.\n5️⃣ Préviens tes contacts : le pirate peut les arnaquer en ton nom.\n\nAprès la crise : double authentification partout, un gestionnaire de mots de passe, et plainte en cas de vol d'argent (utile pour la banque).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/compte-pirate/?utm_source=dm28",
+      "public_replies": [
+        "{username} le plan d'urgence est dans tes DM, garde-le précieusement 📩",
+        "Envoyé ! Tout se joue dans les 60 premières minutes ⏱️",
+        "{username} regarde tes messages privés 👀",
+        "Enregistre le post ET garde le DM. Le jour où ça arrive, tu l'auras sous la main 📌",
+        "C'est parti en DM ! Étape 1 : toujours depuis un autre appareil 📱",
+        "{username} envoyé en privé 🔐",
+        "Dans le stress, sans plan, on fait n'importe quoi. Le plan est en DM 🧭",
+        "Hop, dans ta boîte de réception 📲",
+        "{username} tout est en DM, étape par étape ✅",
+        "Reçu ! Va voir tes DM, et espérons que tu n'en auras jamais besoin 🤞"
+      ],
+      "metricool": {
+        "flow_id": 13164,
+        "post": "2026-09-20 19:03",
+        "caption": "Ça arrive un mardi soir. Un mail : « Nouvelle connexion depuis un appa…"
+      },
+      "fichier": "28-plan-urgence-piratage.json"
+    },
+    {
+      "id": "29",
+      "title": "Ce que tes photos révèlent",
+      "keyword": "PHOTO",
+      "keywords": [
+        "photos"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Partager tes photos sans te dévoiler :\n\n1️⃣ Coupe la localisation de l'appareil photo.\niPhone : Réglages > Confidentialité > Service de localisation > Appareil photo > Jamais.\nAndroid : appli photo > Paramètres > Localisation.\n\n2️⃣ Instagram et Facebook effacent les données GPS. Le mail, le Drive et les « fichiers originaux » en messagerie, non.\n\n3️⃣ Regarde l'arrière-plan : courrier, écrans, fenêtres, reflets.\n\n4️⃣ Les photos de vacances ? Au retour.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir la checklist",
+      "url": "https://mode-parano.com/checklist/?utm_source=dm29",
+      "public_replies": [
+        "{username} le guide photo est dans tes DM 📩",
+        "Envoyé ! Une photo de ton chat peut donner ton adresse… La parade est en DM 🐱",
+        "{username} regarde tes messages privés 👀",
+        "C'est parti en DM ! Le réglage prend 30 secondes 📸",
+        "Même sans données cachées, l'arrière-plan parle. Tout est en DM 🔍",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Les vacances, on les poste au retour 😉 Le reste est en DM",
+        "{username} checklist envoyée ✅",
+        "Reçu ! Va voir tes DM avant ta prochaine photo 📷"
+      ],
+      "metricool": {
+        "flow_id": 13165,
+        "post": "2026-09-23 19:07",
+        "caption": "Chaque photo prise avec ton téléphone contient des données invisibles…"
+      },
+      "fichier": "29-photos-metadonnees.json"
+    },
+    {
+      "id": "30",
+      "title": "VPN gratuits : le vrai prix",
+      "keyword": "GRATUIT",
+      "keywords": [
+        "gratuits",
+        "gratuite",
+        "gratuites"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. VPN gratuits : comment faire le tri.\n\n✅ Gratuit acceptable : le freemium transparent. Les abonnés payants financent la version gratuite, sans revente de données (c'est le cas de Proton VPN). Moins de serveurs, mais une vraie protection.\n\n❌ Gratuit dangereux : appli inconnue 100 % gratuite, bourrée de pubs, « illimité à vie ». Là, ce sont tes données qui paient.\n\n🔍 Le bon réflexe : un service audité, qui publie ses audits.\n\nTu hésites ? Réponds ici avec ton usage, je t'aide.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/faut-il-un-vpn/?utm_source=dm30",
+      "public_replies": [
+        "{username} le tri des VPN gratuits est dans tes DM 📩",
+        "Envoyé ! Si c'est gratuit, quelqu'un paie. Souvent toi 😬",
+        "{username} regarde tes messages privés 👀",
+        "Il y a du gratuit correct et du gratuit dangereux. La différence est en DM 🔍",
+        "C'est parti en DM ! Et réponds-moi si tu hésites 💬",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Plusieurs VPN gratuits ont revendu l'historique de leurs utilisateurs… Les détails en DM",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM avant d'installer quoi que ce soit 📶"
+      ],
+      "metricool": {
+        "flow_id": 13166,
+        "post": "2026-09-26 19:04",
+        "caption": "Un VPN, c'est des serveurs partout dans le monde, de la bande passante…"
+      },
+      "fichier": "30-vpn-gratuits.json"
+    },
+    {
+      "id": "31",
+      "title": "Le grand nettoyage numérique",
+      "keyword": "NETTOYAGE",
+      "keywords": [
+        "nettoyages"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le grand nettoyage trimestriel (1 heure) :\n\n1️⃣ Comptes morts : justdeleteme.xyz donne les liens de suppression. Fouille tes vieux mails « Bienvenue chez… ».\n2️⃣ Applis pas ouvertes depuis 3 mois : supprimées.\n3️⃣ Extensions du navigateur : garde les 5 ou 6 utiles.\n4️⃣ Historiques : suppression auto à 3 mois sur myactivity.google.com.\n5️⃣ Accès tiers (Google, Facebook, Instagram) : retire ce que tu n'utilises plus.\n\n📅 Mets un rappel tous les 3 mois.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reglages-google/?utm_source=dm31",
+      "public_replies": [
+        "{username} la checklist du grand nettoyage est dans tes DM 📩",
+        "Envoyé ! 1 heure par trimestre, c'est le check-up de ta vie en ligne 🧹",
+        "{username} regarde tes messages privés 👀",
+        "Chaque vieux compte oublié est une fuite en puissance. La méthode est en DM",
+        "C'est parti en DM ! Commence par les comptes morts 🪦",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Comptes, applis, extensions, historiques, accès : tout est en DM ✅",
+        "{username} tout est en DM, mets un rappel 📅",
+        "Reçu ! Va voir tes DM, grand ménage en vue 🧽"
+      ],
+      "metricool": {
+        "flow_id": 13167,
+        "post": "2026-09-29 19:06",
+        "caption": "Combien de comptes as-tu créés dans ta vie ? 100 ? 200 ?"
+      },
+      "fichier": "31-grand-nettoyage-numerique.json"
+    },
+    {
+      "id": "32",
+      "title": "Le piège du faux recruteur",
+      "keyword": "EMPLOI",
+      "keywords": [
+        "emplois"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Avant de répondre à une offre d'emploi suspecte :\n\n1️⃣ Vérifie l'entreprise : site officiel, avis, SIRET sur un annuaire officiel.\n\n2️⃣ Exige un entretien en visio. Un refus systématique = on fuit.\n\n3️⃣ Ne paie jamais pour un emploi : matériel, formation, frais… même « remboursé plus tard ».\n\n4️⃣ Ni RIB ni pièce d'identité avant un vrai contrat signé.\n\n🚨 Signaux d'alarme : salaire trop beau, embauche en 48 h, entretien uniquement par chat.\n\nUn doute sur une offre ? Réponds ici, on vérifie ensemble.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm32",
+      "public_replies": [
+        "{username} la checklist anti faux recruteur est dans tes DM 📩",
+        "Envoyé ! L'entretien uniquement par chat, c'est le signal que beaucoup ratent 💬",
+        "{username} regarde tes messages privés 👀",
+        "Aucune vraie entreprise ne te fait acheter ton matériel. Tout est en DM 💼",
+        "C'est parti en DM ! Et envoie-moi l'offre si tu as un doute 🔍",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Le faux chèque à encaisser puis reverser fait encore des victimes. Les détails en DM",
+        "{username} tout est en DM, 3 vérifications avant de répondre ✅",
+        "Reçu ! Va voir tes DM avant ton prochain « entretien » 😉"
+      ],
+      "metricool": {
+        "flow_id": 13168,
+        "post": "2026-10-02 19:05",
+        "caption": "Salaire au-dessus du marché, 100% télétravail, embauche en 48h sans vr…"
+      },
+      "fichier": "32-faux-recruteur.json"
+    },
+    {
+      "id": "33",
+      "title": "La sextorsion",
+      "keyword": "CHANTAGE",
+      "keywords": [
+        "chantages"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Si toi ou un proche êtes victime de sextorsion :\n\n1️⃣ Ne paie JAMAIS : ça ne s'arrête pas après, ça recommence.\n\n2️⃣ Garde les preuves (captures de toute la conversation), puis bloque.\n\n3️⃣ Signale sur signal.gouv.fr et porte plainte. C'est un délit : tu es la victime.\n\n4️⃣ Tu connais quelqu'un dans ce cas ? Le silence est ce que l'arnaqueur espère. Un soutien sans jugement change tout.\n\nTu peux me répondre ici en toute discrétion si tu as besoin d'aide.\n\nLa suite est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà ma page sur les arnaques courantes et les bons réflexes. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Voir les arnaques",
+      "url": "https://mode-parano.com/arnaques/?utm_source=dm33",
+      "public_replies": [
+        "{username} je t'ai envoyé la marche à suivre en DM, en toute discrétion 📩",
+        "Envoyé ! Payer ne règle jamais rien 🚫",
+        "{username} regarde tes messages privés 👀",
+        "La honte est leur meilleure arme. C'est pour ça qu'on en parle. Tout est en DM",
+        "Tu es la victime, pas le coupable. Les étapes sont en DM 💚",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "C'est un délit, et ça se signale. Comment faire : en DM",
+        "{username} tout est en DM, tu n'es pas seul·e 💬",
+        "Reçu ! Va voir tes DM, et parles-en autour de toi 🤝"
+      ],
+      "metricool": {
+        "flow_id": 13169,
+        "post": "2026-11-01 19:06",
+        "caption": "« On a ta vidéo. Paie ou on diffuse à tous tes contacts. »"
+      },
+      "fichier": "33-sextorsion.json"
+    },
+    {
+      "id": "34",
+      "title": "Faux sites marchands",
+      "keyword": "ACHAT",
+      "keywords": [
+        "achats"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Avant de sortir la carte sur un site inconnu :\n\n1️⃣ L'âge du site : tape son nom sur whois.com. Moins de 6 mois = prudence maximale.\n\n2️⃣ Les vrais avis : Google, Trustpilot. Jamais seulement ceux affichés sur le site.\n\n3️⃣ Le nom de domaine : marque-outlet-france.shop, .top, .xyz… les vraies marques n'en utilisent pas.\n\n4️⃣ Paie par carte, jamais par virement : la carte offre un recours, le virement aucun.\n\n🚨 Prix trop bas + urgence = presque toujours une arnaque.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm34",
+      "public_replies": [
+        "{username} les 4 vérifications avant d'acheter sont dans tes DM 📩",
+        "Envoyé ! -70 % toute l'année, aucun vrai commerçant ne fait ça 😉",
+        "{username} regarde tes messages privés 👀",
+        "Paiement par virement uniquement = zéro recours. Le reste est en DM 💳",
+        "C'est parti en DM ! Et envoie-moi le site si tu as un doute 🔍",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Un site créé il y a 3 semaines qui se dit « historique »… Les signaux sont en DM 🚩",
+        "{username} tout est en DM avant ton prochain achat 🛒",
+        "Reçu ! Va voir tes DM, ton portefeuille te remerciera 💸"
+      ],
+      "metricool": {
+        "flow_id": 13170,
+        "post": "2026-10-08 19:07",
+        "caption": "-70% sur une marque connue, toute l'année, sur tout le catalogue…"
+      },
+      "fichier": "34-faux-sites-marchands.json"
+    },
+    {
+      "id": "35",
+      "title": "Deepfake, ton visage sans toi",
+      "keyword": "DEEPFAKE",
+      "keywords": [
+        "deepfakes"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Se protéger et réagir face aux deepfakes :\n\n1️⃣ Limite les photos très exploitables en public : visage de face, haute résolution. Pas besoin de tout supprimer, juste de choisir ce qui reste public.\n\n2️⃣ De temps en temps, fais une recherche d'image inversée sur ton visage pour repérer un usage frauduleux.\n\n3️⃣ Victime ? Garde des preuves (captures, liens, dates), signale sur la plateforme et sur signal.gouv.fr. Le droit à l'image s'applique aussi aux deepfakes.\n\nLa suite est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà ma page sur les arnaques courantes et les bons réflexes. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Voir les arnaques",
+      "url": "https://mode-parano.com/arnaques/?utm_source=dm35",
+      "public_replies": [
+        "{username} le guide deepfake est dans tes DM 📩",
+        "Envoyé ! Ça ne touche pas que les célébrités, malheureusement 😕",
+        "{username} regarde tes messages privés 👀",
+        "Une poignée de photos publiques suffit. Comment réduire le risque : en DM 🎭",
+        "C'est parti en DM ! Et si ça t'arrive, la marche à suivre y est aussi 🧭",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Difficile à empêcher, mais pas à détecter et signaler. Tout est en DM 🔍",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM, ça prend 2 minutes à lire 👀"
+      ],
+      "metricool": {
+        "flow_id": 13171,
+        "post": "2026-10-11 19:04",
+        "caption": "Il suffit d'une poignée de photos publiques pour qu'une IA génère un f…"
+      },
+      "fichier": "35-deepfake.json"
+    },
+    {
+      "id": "36",
+      "title": "Faux conseiller bancaire",
+      "keyword": "VIREMENT",
+      "keywords": [
+        "virements"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le réflexe qui bloque l'arnaque au faux conseiller :\n\n🚫 Ta banque ne te demande JAMAIS de lire un code reçu par SMS. Aucune exception.\n\n📞 « Ta banque » t'appelle ?\n1️⃣ Raccroche, même si on te parle d'urgence.\n2️⃣ Rappelle le numéro au dos de ta carte, jamais celui qu'on te donne.\n\n📲 On te demande d'installer AnyDesk ou TeamViewer ? Refuse, toujours.\n\n🚨 Code déjà donné ? Appelle tout de suite ta banque au numéro officiel pour faire opposition, puis porte plainte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm36",
+      "public_replies": [
+        "{username} le réflexe anti faux conseiller est dans tes DM 📩",
+        "Envoyé ! Ta banque ne te demandera JAMAIS un code SMS 🏦",
+        "{username} regarde tes messages privés 👀",
+        "Il connaît ton nom et ta banque grâce à une fuite. C'est ce qui le rend crédible. La parade est en DM",
+        "C'est parti en DM ! Raccroche, rappelle le numéro au dos de ta carte 📞",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Une fois le code donné, l'argent part en minutes. Le réflexe est en DM ⏱️",
+        "{username} tout est en DM, à transférer à tes proches 🔁",
+        "Reçu ! Va voir tes DM avant le prochain appel « de ta banque » 😉"
+      ],
+      "metricool": {
+        "flow_id": 13173,
+        "post": "2026-10-14 19:09",
+        "caption": "Il connaît ton nom, ta banque, ton dernier achat…"
+      },
+      "fichier": "36-faux-conseiller-bancaire.json"
+    },
+    {
+      "id": "37",
+      "title": "Compartimenter sa vie numérique",
+      "keyword": "COMPARTIMENT",
+      "keywords": [
+        "compartiments"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Compartimenter sa vie numérique :\n\n1️⃣ 2 ou 3 adresses email distinctes :\n🏦 « Sérieuse » : banque, impôts, santé. Jamais pour s'inscrire ailleurs.\n📱 « Quotidienne » : réseaux, streaming, applis.\n🗑️ « Jetable » : essais gratuits, forums.\n\n2️⃣ Des alias (SimpleLogin, par exemple) : une adresse par inscription risquée. Un spam ? Tu sais qui a revendu ton adresse.\n\n3️⃣ Migre petit à petit : l'adresse « sérieuse » d'abord, avec banque, impôts et santé.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas.\n\nPour ton adresse « sérieuse », je te conseille Proton Mail, gratuit pour commencer : https://mode-parano.com/mail/dm37\n\nUne question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/alias-email-masquer-adresse/?utm_source=dm37",
+      "public_replies": [
+        "{username} le guide pour compartimenter est dans tes DM 📩",
+        "Envoyé ! Une fuite sur un site random ne doit jamais toucher ta banque 🏦",
+        "{username} regarde tes messages privés 👀",
+        "Pas besoin de tout changer d'un coup. La méthode progressive est en DM 🐢",
+        "C'est parti en DM ! Un alias par inscription risquée, ça change tout ✉️",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Sérieuse, quotidienne, jetable : les 3 adresses sont expliquées en DM",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM, petit chantier pour ce week-end 🛠️"
+      ],
+      "metricool": {
+        "flow_id": 13174,
+        "post": "2026-10-17 19:05",
+        "caption": "Un seul email pour la banque, les réseaux, les achats ET le travail"
+      },
+      "fichier": "37-compartimenter-vie-numerique.json"
+    },
+    {
+      "id": "38",
+      "title": "Rançongiciel version particuliers",
+      "keyword": "RANCON",
+      "keywords": [
+        "rancons",
+        "rançon",
+        "rançons",
+        "rancongiciel",
+        "rançongiciel"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. La règle 3-2-1 des pros :\n\n3️⃣ copies de tes fichiers : l'original + 2 sauvegardes.\n\n2️⃣ supports différents : un disque dur externe + un cloud (Proton Drive a une offre gratuite, par exemple).\n\n1️⃣ copie déconnectée : le disque externe se débranche après chaque sauvegarde, sinon il se fait chiffrer aussi.\n\n📅 Une sauvegarde par mois, avec un rappel.\n\n🚨 Déjà touché ? Ne paie pas, coupe internet, et cherche un outil de déchiffrement gratuit sur No More Ransom.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir la checklist",
+      "url": "https://mode-parano.com/checklist/?utm_source=dm38",
+      "public_replies": [
+        "{username} la règle 3-2-1 est dans tes DM 📩",
+        "Envoyé ! Payer ne garantit rien, et ça finance le pirate 💸",
+        "{username} regarde tes messages privés 👀",
+        "Une sauvegarde branchée en permanence se fait chiffrer aussi. La bonne méthode est en DM 💾",
+        "C'est parti en DM ! Un petit chantier pour ce week-end 😉",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "10 ans de photos peuvent disparaître en minutes. La parade est en DM 📸",
+        "{username} checklist envoyée ✅",
+        "Reçu ! Va voir tes DM et programme ta première sauvegarde 📅"
+      ],
+      "metricool": {
+        "flow_id": 13175,
+        "post": "2026-10-20 19:06",
+        "caption": "Tes 10 ans de photos de famille. Chiffrées du jour au lendemain par un…"
+      },
+      "fichier": "38-rancongiciel.json"
+    },
+    {
+      "id": "39",
+      "title": "Vie privée et applis de rencontre",
+      "keyword": "RENCONTRE",
+      "keywords": [
+        "rencontres"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Dater sans tout exposer :\n\n1️⃣ Limite la précision de ta distance dans les réglages de vie privée de l'appli.\n\n2️⃣ Recherche d'image inversée (Google Lens) sur sa photo de profil avant de t'investir.\n\n3️⃣ Nom complet, employeur, adresse : pas dans les 10 premiers messages.\n\n4️⃣ Argent demandé = fin de la conversation. Même « juste cette fois ».\n\n5️⃣ Premier rendez-vous : lieu public, quelqu'un prévenu, ton propre transport.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm39",
+      "public_replies": [
+        "{username} le guide rencontre en toute sécurité est dans tes DM 📩",
+        "Envoyé ! Avec 3 mesures de distance, on peut retrouver ton adresse… Le réglage est en DM 📍",
+        "{username} regarde tes messages privés 👀",
+        "Argent demandé = fin de la conversation. Le reste est en DM 💔",
+        "C'est parti en DM ! Le coup de la recherche d'image, c'est 30 secondes 🔍",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Un profil trop parfait mérite une vérification 😉 Tout est en DM",
+        "{username} tout est en DM, bonnes rencontres ✨",
+        "Reçu ! Va voir tes DM avant ton prochain match 💬"
+      ],
+      "metricool": {
+        "flow_id": 13176,
+        "post": "2026-10-23 19:05",
+        "caption": "Certaines applis de rencontre affichent la distance à laquelle tu te t…"
+      },
+      "fichier": "39-applis-de-rencontre.json"
+    },
+    {
+      "id": "40",
+      "title": "Protéger les enfants en ligne",
+      "keyword": "ENFANT",
+      "keywords": [
+        "enfants"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les réglages qui comptent vraiment :\n\n1️⃣ Contrôle parental intégré, gratuit, 10 min.\nAndroid : Family Link. iPhone : Réglages > Temps d'écran.\n\n2️⃣ Comptes réseaux sociaux en privé dès la création, abonnés validés un par un.\n\n3️⃣ Une règle répétée souvent : « un inconnu en ligne reste un inconnu, même sympa, même dans un jeu ».\n\n4️⃣ Explique ce que tu règles et pourquoi : un enfant qui comprend se protège mieux.\n\n📞 Harcèlement ou contact suspect : le 3018, gratuit.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir la checklist",
+      "url": "https://mode-parano.com/checklist/?utm_source=dm40",
+      "public_replies": [
+        "{username} le guide pour protéger tes enfants est dans tes DM 📩",
+        "Envoyé ! Le contrôle parental intégré est gratuit, et trop peu utilisé 👨‍👩‍👧",
+        "{username} regarde tes messages privés 👀",
+        "Les messages privés dans les jeux, c'est la porte d'entrée n°1. Les réglages sont en DM 🎮",
+        "C'est parti en DM ! Le dialogue d'abord, les réglages ensuite 💬",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Un enfant informé se protège mieux qu'un enfant surveillé. Tout est en DM 🧠",
+        "{username} checklist envoyée ✅",
+        "Reçu ! Et retiens le 3018, le numéro contre le harcèlement en ligne 📞"
+      ],
+      "metricool": {
+        "flow_id": 13177,
+        "post": "2026-10-26 19:03",
+        "caption": "13 ans : l'âge minimum légal sur la plupart des réseaux sociaux…"
+      },
+      "fichier": "40-enfants-en-ligne.json"
+    },
+    {
+      "id": "41",
+      "title": "Bilan : 3 mois, 40 menaces démontées",
+      "keyword": "BILAN",
+      "keywords": [
+        "bilans"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Si tu ne retiens que 3 choses :\n\n1️⃣ Un gestionnaire de mots de passe + la double authentification (Bitwarden et 2FAS sont gratuits). Ça bloque la grande majorité des attaques.\n\n2️⃣ Un VPN de confiance, audité, sans revente de données. Indispensable sur le Wi-Fi public.\n\n3️⃣ Le réflexe de la pause : 5 minutes avant toute action demandée en urgence. L'urgence est leur arme n°1.\n\nMerci de suivre le compte 💚 Une question sur un post ? Réponds ici.\n\nTous mes guides sont sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà tous mes guides, gratuits et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Voir tous les guides",
+      "url": "https://mode-parano.com/guides/?utm_source=dm41",
+      "public_replies": [
+        "{username} ton kit de démarrage est dans tes DM 📩",
+        "Envoyé ! Le point commun de presque toutes les arnaques : l'urgence ⏱️",
+        "{username} regarde tes messages privés 👀",
+        "Mots de passe + double authentification = la majorité des attaques bloquées. Le récap est en DM",
+        "C'est parti en DM ! Merci d'être là depuis le début 💚",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Tu nous rejoins ? Le récap complet est en DM pour rattraper 😉",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM, l'essentiel en 3 points 🎯"
+      ],
+      "metricool": {
+        "flow_id": 13178,
+        "post": "2026-10-29 19:05",
+        "caption": "Juillet à octobre : FAI, Wi-Fi public, fuites de données, phishing, ar…"
+      },
+      "fichier": "41-bilan-3-mois.json"
+    },
+    {
+      "id": "43",
+      "title": "Tes données sont à vendre (Incogni)",
+      "keyword": "DONNEES",
+      "keywords": [
+        "donnee",
+        "donnée",
+        "données"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Pour faire effacer tes données chez les courtiers :\n\n1️⃣ Cherche ton nom, ton email et ton numéro sur les sites de courtiers.\n\n2️⃣ Envoie une demande d'effacement (RGPD, article 17) à chaque entreprise trouvée.\n\n3️⃣ Garde une trace et relance après un mois sans réponse.\n\n4️⃣ Recommence régulièrement : les données réapparaissent.\n\nTu peux tout faire toi-même, gratuitement, mais c'est long. Des services comme Incogni le font à ta place (plus efficaces aux États-Unis qu'en Europe, résultats en quelques semaines).\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le lien. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
+      "link_button": "Voir Incogni",
+      "url": "https://deal.incogni.io/aff_c?offer_id=2&aff_id=A_COMPLETER&source=dm43",
+      "public_replies": [
+        "{username} c'est dans tes DM, la méthode pour effacer tes données 📩",
+        "Envoyé ! Ton nom, ton adresse, ton email se revendent… La marche à suivre est en DM",
+        "{username} regarde tes messages privés 👀",
+        "C'est parti en DM ! Article 17 du RGPD, ton meilleur ami 📜",
+        "Faisable gratuitement, juste un peu long. Tout est en DM 🕰️",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Tes données réapparaissent souvent, d'où la routine en DM 🔁",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM, un pas à la fois 💚"
+      ],
+      "metricool": {
+        "flow_id": 13181,
+        "post": "2026-10-05 19:02",
+        "caption": "Des entreprises revendent tes données personnelles : nom, adresse, e-m…"
+      },
+      "a_completer": "lien affilié Incogni (Julien)",
+      "fichier": "43-incogni-donnees.json"
+    },
+    {
+      "id": "44",
+      "title": "Passkeys : fini les mots de passe ?",
+      "keyword": "PASSKEY",
+      "keywords": [
+        "passkeys"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Passer aux passkeys (clés d'accès) :\n\n1️⃣ Commence par ton compte Google ou Apple : sécurité, puis « Clés d'accès ».\n\n2️⃣ Valide avec ton empreinte, ton visage ou le code du téléphone.\n\n3️⃣ Garde la double authentification et tes codes de récupération en secours.\n\n4️⃣ Ton gestionnaire de mots de passe gère les passkeys ? Enregistre-les dedans.\n\n5️⃣ Puis tes autres comptes, un par un.\n\n🚫 Ne tape jamais ton mot de passe sur un lien reçu par message.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/gestionnaire-mots-de-passe/?utm_source=dm44",
+      "public_replies": [
+        "{username} le guide passkeys est dans tes DM 📩",
+        "Envoyé ! Bientôt plus de mot de passe à retenir 🔐",
+        "{username} regarde tes messages privés 👀",
+        "C'est parti en DM ! Commence par Google ou Apple 🔑",
+        "Une passkey ne se fait pas voler par un faux site. Le détail est en DM 🛡️",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Empreinte ou visage, et c'est tout. Le pas à pas est en DM 👆",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM, 5 minutes pour ton premier compte ⏱️"
+      ],
+      "metricool": {
+        "flow_id": 13183,
+        "post": "2026-11-04 19:05",
+        "caption": "Le mot de passe est le maillon faible de presque tous les comptes"
+      },
+      "fichier": "44-passkeys.json"
+    },
+    {
+      "id": "46",
+      "title": "Mises à jour : le bouton que tu repousses",
+      "keyword": "UPDATE",
+      "keywords": [
+        "updates"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta routine mises à jour en 5 minutes :\n\n1️⃣ Mises à jour automatiques sur ton téléphone et ton ordinateur.\n\n2️⃣ Navigateur et extensions à jour.\n\n3️⃣ Box et objets connectés : vérifie dans l'appli du fabricant.\n\n4️⃣ Redémarre quand l'appareil te le demande.\n\n5️⃣ Un appareil qui ne reçoit plus de correctifs ? Remplace-le ou isole-le de ton réseau.\n\n📅 À refaire une fois par mois.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir la checklist",
+      "url": "https://mode-parano.com/checklist/?utm_source=dm46",
+      "public_replies": [
+        "{username} ta routine mises à jour est dans tes DM 📩",
+        "Envoyé ! « Plus tard », on dit tous ça… 5 minutes et c'est réglé 🔄",
+        "{username} regarde tes messages privés 👀",
+        "C'est parti en DM ! Commence par activer le mode automatique ⚙️",
+        "Une mise à jour repoussée, c'est une faille laissée ouverte. Le détail est en DM 🔓",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Ta box aussi a des mises à jour 😉 Tout est en DM",
+        "{username} checklist envoyée ✅",
+        "Reçu ! Va voir tes DM, et cette fois on clique sur « Installer » 😄"
+      ],
+      "metricool": {
+        "flow_id": 13186,
+        "post": "2026-11-10 19:07",
+        "caption": "« Plus tard. » C'est la réponse qu'on donne tous à la notification de…"
+      },
+      "fichier": "46-mises-a-jour.json"
+    },
+    {
+      "id": "47",
+      "title": "Voyager sans tout exposer",
+      "keyword": "VOYAGE",
+      "keywords": [
+        "voyages"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta checklist avant de partir :\n\n1️⃣ Téléphone et applis à jour.\n2️⃣ Photos et documents sauvegardés.\n3️⃣ Localisation de l'appareil et verrouillage à distance activés.\n4️⃣ Double authentification sur tes comptes importants.\n5️⃣ Batterie externe et chargeur.\n6️⃣ Un VPN prêt pour les réseaux publics.\n\n✈️ Sur place : demande le nom exact du Wi-Fi, évite les connexions sensibles sur un réseau ouvert, et publie tes photos au retour.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/faut-il-un-vpn/?utm_source=dm47",
+      "public_replies": [
+        "{username} ta checklist voyage est dans tes DM 🧳",
+        "Envoyé ! Bon voyage, version prudente ✈️",
+        "{username} regarde tes messages privés 👀",
+        "Aéroport, hôtel, café : le Wi-Fi n'est pas toujours celui qu'on croit. Tout est en DM 📶",
+        "C'est parti en DM ! À faire avant de boucler la valise 🧳",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Les photos de vacances, on les poste au retour 😉 Le reste est en DM",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM et bon voyage 🌍"
+      ],
+      "metricool": {
+        "flow_id": 13187,
+        "post": "2026-11-13 19:06",
+        "caption": "Aéroport, hôtel, gare, café : en voyage, tu te connectes partout…"
+      },
+      "fichier": "47-voyager.json"
+    },
+    {
+      "id": "48",
+      "title": "Tes vieux comptes t'exposent encore",
+      "keyword": "COMPTE",
+      "keywords": [
+        "comptes"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le ménage dans tes comptes :\n\n1️⃣ Cherche dans ta boîte mail : « bienvenue », « confirmez votre inscription ».\n\n2️⃣ Liste ceux que tu n'utilises plus (ton gestionnaire de mots de passe aide).\n\n3️⃣ Supprime-les, ou demande l'effacement de tes données (RGPD).\n\n4️⃣ Mot de passe réutilisé sur un compte gardé ? Change-le.\n\n5️⃣ Vérifie sur haveibeenpwned.com si ton email a fuité.\n\n👉 Commence par les comptes liés à un paiement, une adresse ou des photos.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà ma checklist gratuite, pas à pas.\n\nPour tes prochaines inscriptions, une adresse à part évite que tout fuite au même endroit. J'utilise Proton Mail, gratuit pour commencer : https://mode-parano.com/mail/dm48\n\nUne question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir la checklist",
+      "url": "https://mode-parano.com/checklist/?utm_source=dm48",
+      "public_replies": [
+        "{username} le guide pour supprimer tes vieux comptes est dans tes DM 📩",
+        "Envoyé ! On fait le ménage 🧹",
+        "{username} regarde tes messages privés 👀",
+        "C'est parti en DM ! Commence par chercher « bienvenue » dans tes mails 🔍",
+        "Un compte oublié, c'est une porte laissée ouverte. Tout est en DM 🚪",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Ton email a peut-être déjà fuité… Comment vérifier : en DM",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM, grand ménage en vue 🧽"
+      ],
+      "metricool": {
+        "flow_id": 13188,
+        "post": "2026-11-16 19:03",
+        "caption": "Combien de comptes as-tu créés depuis 10 ans ?"
+      },
+      "fichier": "48-vieux-comptes.json"
+    },
+    {
+      "id": "49",
+      "title": "L'arnaque au CPF",
+      "keyword": "CPF",
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Si on t'appelle ou t'écrit pour ton CPF :\n\n1️⃣ Ne donne ni code reçu par SMS ni identifiants.\n\n2️⃣ Raccroche et ne rappelle pas le numéro affiché.\n\n3️⃣ Connecte-toi toi-même sur moncompteformation.gouv.fr, tapé dans ton navigateur.\n\n4️⃣ Signale sur cybermalveillance.gouv.fr, et les SMS au 33700.\n\n5️⃣ Préviens tes proches.\n\n🚨 Déjà donné des infos ? Change tes mots de passe, préviens l'organisme officiel et surveille ton compte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm49",
+      "public_replies": [
+        "{username} les bons réflexes contre l'arnaque CPF sont dans tes DM 📩",
+        "Envoyé ! Ton CPF n'expire pas au téléphone 😉",
+        "{username} regarde tes messages privés 👀",
+        "Pas de pression, pas de code. Tout est en DM 🛡️",
+        "C'est parti en DM ! Le 33700, c'est pour signaler les SMS 📲",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📩",
+        "« Formation gratuite, il suffit de… » Non. Les détails en DM 🚩",
+        "{username} tout est en DM, à transférer à tes proches 🔁",
+        "Reçu ! Va voir tes DM avant le prochain appel 📞"
+      ],
+      "metricool": {
+        "flow_id": 13190,
+        "post": "2026-11-19 19:03",
+        "caption": "« Votre CPF va expirer, rappelez-nous. »…"
+      },
+      "fichier": "49-arnaque-cpf.json"
+    },
+    {
+      "id": "50",
+      "title": "Revendre son téléphone sans te vendre",
+      "keyword": "REVENTE",
+      "keywords": [
+        "reventes"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta liste avant de revendre ou donner un appareil :\n\n1️⃣ Sauvegarde photos, contacts et messages, et vérifie la copie.\n2️⃣ Déconnecte ton compte Apple ou Google.\n3️⃣ Désactive la localisation de l'appareil (Localiser).\n4️⃣ Réinitialisation d'usine.\n5️⃣ Retire la carte SIM et la carte mémoire.\n6️⃣ Vérifie qu'il redémarre comme neuf, sans ton compte.\n\n💻 Ordinateur : sauvegarde, déconnexion des comptes, puis réinitialisation complète.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir la checklist",
+      "url": "https://mode-parano.com/checklist/?utm_source=dm50",
+      "public_replies": [
+        "{username} ta liste avant de revendre est dans tes DM 📩",
+        "Envoyé ! Tes données restent chez toi 📱",
+        "{username} regarde tes messages privés 👀",
+        "C'est parti en DM ! L'étape 2 est celle que tout le monde oublie 😉",
+        "Un téléphone vendu sans être vidé, c'est ta vie privée qui part avec. Tout est en DM",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Vinted, Leboncoin, reprise en magasin : même checklist. Elle est en DM ✅",
+        "{username} checklist envoyée ✅",
+        "Reçu ! Va voir tes DM avant de mettre l'annonce en ligne 🏷️"
+      ],
+      "metricool": {
+        "flow_id": 13191,
+        "post": "2026-11-22 19:02",
+        "caption": "Tu t'apprêtes à vendre, donner ou recycler ton téléphone ?…"
+      },
+      "fichier": "50-revendre-telephone.json"
+    },
+    {
+      "id": "52",
+      "title": "Cartes cadeaux : l'arnaque de Noël",
+      "keyword": "CADEAU",
+      "keywords": [
+        "cadeaux"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les arnaques de fin d'année et les bons réflexes :\n\n🎁 Cartes cadeaux : ne donne jamais les codes à quelqu'un qui te les demande par message.\n\n📦 Faux colis : vérifie sur le site officiel du transporteur, jamais via le lien du SMS.\n\n📞 Proche en détresse : rappelle-le sur son numéro habituel.\n\n🏆 Gain surprise : tu n'as rien demandé ni joué ? C'est une arnaque.\n\n💳 Paie avec un moyen sécurisé.\n\nSignale les SMS au 33700 et les arnaques sur cybermalveillance.gouv.fr.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm52",
+      "public_replies": [
+        "{username} les arnaques de fin d'année sont dans tes DM 📩",
+        "Envoyé ! Fêtes tranquilles 🎁",
+        "{username} regarde tes messages privés 👀",
+        "Personne de légitime ne paie en cartes cadeaux. Tout est en DM 🎄",
+        "C'est parti en DM ! À transférer à tes parents avant Noël 🔁",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Faux colis, faux proche, faux gain : les 3 sont en DM 🚩",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM avant de faire tes courses de Noël 🛍️"
+      ],
+      "metricool": {
+        "flow_id": 13194,
+        "post": "2026-11-28 19:05",
+        "caption": "« Maman, j'ai besoin d'un service urgent, tu peux acheter des cartes c…"
+      },
+      "fichier": "52-cartes-cadeaux-noel.json"
+    },
+    {
+      "id": "54",
+      "title": "Un VPN ne te rend pas invisible (Surfshark VPN)",
+      "keyword": "SURFSHARK",
+      "keywords": [
+        "surf shark"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt. Appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Choisir un VPN en 4 critères :\n\n1️⃣ Politique sans journaux vérifiée par un audit indépendant.\n2️⃣ Entreprise identifiable, juridiction claire.\n3️⃣ Kill switch : si le VPN tombe, ta connexion se coupe.\n4️⃣ Modèle économique clair, méfiance face au « 100 % gratuit ».\n\nSurfshark coche ces cases sur le papier (audit annoncé en 2023, société aux Pays-Bas, kill switch, satisfait ou remboursé 30 jours). Le rapport complet n'est pas public : vérifie les conditions du moment.\n\nUne question ? Réponds ici, je lis tout 💚",
+      "link_button": "Voir l'offre",
+      "url": "https://get.surfshark.net/aff_c?offer_id=2065&aff_id=A_COMPLETER&source=dm54",
+      "public_replies": [
+        "{username} c'est dans tes DM 📩",
+        "Envoyé ! Un VPN ne rend pas invisible, il déplace ta confiance 🔐",
+        "{username} regarde tes messages privés 👀",
+        "Les 4 critères pour choisir un VPN sont en DM ✅",
+        "C'est parti en DM ! Méfie-toi du « 100 % gratuit » 😉",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Audit, juridiction, kill switch : tout est expliqué en DM 🔍",
+        "{username} tout est en DM 💚",
+        "Reçu ! Va voir tes DM 📶"
+      ],
+      "metricool": {
+        "flow_id": 13788,
+        "post": "2026-10-27 19:04",
+        "caption": "Un VPN ne te rend pas invisible. Il déplace ta confiance : ton fournis…"
+      },
+      "a_completer": "lien affilié Surfshark (Julien)",
+      "fichier": "54-surfshark-vpn.json"
+    },
+    {
+      "id": "55",
+      "title": "Faux SMS, le bon réflexe (Surfshark Antiscam)",
+      "keyword": "FILTRE",
+      "keywords": [
+        "filtres"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt. Appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Faux SMS (colis, amende, banque) :\n\n1️⃣ Ne clique pas sur le lien.\n2️⃣ Va sur le site ou l'appli officielle en tapant toi-même l'adresse.\n3️⃣ Signale le SMS en le transférant au 33700.\n4️⃣ Active « Filtrer les expéditeurs inconnus » (iPhone) ou l'antispam de Messages (Android).\n\nEn plus : l'option Antiscam de Surfshark analyse les SMS reçus. Aucun filtre n'attrape tout et les conditions (formule, pays, téléphone) varient : vérifie avant de t'abonner.\n\nUne question ? Réponds ici 💚",
+      "link_button": "Voir l'offre",
+      "url": "https://get.surfshark.net/aff_c?offer_id=2069&aff_id=A_COMPLETER&source=dm55",
+      "public_replies": [
+        "{username} c'est dans tes DM 📩",
+        "Envoyé ! Le lien du SMS, on n'y touche pas 🚫",
+        "{username} regarde tes messages privés 👀",
+        "Le réglage pour filtrer les inconnus est en DM 📲",
+        "C'est parti en DM ! Et le 33700 pour signaler 😉",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📩",
+        "Colis, amende, banque : même arnaque, même réflexe. Tout est en DM",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM avant le prochain faux SMS 📱"
+      ],
+      "metricool": {
+        "flow_id": 13791,
+        "post": "2026-10-30 19:05",
+        "caption": "« Colis bloqué, régularise sous 24 h. » Un faux SMS de colis, d'amende…"
+      },
+      "a_completer": "lien affilié Surfshark (Julien)",
+      "fichier": "55-surfshark-antiscam.json"
+    },
+    {
+      "id": "57",
+      "title": "5 réglages WhatsApp",
+      "keyword": "WHATSAPP",
+      "keywords": [
+        "whatsapps",
+        "whats app"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages WhatsApp à faire ce soir :\n\n1️⃣ Vérification en deux étapes : Paramètres > Compte.\n\n2️⃣ Groupes : Confidentialité > Groupes > « Mes contacts ».\n\n3️⃣ Photo, infos, dernière connexion : « Mes contacts ».\n\n4️⃣ Confidentialité > Avancé : « Protéger l'adresse IP pendant les appels ».\n\n5️⃣ Verrouillage de l'appli par empreinte ou Face ID.\n\n🚫 Ne donne jamais le code reçu par SMS, même à un proche. (Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reglages-whatsapp/?utm_source=dm57",
+      "public_replies": [
+        "{username} tes 5 réglages WhatsApp sont dans tes DM 📩",
+        "Envoyé ! 3 minutes ce soir et c'est fait ⏱️",
+        "{username} regarde tes messages privés 👀",
+        "C'est parti en DM ! Commence par la vérification en deux étapes 🔐",
+        "Le code reçu par SMS, on ne le donne à personne. Le reste est en DM 🚫",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Qui peut t'ajouter à un groupe ? Le réglage est en DM 👥",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM, WhatsApp sera plus discret 🤫"
+      ],
+      "metricool": {
+        "flow_id": 15177,
+        "post": "2026-10-28 19:03",
+        "caption": "5 réglages à changer sur WhatsApp, ce soir, en 3 minutes…"
+      },
+      "fichier": "57-reglages-whatsapp.json"
+    },
+    {
+      "id": "58",
+      "title": "5 réglages compte Google",
+      "keyword": "GOOGLE",
+      "keywords": [
+        "googles"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages Google à faire :\n\n1️⃣ Contrôle de sécurité (myaccount.google.com > Sécurité) : appareils, applis tierces, récupération.\n\n2️⃣ Validation en deux étapes, ou mieux, une clé d'accès (passkey).\n\n3️⃣ Suppression automatique de l'activité : 3, 18 ou 36 mois.\n\n4️⃣ Historique des positions : vérifie et supprime ce que tu ne veux pas garder.\n\n5️⃣ Pubs personnalisées : désactive-les.\n\n(Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reglages-google/?utm_source=dm58",
+      "public_replies": [
+        "{username} tes 5 réglages Google sont dans tes DM 📩",
+        "Envoyé ! Un seul compte, toute ta vie numérique… autant le régler 😉",
+        "{username} regarde tes messages privés 👀",
+        "C'est parti en DM ! Commence par le contrôle de sécurité 🔍",
+        "Google garde ton activité longtemps. Le réglage pour l'effacer est en DM 🗑️",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "La clé d'accès, c'est l'avenir du mot de passe. Les détails en DM 🔑",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM, 10 minutes suffisent ⏱️"
+      ],
+      "metricool": {
+        "flow_id": 15178,
+        "post": "2026-11-02 19:07",
+        "caption": "5 réglages à changer sur ton compte Google : un seul compte, tes mails…"
+      },
+      "fichier": "58-reglages-google.json"
+    },
+    {
+      "id": "59",
+      "title": "5 réglages Instagram",
+      "keyword": "CHECKUP",
+      "keywords": [
+        "check-up",
+        "checkups",
+        "check ups"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages Instagram à faire :\n\n1️⃣ Double authentification : Centre de comptes > Mot de passe et sécurité. Une appli plutôt que le SMS.\n\n2️⃣ Où tu es connecté·e : déconnecte les appareils inconnus.\n\n3️⃣ Compte perso ? Passe-le en privé.\n\n4️⃣ Messages et réponses aux stories : filtre les inconnus.\n\n5️⃣ Statut d'activité : désactive-le.\n\n(Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reglages-instagram/?utm_source=dm59",
+      "public_replies": [
+        "{username} tes 5 réglages Instagram sont dans tes DM 📩",
+        "Envoyé ! Qui te voit, qui t'écrit : tu reprends la main 🔒",
+        "{username} regarde tes messages privés 👀",
+        "C'est parti en DM ! Commence par la double authentification 🔐",
+        "Ton statut « en ligne » en dit long… Le réglage est en DM 🟢",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Les messages d'inconnus, ça se filtre. Tout est en DM 📨",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM, 5 minutes suffisent ⏱️"
+      ],
+      "metricool": {
+        "flow_id": 15180,
+        "post": "2026-11-06 19:09",
+        "caption": "5 réglages à changer sur ton Instagram : qui te voit, qui t'écrit, qui…"
+      },
+      "fichier": "59-reglages-instagram.json"
+    },
+    {
+      "id": "60",
+      "title": "Gestionnaire de mots de passe (NordPass)",
+      "keyword": "NORDPASS",
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt. Appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà, comme promis ! 🔐\n\nNordPass range tes mots de passe dans un coffre chiffré : tu n'en retiens qu'un seul. Il existe une version gratuite (un appareil à la fois) et une payante pour tous tes appareils.\n\nÀ savoir avant de t'abonner :\n• les meilleurs prix demandent souvent un engagement de 2 ans ;\n• son audit indépendant date de 2020 ;\n• Bitwarden et KeePass existent en gratuit.\n\nVérifie le prix du moment sur la page. Et active la double authentification sur tes comptes importants 🙂",
+      "link_button": "Voir l'offre",
+      "url": "https://www.tkqlhce.com/click-101916059-13977273?sid=dm60",
+      "public_replies": [
+        "{username} le guide est dans tes DM 🔐",
+        "Bien reçu ! Regarde tes messages 📩",
+        "{username} avec plaisir, c'est en message privé 🙂",
+        "Un seul mot de passe à retenir, les autres sont rangés. Tout est en DM",
+        "C'est parti en DM 📲",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📩",
+        "Gratuit ou payant, les deux options sont en DM 😉",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM 👀"
+      ],
+      "metricool": {
+        "flow_id": 17620,
+        "post": "2026-10-31 19:06",
+        "caption": "Un mot de passe unique pour chaque compte, c'est impossible à retenir…"
+      },
+      "a_completer": "vérifier le paramètre sid du lien NordPass (Julien)",
+      "fichier": "60-nordpass.json"
+    },
+    {
+      "id": "62",
+      "title": "Un e-mail différent pour chaque site (Proton Pass)",
+      "keyword": "ALIAS",
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Merci pour ton commentaire 💚\n\nPetite astuce : un alias email est une adresse qui redirige vers ta vraie boîte. Tu en crées une par site. Si l'une fuit, tu la supprimes, sans toucher à ta vraie adresse.\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le lien vers Proton Pass. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
+      "link_button": "Voir Proton Pass",
+      "url": "https://go.getproton.me/aff_c?offer_id=38&aff_id=20541&source=dm62",
+      "public_replies": [
+        "{username} je te l'envoie en message privé 📩",
+        "C'est parti, regarde tes messages 💚",
+        "{username} bien reçu ! Je t'écris en privé 🔐",
+        "Envoyé ! Un alias par site, et ta vraie adresse reste secrète ✉️",
+        "C'est dans tes DM 📲",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📩",
+        "Si un alias fuit, tu le supprimes. Simple. La suite en DM 😉",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM 👀"
+      ],
+      "metricool": {
+        "flow_id": 21534,
+        "post": "2026-11-07 19:06",
+        "caption": "Ton adresse e-mail est partout : chaque inscription la donne à un site"
+      },
+      "fichier": "62-proton-pass-alias.json"
+    },
+    {
+      "id": "66",
+      "title": "Checklist gratuite",
+      "keyword": "CHECKLIST",
+      "keywords": [
+        "check-list"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Voilà ta checklist gratuite : 5 réglages à faire ce soir, 10 minutes, rien à installer ✅\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le lien : tu peux la recevoir par email ou la télécharger en PDF. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir la checklist",
+      "url": "https://mode-parano.com/checklist/?utm_source=dm66",
+      "public_replies": [
+        "{username} ta checklist est dans tes DM 💚",
+        "C'est parti, regarde tes messages ! 🔒",
+        "{username} envoyé en DM ✅",
+        "5 réglages, 10 minutes, rien à installer. C'est dans tes DM 📩",
+        "Hop, dans ta boîte de réception 📲",
+        "{username} regarde tes messages privés 👀",
+        "Envoyé ! Tu peux la recevoir par email ou en PDF 📄",
+        "C'est parti en DM, bon courage pour ce soir 💪",
+        "{username} checklist envoyée 💚",
+        "Reçu ! Va voir tes DM 👀"
+      ],
+      "metricool": {
+        "flow_id": 26428,
+        "post": "2026-11-20 19:08",
+        "caption": "Commente CHECKLIST pour recevoir la checklist gratuite en message privé"
+      },
+      "fichier": "66-checklist.json"
+    },
+    {
+      "id": "69",
+      "title": "Proton (offre Unlimited)",
+      "keyword": "PROTON",
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Merci pour ton commentaire 💚\n\nVoici l'offre Proton Unlimited : Mail, Pass (avec les alias email), VPN et Drive réunis dans un seul abonnement, par une société suisse.\n\nIl y a souvent une réduction en cours : le prix du moment s'affiche sur la page. Et c'est remboursé sous 30 jours si ça ne te plaît pas.\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà ton lien vers Proton Unlimited 👇 Le prix du moment s'affiche sur la page, avec la réduction quand il y en a une. Si tu veux juste une messagerie, regarde aussi Mail Plus.",
+      "link_button": "Voir l'offre",
+      "url": "https://go.getproton.me/aff_c?offer_id=76&aff_id=20541&source=dm69",
+      "public_replies": [
+        "{username} je t'envoie ça en DM 💚",
+        "C'est parti, regarde tes messages ! 🔒",
+        "{username} envoyé en DM 📩",
+        "Mail, Pass, VPN et Drive : tout est expliqué en DM 🇨🇭",
+        "Hop, dans ta boîte de réception 📲",
+        "{username} regarde tes messages privés 👀",
+        "Envoyé ! Le prix du moment est sur la page 😉",
+        "C'est dans tes DM 💚",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM 👀"
+      ],
+      "metricool": {
+        "flow_id": 30577,
+        "post": "2026-11-29 (carrousel) + 2026-12-03 (Reel alias)",
+        "caption": "N'importe quelle publication dans Metricool : carrousel du 29/11 + Reel alias du 03/12"
+      },
+      "fichier": "69-proton-unlimited.json"
+    },
+    {
+      "id": "72",
+      "title": "Avant Noël, préviens tes parents",
+      "keyword": "PARENTS",
+      "keywords": [
+        "parent"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 arnaques de Noël, 5 parades :\n\n1️⃣ Faux enfant (« j'ai changé de numéro ») : appelle ton enfant sur son numéro habituel.\n2️⃣ Faux banquier : une banque ne demande jamais tes codes.\n3️⃣ Faux colis : aucun lien, site officiel du transporteur, SMS transféré au 33700.\n4️⃣ Faux support « virus » : n'appelle pas, éteins et rallume.\n5️⃣ On te presse ? Raccroche et appelle un proche.\n\n📞 Déjà arrivé : ta banque tout de suite, puis Info Escroqueries 0 805 805 817 (gratuit).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/arnaque-faux-proche-message/?utm_source=dm72",
+      "public_replies": [
+        "{username} la fiche pour tes parents est dans tes DM 📩",
+        "Super réflexe de penser à tes parents 👏 Tout est en DM",
+        "{username} regarde tes messages privés 👀 (et tes demandes de messages)",
+        "Envoyé ! Montre-la à tes proches pendant le repas de Noël 🎄",
+        "C'est parti en DM ! 5 arnaques, 5 parades ✅",
+        "{username} envoyé en privé, à partager en famille 👨‍👩‍👧",
+        "Hop, dans ta boîte de réception 📲",
+        "« J'ai changé de numéro »… La parade est en DM 📱",
+        "{username} tout est en DM 💚",
+        "Reçu ! Va voir tes DM, tes parents te remercieront 🎁"
+      ],
+      "metricool": {
+        "flow_id": 32393,
+        "post": "2026-12-19 18:57 (programmé)",
+        "caption": "Commente PARENTS — carrousel du 19/12"
+      },
+      "fichier": "72-noel-previens-tes-parents.json"
+    },
+    {
+      "id": "75",
+      "title": "Le SMS du faux livreur de Noël",
+      "keyword": "LIVRAISON",
+      "keywords": [
+        "livraisons"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réflexes anti faux colis :\n\n1️⃣ Le SMS tombe pile quand tu attends un colis : c'est voulu.\n2️⃣ Ne clique sur aucun lien. Aucune société sérieuse ne demande tes données par SMS.\n3️⃣ Ouvre toi-même l'appli ou le site du transporteur.\n4️⃣ Vérifie l'adresse exacte, et n'installe aucune appli hors des magasins officiels.\n5️⃣ Transfère le SMS au 33700 (gratuit).\n\n🚨 Tu as cliqué ? Opposition sur ta carte et nouveaux mots de passe.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/faux-sms-livraison-colis/?utm_source=dm75",
+      "public_replies": [
+        "{username} les 5 réflexes anti faux colis sont dans tes DM 📩",
+        "Bonne idée de te méfier avant les colis de fin d'année 👏",
+        "{username} regarde tes messages privés 👀 (et tes demandes de messages)",
+        "Envoyé ! Garde-les sous la main pour les soldes de janvier 📦",
+        "C'est parti en DM ! Le lien du SMS, on n'y touche pas 🚫",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "Le 33700, c'est gratuit et ça aide tout le monde. Le reste est en DM",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM avant ton prochain colis 📮"
+      ],
+      "metricool": {
+        "flow_id": 32396,
+        "post": "2026-12-28 18:57 (programmé)",
+        "caption": "Commente LIVRAISON — carrousel du 28/12"
+      },
+      "fichier": "75-faux-livreur-noel.json"
+    },
+    {
+      "id": "81",
+      "title": "Ton « banquier » t'appelle : ne valide rien",
+      "keyword": "VALIDER",
+      "keywords": [
+        "valide",
+        "valides"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réflexes anti faux banquier :\n\n1️⃣ « On bloque une fraude » : ta banque n'a besoin d'aucune action de ta part pour ça.\n2️⃣ Ni code, ni mot de passe, ni identifiant. Une banque ne les demande jamais.\n3️⃣ Ne valide dans l'appli aucune opération que tu n'as pas lancée, même « pour l'annuler ».\n4️⃣ Raccroche et rappelle toi-même via l'appli ou le numéro de ta carte.\n5️⃣ Trop tard ? Opposition, preuves, plainte. Info Escroqueries : 0 805 805 817 (gratuit).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm81",
+      "public_replies": [
+        "{username} les 5 réflexes anti faux banquier sont dans tes DM 📩",
+        "Bon réflexe de t'en préoccuper 👏 Tout est en DM",
+        "{username} regarde tes messages privés 👀 (et tes demandes de messages)",
+        "Envoyé ! Ne valide rien que tu n'as pas lancé toi-même 🏦",
+        "C'est parti en DM ! À partager à tes proches 🔁",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📲",
+        "« Validez pour annuler l'opération »… c'est le piège. Les détails en DM",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM avant le prochain appel « de ta banque » 📞"
+      ],
+      "metricool": {
+        "flow_id": 32399,
+        "post": "2027-01-15 18:57 (programmé)",
+        "caption": "Commente VALIDER — carrousel du 15/01/2027"
+      },
+      "fichier": "81-faux-banquier-valider.json"
+    },
+    {
+      "id": "83",
+      "title": "Que sait ton VPN de ce que tu fais ? (Proton VPN)",
+      "keyword": "TUNNEL",
+      "keywords": [
+        "tunnels"
+      ],
+      "active": "test",
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire.\n\n3 questions rapides sur ton VPN :\n1️⃣ Sais-tu quelles données ton VPN actuel garde ?\n2️⃣ L'utilises-tu sur le Wi-Fi public ?\n3️⃣ As-tu déjà lu sa politique de confidentialité ?\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voilà le lien vers Proton VPN. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
+      "link_button": "Voir Proton VPN",
+      "url": "https://go.getproton.me/aff_c?offer_id=26&aff_id=20541&source=dm83",
+      "public_replies": [
+        "{username} un message privé t'attend 📩",
+        "Belle question que celle de ton VPN 👏 Je te réponds en DM",
+        "{username} regarde tes messages privés 👀 (et tes demandes de messages)",
+        "Envoyé ! 3 questions rapides sur ton VPN, puis le lien 🔐",
+        "C'est parti en DM 📲",
+        "{username} envoyé en privé 🔒",
+        "Hop, dans ta boîte de réception 📩",
+        "Ton VPN sait peut-être plus de choses que tu ne crois… La suite en DM",
+        "{username} tout est en DM ✅",
+        "Reçu ! Va voir tes DM 📶"
+      ],
+      "metricool": {
+        "flow_id": 32392,
+        "post": "2026-12-23 12:30 (programmé)",
+        "caption": "Commente TUNNEL — carrousel outil du mercredi 23/12"
+      },
+      "fichier": "83-proton-vpn-tunnel.json"
     }
   ]
 }

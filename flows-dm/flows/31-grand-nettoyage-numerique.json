@@ -1,0 +1,31 @@
+{
+  "id": "31",
+  "title": "Le grand nettoyage numérique",
+  "keyword": "NETTOYAGE",
+  "keywords": [
+    "nettoyages"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Le grand nettoyage trimestriel (1 heure) :\n\n1️⃣ Comptes morts : justdeleteme.xyz donne les liens de suppression. Fouille tes vieux mails « Bienvenue chez… ».\n2️⃣ Applis pas ouvertes depuis 3 mois : supprimées.\n3️⃣ Extensions du navigateur : garde les 5 ou 6 utiles.\n4️⃣ Historiques : suppression auto à 3 mois sur myactivity.google.com.\n5️⃣ Accès tiers (Google, Facebook, Instagram) : retire ce que tu n'utilises plus.\n\n📅 Mets un rappel tous les 3 mois.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-google/?utm_source=dm31",
+  "public_replies": [
+    "{username} la checklist du grand nettoyage est dans tes DM 📩",
+    "Envoyé ! 1 heure par trimestre, c'est le check-up de ta vie en ligne 🧹",
+    "{username} regarde tes messages privés 👀",
+    "Chaque vieux compte oublié est une fuite en puissance. La méthode est en DM",
+    "C'est parti en DM ! Commence par les comptes morts 🪦",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Comptes, applis, extensions, historiques, accès : tout est en DM ✅",
+    "{username} tout est en DM, mets un rappel 📅",
+    "Reçu ! Va voir tes DM, grand ménage en vue 🧽"
+  ],
+  "metricool": {
+    "flow_id": 13167,
+    "post": "2026-09-29 19:06",
+    "caption": "Combien de comptes as-tu créés dans ta vie ? 100 ? 200 ?"
+  }
+}

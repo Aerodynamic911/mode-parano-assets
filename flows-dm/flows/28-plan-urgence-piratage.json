@@ -1,0 +1,31 @@
+{
+  "id": "28",
+  "title": "Piraté ? Le plan d'urgence",
+  "keyword": "URGENCE",
+  "keywords": [
+    "urgences"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Voici le plan d'urgence, garde ce message.\n\nLes 60 premières minutes :\n1️⃣ Change le mot de passe DEPUIS UN AUTRE APPAREIL sain.\n2️⃣ Vérifie l'email et le téléphone de récupération, le pirate a pu les changer.\n3️⃣ « Déconnecter tous les appareils ».\n4️⃣ Change les mots de passe réutilisés, en commençant par ton email principal.\n5️⃣ Préviens tes contacts : le pirate peut les arnaquer en ton nom.\n\nAprès la crise : double authentification partout, un gestionnaire de mots de passe, et plainte en cas de vol d'argent (utile pour la banque).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/compte-pirate/?utm_source=dm28",
+  "public_replies": [
+    "{username} le plan d'urgence est dans tes DM, garde-le précieusement 📩",
+    "Envoyé ! Tout se joue dans les 60 premières minutes ⏱️",
+    "{username} regarde tes messages privés 👀",
+    "Enregistre le post ET garde le DM. Le jour où ça arrive, tu l'auras sous la main 📌",
+    "C'est parti en DM ! Étape 1 : toujours depuis un autre appareil 📱",
+    "{username} envoyé en privé 🔐",
+    "Dans le stress, sans plan, on fait n'importe quoi. Le plan est en DM 🧭",
+    "Hop, dans ta boîte de réception 📲",
+    "{username} tout est en DM, étape par étape ✅",
+    "Reçu ! Va voir tes DM, et espérons que tu n'en auras jamais besoin 🤞"
+  ],
+  "metricool": {
+    "flow_id": 13164,
+    "post": "2026-09-20 19:03",
+    "caption": "Ça arrive un mardi soir. Un mail : « Nouvelle connexion depuis un appa…"
+  }
+}

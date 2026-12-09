@@ -1,0 +1,28 @@
+{
+  "id": "69",
+  "title": "Proton (offre Unlimited)",
+  "keyword": "PROTON",
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Merci pour ton commentaire 💚\n\nVoici l'offre Proton Unlimited : Mail, Pass (avec les alias email), VPN et Drive réunis dans un seul abonnement, par une société suisse.\n\nIl y a souvent une réduction en cours : le prix du moment s'affiche sur la page. Et c'est remboursé sous 30 jours si ça ne te plaît pas.\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà ton lien vers Proton Unlimited 👇 Le prix du moment s'affiche sur la page, avec la réduction quand il y en a une. Si tu veux juste une messagerie, regarde aussi Mail Plus.",
+  "link_button": "Voir l'offre",
+  "url": "https://go.getproton.me/aff_c?offer_id=76&aff_id=20541&source=dm69",
+  "public_replies": [
+    "{username} je t'envoie ça en DM 💚",
+    "C'est parti, regarde tes messages ! 🔒",
+    "{username} envoyé en DM 📩",
+    "Mail, Pass, VPN et Drive : tout est expliqué en DM 🇨🇭",
+    "Hop, dans ta boîte de réception 📲",
+    "{username} regarde tes messages privés 👀",
+    "Envoyé ! Le prix du moment est sur la page 😉",
+    "C'est dans tes DM 💚",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 👀"
+  ],
+  "metricool": {
+    "flow_id": 30577,
+    "post": "2026-11-29 (carrousel) + 2026-12-03 (Reel alias)",
+    "caption": "N'importe quelle publication dans Metricool : carrousel du 29/11 + Reel alias du 03/12"
+  }
+}

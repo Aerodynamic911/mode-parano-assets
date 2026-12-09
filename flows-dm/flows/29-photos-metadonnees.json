@@ -1,0 +1,31 @@
+{
+  "id": "29",
+  "title": "Ce que tes photos révèlent",
+  "keyword": "PHOTO",
+  "keywords": [
+    "photos"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Partager tes photos sans te dévoiler :\n\n1️⃣ Coupe la localisation de l'appareil photo.\niPhone : Réglages > Confidentialité > Service de localisation > Appareil photo > Jamais.\nAndroid : appli photo > Paramètres > Localisation.\n\n2️⃣ Instagram et Facebook effacent les données GPS. Le mail, le Drive et les « fichiers originaux » en messagerie, non.\n\n3️⃣ Regarde l'arrière-plan : courrier, écrans, fenêtres, reflets.\n\n4️⃣ Les photos de vacances ? Au retour.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir la checklist",
+  "url": "https://mode-parano.com/checklist/?utm_source=dm29",
+  "public_replies": [
+    "{username} le guide photo est dans tes DM 📩",
+    "Envoyé ! Une photo de ton chat peut donner ton adresse… La parade est en DM 🐱",
+    "{username} regarde tes messages privés 👀",
+    "C'est parti en DM ! Le réglage prend 30 secondes 📸",
+    "Même sans données cachées, l'arrière-plan parle. Tout est en DM 🔍",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Les vacances, on les poste au retour 😉 Le reste est en DM",
+    "{username} checklist envoyée ✅",
+    "Reçu ! Va voir tes DM avant ta prochaine photo 📷"
+  ],
+  "metricool": {
+    "flow_id": 13165,
+    "post": "2026-09-23 19:07",
+    "caption": "Chaque photo prise avec ton téléphone contient des données invisibles…"
+  }
+}

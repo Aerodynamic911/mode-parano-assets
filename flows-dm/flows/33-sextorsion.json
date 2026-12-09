@@ -1,0 +1,31 @@
+{
+  "id": "33",
+  "title": "La sextorsion",
+  "keyword": "CHANTAGE",
+  "keywords": [
+    "chantages"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Si toi ou un proche êtes victime de sextorsion :\n\n1️⃣ Ne paie JAMAIS : ça ne s'arrête pas après, ça recommence.\n\n2️⃣ Garde les preuves (captures de toute la conversation), puis bloque.\n\n3️⃣ Signale sur signal.gouv.fr et porte plainte. C'est un délit : tu es la victime.\n\n4️⃣ Tu connais quelqu'un dans ce cas ? Le silence est ce que l'arnaqueur espère. Un soutien sans jugement change tout.\n\nTu peux me répondre ici en toute discrétion si tu as besoin d'aide.\n\nLa suite est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà ma page sur les arnaques courantes et les bons réflexes. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Voir les arnaques",
+  "url": "https://mode-parano.com/arnaques/?utm_source=dm33",
+  "public_replies": [
+    "{username} je t'ai envoyé la marche à suivre en DM, en toute discrétion 📩",
+    "Envoyé ! Payer ne règle jamais rien 🚫",
+    "{username} regarde tes messages privés 👀",
+    "La honte est leur meilleure arme. C'est pour ça qu'on en parle. Tout est en DM",
+    "Tu es la victime, pas le coupable. Les étapes sont en DM 💚",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "C'est un délit, et ça se signale. Comment faire : en DM",
+    "{username} tout est en DM, tu n'es pas seul·e 💬",
+    "Reçu ! Va voir tes DM, et parles-en autour de toi 🤝"
+  ],
+  "metricool": {
+    "flow_id": 13169,
+    "post": "2026-11-01 19:06",
+    "caption": "« On a ta vidéo. Paie ou on diffuse à tous tes contacts. »"
+  }
+}

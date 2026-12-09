@@ -1,0 +1,31 @@
+{
+  "id": "50",
+  "title": "Revendre son téléphone sans te vendre",
+  "keyword": "REVENTE",
+  "keywords": [
+    "reventes"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta liste avant de revendre ou donner un appareil :\n\n1️⃣ Sauvegarde photos, contacts et messages, et vérifie la copie.\n2️⃣ Déconnecte ton compte Apple ou Google.\n3️⃣ Désactive la localisation de l'appareil (Localiser).\n4️⃣ Réinitialisation d'usine.\n5️⃣ Retire la carte SIM et la carte mémoire.\n6️⃣ Vérifie qu'il redémarre comme neuf, sans ton compte.\n\n💻 Ordinateur : sauvegarde, déconnexion des comptes, puis réinitialisation complète.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir la checklist",
+  "url": "https://mode-parano.com/checklist/?utm_source=dm50",
+  "public_replies": [
+    "{username} ta liste avant de revendre est dans tes DM 📩",
+    "Envoyé ! Tes données restent chez toi 📱",
+    "{username} regarde tes messages privés 👀",
+    "C'est parti en DM ! L'étape 2 est celle que tout le monde oublie 😉",
+    "Un téléphone vendu sans être vidé, c'est ta vie privée qui part avec. Tout est en DM",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Vinted, Leboncoin, reprise en magasin : même checklist. Elle est en DM ✅",
+    "{username} checklist envoyée ✅",
+    "Reçu ! Va voir tes DM avant de mettre l'annonce en ligne 🏷️"
+  ],
+  "metricool": {
+    "flow_id": 13191,
+    "post": "2026-11-22 19:02",
+    "caption": "Tu t'apprêtes à vendre, donner ou recycler ton téléphone ?…"
+  }
+}

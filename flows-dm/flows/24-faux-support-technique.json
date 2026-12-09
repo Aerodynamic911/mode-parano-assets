@@ -1,0 +1,31 @@
+{
+  "id": "24",
+  "title": "L'arnaque au faux support technique",
+  "keyword": "SUPPORT",
+  "keywords": [
+    "supports"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 3 règles d'or, à partager à tes proches :\n\n1️⃣ Personne n'appelle pour un virus. Microsoft, Apple, ta banque, ton opérateur : jamais.\n\n2️⃣ Jamais de prise en main à distance (AnyDesk, TeamViewer…) pour un inconnu.\n\n3️⃣ Popup alarmante = on ferme le navigateur. L'ordi va bien, la popup EST l'arnaque.\n\n🚨 Si un proche s'est fait avoir : couper internet, faire opposition à la banque, changer les mots de passe depuis un autre appareil, porter plainte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm24",
+  "public_replies": [
+    "{username} c'est dans tes DM, les 3 règles d'or 📩",
+    "Envoyé ! Transfère-le à tes parents, c'est eux qu'on vise en premier 👵👴",
+    "{username} regarde tes messages privés 👀",
+    "Microsoft ne t'appellera jamais. Jamais. Tout est en DM 📩",
+    "La popup fait peur, et la peur fait appeler. Le réflexe à avoir est dans tes DM 🧠",
+    "{username} guide envoyé en privé, à partager sans modération 🔁",
+    "C'est parti en DM ! Retiens au moins la règle n°2 😉",
+    "Hop, dans ta boîte de réception 📲",
+    "{username} envoyé ! Et si un proche s'est fait avoir, la marche à suivre y est aussi",
+    "Reçu 👍 Va voir tes DM, ça peut sauver les économies de quelqu'un"
+  ],
+  "metricool": {
+    "flow_id": 13158,
+    "post": "2026-09-08 19:05",
+    "caption": "« Votre ordinateur est infecté. Appelez immédiatement le support Micro…"
+  }
+}

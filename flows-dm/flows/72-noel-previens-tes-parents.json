@@ -1,0 +1,31 @@
+{
+  "id": "72",
+  "title": "Avant Noël, préviens tes parents",
+  "keyword": "PARENTS",
+  "keywords": [
+    "parent"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 arnaques de Noël, 5 parades :\n\n1️⃣ Faux enfant (« j'ai changé de numéro ») : appelle ton enfant sur son numéro habituel.\n2️⃣ Faux banquier : une banque ne demande jamais tes codes.\n3️⃣ Faux colis : aucun lien, site officiel du transporteur, SMS transféré au 33700.\n4️⃣ Faux support « virus » : n'appelle pas, éteins et rallume.\n5️⃣ On te presse ? Raccroche et appelle un proche.\n\n📞 Déjà arrivé : ta banque tout de suite, puis Info Escroqueries 0 805 805 817 (gratuit).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/arnaque-faux-proche-message/?utm_source=dm72",
+  "public_replies": [
+    "{username} la fiche pour tes parents est dans tes DM 📩",
+    "Super réflexe de penser à tes parents 👏 Tout est en DM",
+    "{username} regarde tes messages privés 👀 (et tes demandes de messages)",
+    "Envoyé ! Montre-la à tes proches pendant le repas de Noël 🎄",
+    "C'est parti en DM ! 5 arnaques, 5 parades ✅",
+    "{username} envoyé en privé, à partager en famille 👨‍👩‍👧",
+    "Hop, dans ta boîte de réception 📲",
+    "« J'ai changé de numéro »… La parade est en DM 📱",
+    "{username} tout est en DM 💚",
+    "Reçu ! Va voir tes DM, tes parents te remercieront 🎁"
+  ],
+  "metricool": {
+    "flow_id": 32393,
+    "post": "2026-12-19 18:57 (programmé)",
+    "caption": "Commente PARENTS — carrousel du 19/12"
+  }
+}

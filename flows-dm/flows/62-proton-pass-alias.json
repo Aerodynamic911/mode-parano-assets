@@ -1,0 +1,28 @@
+{
+  "id": "62",
+  "title": "Un e-mail différent pour chaque site (Proton Pass)",
+  "keyword": "ALIAS",
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Merci pour ton commentaire 💚\n\nPetite astuce : un alias email est une adresse qui redirige vers ta vraie boîte. Tu en crées une par site. Si l'une fuit, tu la supprimes, sans toucher à ta vraie adresse.\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le lien vers Proton Pass. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
+  "link_button": "Voir Proton Pass",
+  "url": "https://go.getproton.me/aff_c?offer_id=38&aff_id=20541&source=dm62",
+  "public_replies": [
+    "{username} je te l'envoie en message privé 📩",
+    "C'est parti, regarde tes messages 💚",
+    "{username} bien reçu ! Je t'écris en privé 🔐",
+    "Envoyé ! Un alias par site, et ta vraie adresse reste secrète ✉️",
+    "C'est dans tes DM 📲",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📩",
+    "Si un alias fuit, tu le supprimes. Simple. La suite en DM 😉",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 👀"
+  ],
+  "metricool": {
+    "flow_id": 21534,
+    "post": "2026-11-07 19:06",
+    "caption": "Ton adresse e-mail est partout : chaque inscription la donne à un site"
+  }
+}

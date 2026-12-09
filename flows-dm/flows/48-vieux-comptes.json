@@ -1,0 +1,31 @@
+{
+  "id": "48",
+  "title": "Tes vieux comptes t'exposent encore",
+  "keyword": "COMPTE",
+  "keywords": [
+    "comptes"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Le ménage dans tes comptes :\n\n1️⃣ Cherche dans ta boîte mail : « bienvenue », « confirmez votre inscription ».\n\n2️⃣ Liste ceux que tu n'utilises plus (ton gestionnaire de mots de passe aide).\n\n3️⃣ Supprime-les, ou demande l'effacement de tes données (RGPD).\n\n4️⃣ Mot de passe réutilisé sur un compte gardé ? Change-le.\n\n5️⃣ Vérifie sur haveibeenpwned.com si ton email a fuité.\n\n👉 Commence par les comptes liés à un paiement, une adresse ou des photos.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà ma checklist gratuite, pas à pas.\n\nPour tes prochaines inscriptions, une adresse à part évite que tout fuite au même endroit. J'utilise Proton Mail, gratuit pour commencer : https://mode-parano.com/mail/dm48\n\nUne question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir la checklist",
+  "url": "https://mode-parano.com/checklist/?utm_source=dm48",
+  "public_replies": [
+    "{username} le guide pour supprimer tes vieux comptes est dans tes DM 📩",
+    "Envoyé ! On fait le ménage 🧹",
+    "{username} regarde tes messages privés 👀",
+    "C'est parti en DM ! Commence par chercher « bienvenue » dans tes mails 🔍",
+    "Un compte oublié, c'est une porte laissée ouverte. Tout est en DM 🚪",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Ton email a peut-être déjà fuité… Comment vérifier : en DM",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM, grand ménage en vue 🧽"
+  ],
+  "metricool": {
+    "flow_id": 13188,
+    "post": "2026-11-16 19:03",
+    "caption": "Combien de comptes as-tu créés depuis 10 ans ?"
+  }
+}

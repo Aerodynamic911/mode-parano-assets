@@ -1,0 +1,31 @@
+{
+  "id": "32",
+  "title": "Le piège du faux recruteur",
+  "keyword": "EMPLOI",
+  "keywords": [
+    "emplois"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Avant de répondre à une offre d'emploi suspecte :\n\n1️⃣ Vérifie l'entreprise : site officiel, avis, SIRET sur un annuaire officiel.\n\n2️⃣ Exige un entretien en visio. Un refus systématique = on fuit.\n\n3️⃣ Ne paie jamais pour un emploi : matériel, formation, frais… même « remboursé plus tard ».\n\n4️⃣ Ni RIB ni pièce d'identité avant un vrai contrat signé.\n\n🚨 Signaux d'alarme : salaire trop beau, embauche en 48 h, entretien uniquement par chat.\n\nUn doute sur une offre ? Réponds ici, on vérifie ensemble.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm32",
+  "public_replies": [
+    "{username} la checklist anti faux recruteur est dans tes DM 📩",
+    "Envoyé ! L'entretien uniquement par chat, c'est le signal que beaucoup ratent 💬",
+    "{username} regarde tes messages privés 👀",
+    "Aucune vraie entreprise ne te fait acheter ton matériel. Tout est en DM 💼",
+    "C'est parti en DM ! Et envoie-moi l'offre si tu as un doute 🔍",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Le faux chèque à encaisser puis reverser fait encore des victimes. Les détails en DM",
+    "{username} tout est en DM, 3 vérifications avant de répondre ✅",
+    "Reçu ! Va voir tes DM avant ton prochain « entretien » 😉"
+  ],
+  "metricool": {
+    "flow_id": 13168,
+    "post": "2026-10-02 19:05",
+    "caption": "Salaire au-dessus du marché, 100% télétravail, embauche en 48h sans vr…"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "23",
+  "title": "Sécurise ton compte Instagram",
+  "keyword": "INSTA",
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta checklist sécurité Instagram (10 min) :\n\n1️⃣ Un mot de passe unique, rien qu'à Insta (Bitwarden le crée et le retient).\n\n2️⃣ Double authentification par appli (2FAS), pas par SMS : Réglages > Sécurité.\n\n3️⃣ Activité de connexion : déconnecte tout appareil inconnu.\n\n4️⃣ Applis et sites web : retire ce que tu n'utilises plus.\n\n5️⃣ Email et téléphone de récupération à jour.\n\n⚠️ Meta ne t'enverra jamais un mail qui menace de supprimer ton compte avec un lien à cliquer.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-instagram/?utm_source=dm23",
+  "public_replies": [
+    "{username} c'est parti, ta checklist sécurité est dans tes DM 📩",
+    "Envoyé en DM ! 10 minutes de réglages, des mois d'ennuis évités 🔒",
+    "{username} regarde tes messages privés, tout y est 👀",
+    "Récupérer un compte volé prend des mois. Le protéger, 10 minutes. C'est dans tes DM 📩",
+    "C'est dans ta boîte de réception ! Commence par la double authentification 😉",
+    "{username} checklist envoyée en DM, coche les 5 cases ce soir ✅",
+    "Les vieilles applis connectées, c'est la faille que tout le monde oublie. Le détail est en DM 🔍",
+    "Hop, envoyé en privé 📩 Le faux mail « violation de copyright », on en parle aussi",
+    "{username} je t'ai tout envoyé en message privé 🔐",
+    "Bien reçu ! Va voir tes DM, la checklist t'attend 📲"
+  ],
+  "metricool": {
+    "flow_id": 13157,
+    "post": "2026-09-05 19:03",
+    "caption": "Ironique de lire ça sur Instagram ? Peut-être. Indispensable ? Certain…"
+  }
+}

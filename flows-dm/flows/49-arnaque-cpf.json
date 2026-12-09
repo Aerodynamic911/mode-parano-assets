@@ -1,0 +1,28 @@
+{
+  "id": "49",
+  "title": "L'arnaque au CPF",
+  "keyword": "CPF",
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Si on t'appelle ou t'écrit pour ton CPF :\n\n1️⃣ Ne donne ni code reçu par SMS ni identifiants.\n\n2️⃣ Raccroche et ne rappelle pas le numéro affiché.\n\n3️⃣ Connecte-toi toi-même sur moncompteformation.gouv.fr, tapé dans ton navigateur.\n\n4️⃣ Signale sur cybermalveillance.gouv.fr, et les SMS au 33700.\n\n5️⃣ Préviens tes proches.\n\n🚨 Déjà donné des infos ? Change tes mots de passe, préviens l'organisme officiel et surveille ton compte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm49",
+  "public_replies": [
+    "{username} les bons réflexes contre l'arnaque CPF sont dans tes DM 📩",
+    "Envoyé ! Ton CPF n'expire pas au téléphone 😉",
+    "{username} regarde tes messages privés 👀",
+    "Pas de pression, pas de code. Tout est en DM 🛡️",
+    "C'est parti en DM ! Le 33700, c'est pour signaler les SMS 📲",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📩",
+    "« Formation gratuite, il suffit de… » Non. Les détails en DM 🚩",
+    "{username} tout est en DM, à transférer à tes proches 🔁",
+    "Reçu ! Va voir tes DM avant le prochain appel 📞"
+  ],
+  "metricool": {
+    "flow_id": 13190,
+    "post": "2026-11-19 19:03",
+    "caption": "« Votre CPF va expirer, rappelez-nous. »…"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "83",
+  "title": "Que sait ton VPN de ce que tu fais ? (Proton VPN)",
+  "keyword": "TUNNEL",
+  "keywords": [
+    "tunnels"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire.\n\n3 questions rapides sur ton VPN :\n1️⃣ Sais-tu quelles données ton VPN actuel garde ?\n2️⃣ L'utilises-tu sur le Wi-Fi public ?\n3️⃣ As-tu déjà lu sa politique de confidentialité ?\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le lien vers Proton VPN. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
+  "link_button": "Voir Proton VPN",
+  "url": "https://go.getproton.me/aff_c?offer_id=26&aff_id=20541&source=dm83",
+  "public_replies": [
+    "{username} un message privé t'attend 📩",
+    "Belle question que celle de ton VPN 👏 Je te réponds en DM",
+    "{username} regarde tes messages privés 👀 (et tes demandes de messages)",
+    "Envoyé ! 3 questions rapides sur ton VPN, puis le lien 🔐",
+    "C'est parti en DM 📲",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📩",
+    "Ton VPN sait peut-être plus de choses que tu ne crois… La suite en DM",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 📶"
+  ],
+  "metricool": {
+    "flow_id": 32392,
+    "post": "2026-12-23 12:30 (programmé)",
+    "caption": "Commente TUNNEL — carrousel outil du mercredi 23/12"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "39",
+  "title": "Vie privée et applis de rencontre",
+  "keyword": "RENCONTRE",
+  "keywords": [
+    "rencontres"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Dater sans tout exposer :\n\n1️⃣ Limite la précision de ta distance dans les réglages de vie privée de l'appli.\n\n2️⃣ Recherche d'image inversée (Google Lens) sur sa photo de profil avant de t'investir.\n\n3️⃣ Nom complet, employeur, adresse : pas dans les 10 premiers messages.\n\n4️⃣ Argent demandé = fin de la conversation. Même « juste cette fois ».\n\n5️⃣ Premier rendez-vous : lieu public, quelqu'un prévenu, ton propre transport.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm39",
+  "public_replies": [
+    "{username} le guide rencontre en toute sécurité est dans tes DM 📩",
+    "Envoyé ! Avec 3 mesures de distance, on peut retrouver ton adresse… Le réglage est en DM 📍",
+    "{username} regarde tes messages privés 👀",
+    "Argent demandé = fin de la conversation. Le reste est en DM 💔",
+    "C'est parti en DM ! Le coup de la recherche d'image, c'est 30 secondes 🔍",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Un profil trop parfait mérite une vérification 😉 Tout est en DM",
+    "{username} tout est en DM, bonnes rencontres ✨",
+    "Reçu ! Va voir tes DM avant ton prochain match 💬"
+  ],
+  "metricool": {
+    "flow_id": 13176,
+    "post": "2026-10-23 19:05",
+    "caption": "Certaines applis de rencontre affichent la distance à laquelle tu te t…"
+  }
+}

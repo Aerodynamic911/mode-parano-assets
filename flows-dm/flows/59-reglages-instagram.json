@@ -1,0 +1,33 @@
+{
+  "id": "59",
+  "title": "5 réglages Instagram",
+  "keyword": "CHECKUP",
+  "keywords": [
+    "check-up",
+    "checkups",
+    "check ups"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages Instagram à faire :\n\n1️⃣ Double authentification : Centre de comptes > Mot de passe et sécurité. Une appli plutôt que le SMS.\n\n2️⃣ Où tu es connecté·e : déconnecte les appareils inconnus.\n\n3️⃣ Compte perso ? Passe-le en privé.\n\n4️⃣ Messages et réponses aux stories : filtre les inconnus.\n\n5️⃣ Statut d'activité : désactive-le.\n\n(Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-instagram/?utm_source=dm59",
+  "public_replies": [
+    "{username} tes 5 réglages Instagram sont dans tes DM 📩",
+    "Envoyé ! Qui te voit, qui t'écrit : tu reprends la main 🔒",
+    "{username} regarde tes messages privés 👀",
+    "C'est parti en DM ! Commence par la double authentification 🔐",
+    "Ton statut « en ligne » en dit long… Le réglage est en DM 🟢",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Les messages d'inconnus, ça se filtre. Tout est en DM 📨",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM, 5 minutes suffisent ⏱️"
+  ],
+  "metricool": {
+    "flow_id": 15180,
+    "post": "2026-11-06 19:09",
+    "caption": "5 réglages à changer sur ton Instagram : qui te voit, qui t'écrit, qui…"
+  }
+}

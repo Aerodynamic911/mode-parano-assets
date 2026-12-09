@@ -1,0 +1,31 @@
+{
+  "id": "36",
+  "title": "Faux conseiller bancaire",
+  "keyword": "VIREMENT",
+  "keywords": [
+    "virements"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Le réflexe qui bloque l'arnaque au faux conseiller :\n\n🚫 Ta banque ne te demande JAMAIS de lire un code reçu par SMS. Aucune exception.\n\n📞 « Ta banque » t'appelle ?\n1️⃣ Raccroche, même si on te parle d'urgence.\n2️⃣ Rappelle le numéro au dos de ta carte, jamais celui qu'on te donne.\n\n📲 On te demande d'installer AnyDesk ou TeamViewer ? Refuse, toujours.\n\n🚨 Code déjà donné ? Appelle tout de suite ta banque au numéro officiel pour faire opposition, puis porte plainte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm36",
+  "public_replies": [
+    "{username} le réflexe anti faux conseiller est dans tes DM 📩",
+    "Envoyé ! Ta banque ne te demandera JAMAIS un code SMS 🏦",
+    "{username} regarde tes messages privés 👀",
+    "Il connaît ton nom et ta banque grâce à une fuite. C'est ce qui le rend crédible. La parade est en DM",
+    "C'est parti en DM ! Raccroche, rappelle le numéro au dos de ta carte 📞",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Une fois le code donné, l'argent part en minutes. Le réflexe est en DM ⏱️",
+    "{username} tout est en DM, à transférer à tes proches 🔁",
+    "Reçu ! Va voir tes DM avant le prochain appel « de ta banque » 😉"
+  ],
+  "metricool": {
+    "flow_id": 13173,
+    "post": "2026-10-14 19:09",
+    "caption": "Il connaît ton nom, ta banque, ton dernier achat…"
+  }
+}
