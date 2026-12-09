@@ -188,8 +188,13 @@ async function onComment(v, env) {
   await log(env, { type: "comment", flow_id: flow.id, media_id: mediaId, user_hash: uh });
   const first = await env.DB.prepare("INSERT OR IGNORE INTO sent (flow_id, user_hash, ts) VALUES (?, ?, ?)").bind(flow.id, uh, now()).run();
   if (!first.meta.changes) return log(env, { type: "skipped", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: "déjà reçu" });
-  const delay = randomDelay(cfg, flow, "dm1", [60, 240]);
-  await enqueue(env, delay, "dm1", { flow_id: flow.id, comment_id: commentId, media_id: mediaId, user_hash: uh, username: from.username || "" });
+  // Délais comptés depuis l'heure du commentaire (pas depuis son repérage) : réponse publique et DM 1
+  // sont programmés chacun de leur côté.
+  const t0 = Date.parse(v.ts || "");
+  const base = Number.isFinite(t0) && t0 <= Date.now() && Date.now() - t0 < 10 * 60_000 ? t0 : Date.now();
+  const task = { flow_id: flow.id, comment_id: commentId, media_id: mediaId, user_hash: uh, username: from.username || "" };
+  await enqueueAt(env, base + randomDelay(cfg, flow, "dm1", [120, 150]) * 1000, "dm1", task);
+  await enqueueAt(env, base + randomDelay(cfg, flow, "public", [20, 90]) * 1000, "public", task);
 }
 
 // ---------- envois différés : délai aléatoire pour une réponse « humaine » ----------
@@ -200,15 +205,20 @@ function randomDelay(cfg, flow, kind, fallback) {
   return Math.round(a + Math.random() * Math.max(0, b - a));
 }
 
-function enqueue(env, seconds, kind, data) {
-  const due = new Date(Date.now() + seconds * 1000).toISOString();
+function enqueueAt(env, dueMs, kind, data) {
+  const due = new Date(dueMs).toISOString();
   return env.DB.prepare("INSERT INTO queue (due, kind, data) VALUES (?, ?, ?)").bind(due, kind, JSON.stringify(data)).run();
 }
 
 // Lancé chaque minute : envoie ce qui est arrivé à échéance (au plus 20 par passage).
 async function runQueue(env) {
-  const { results } = await env.DB.prepare("SELECT id, kind, data FROM queue WHERE due <= ? ORDER BY due LIMIT 20").bind(now()).all();
+  // Passage chaque minute : on prend aussi ce qui arrive à échéance dans les 25 s et on attend l'heure
+  // exacte (le top du Worker Solauw passe par une requête : 30 s au plus après la réponse).
+  const ahead = new Date(Date.now() + 25_000).toISOString();
+  const { results } = await env.DB.prepare("SELECT id, due, kind, data FROM queue WHERE due <= ? ORDER BY due LIMIT 20").bind(ahead).all();
   for (const row of results || []) {
+    const wait = Date.parse(row.due) - Date.now();
+    if (wait > 0) await new Promise((r) => setTimeout(r, wait));
     const del = await env.DB.prepare("DELETE FROM queue WHERE id = ?").bind(row.id).run();
     if (!del.meta.changes) continue; // déjà pris par un autre passage
     const t = JSON.parse(row.data);
@@ -252,7 +262,6 @@ async function sendDm1(t, env) {
     await env.DB.prepare("DELETE FROM sent WHERE flow_id = ? AND user_hash = ?").bind(flow.id, uh).run();
     return log(env, { type: "dm_error", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: String(e).slice(0, 300) });
   }
-  await enqueue(env, randomDelay(cfg, flow, "public", [60, 360]), "public", t);
 }
 
 async function sendPublic(t, env) {
