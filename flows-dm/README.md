@@ -16,6 +16,10 @@ il reçoit un DM avec le bouton « Recevoir le lien 🔗 », puis un 2e DM avec 
 - Adresse du webhook à donner à Meta : `https://mp-flows-dm.<compte>.workers.dev/webhook` (champs Instagram : `comments`, `messages`, `messaging_postbacks`).
 - Test local : `node --test test/logic.test.mjs` et `node check.mjs`.
 
+## Réglages communs MP + Solauw
+
+`communs.json` : **un seul réglage** pour les deux outils (demande de Julien, 09/12/2026) : délais au hasard comptés depuis le commentaire (réponse publique 20 s-2 min, DM 2-3 min) et `direct_link` (le lien part dans le 1er DM, sans autre échange). `build.mjs` le recopie dans les deux `flows.json` ; `delays` et `direct_link` sont refusés dans un `_reglages.json`.
+
 ## Créer un nouveau flow (tâches du 2 du mois, ou à la main)
 
 Depuis le 09/12/2026, **plus aucun flow dans Metricool** (décision de Julien). Un nouveau post « Commente MOT » = un fichier ici.

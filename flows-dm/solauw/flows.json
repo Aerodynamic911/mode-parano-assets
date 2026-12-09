@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "about": "Flows DM Instagram de @solauw_sound (Worker ss-flows-dm, même code que mp-flows-dm). Fichier GÉNÉRÉ par node flows-dm/build.mjs solauw à partir de flows/*.json. Textes en anglais. auto_link \"all\" : chaque post dont la légende dit « Comment MOT » après active_since est relié au flow. active : false, \"test\" (seulement test_users), true (tout le monde).",
+  "about": "Flows DM Instagram de @solauw_sound (Worker ss-flows-dm, même code que mp-flows-dm). Fichier GÉNÉRÉ par node flows-dm/build.mjs solauw à partir de flows/*.json. Textes en anglais. auto_link \"all\" : chaque post dont la légende dit « Comment MOT » après active_since est relié au flow. active : false, \"test\" (seulement test_users), true (tout le monde). Délais et lien direct : réglage COMMUN aux deux outils (MP et Solauw) dans flows-dm/communs.json.",
   "test_users": [
     "quizzle.app"
   ],
@@ -13,13 +13,13 @@
       "It's in your inbox 📩"
     ],
     "delays": {
-      "dm1": [
-        120,
-        180
-      ],
       "public": [
         20,
         120
+      ],
+      "dm1": [
+        120,
+        180
       ],
       "dm2": [
         4,
