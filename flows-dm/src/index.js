@@ -175,7 +175,7 @@ async function health(env) {
       missing: ["instagram_basic", "instagram_manage_comments", "instagram_manage_messages", "pages_manage_metadata"].filter((x) => !(d.scopes || []).includes(x)),
       error: d.error?.message };
   } catch (e) { token = "vérification impossible : " + String(e).slice(0, 100); }
-  return json({ ok: true, webhook_meta: sub ? JSON.parse(sub.v) : "pas encore tenté", meta_token: token, derniers_posts: recent, flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, recent_errors: last.results,
+  return json({ ok: true, webhook_meta: sub ? JSON.parse(sub.v) : "pas encore tenté", meta_token: token, jeton_page: JSON.parse((await env.DB.prepare("SELECT v FROM kv WHERE k = 'page_token_state'").first())?.v || '"pas encore tenté"'), derniers_posts: recent, flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, recent_errors: last.results,
     secrets: { META_TOKEN: !!env.META_TOKEN, APP_SECRET: !!env.APP_SECRET, VERIFY_TOKEN: !!env.VERIFY_TOKEN } });
 }
 
@@ -289,6 +289,11 @@ async function pageToken(env) {
   return env.META_TOKEN;
 }
 async function ensurePageToken(env) {
+  const r = await ensurePageToken0(env);
+  await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES ('page_token_state', ?)").bind(JSON.stringify({ r, at: now() })).run();
+  return r;
+}
+async function ensurePageToken0(env) {
   if (!env.META_TOKEN || !env.APP_SECRET) return "secrets manquants";
   const srcHash = await hash(env.META_TOKEN, env);
   const row = await env.DB.prepare("SELECT v FROM kv WHERE k = 'page_token'").first();
