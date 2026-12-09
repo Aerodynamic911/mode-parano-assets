@@ -38,6 +38,12 @@ export function pick(list, seed) {
   return list[h % list.length];
 }
 
+// {username} -> @pseudo ; sans pseudo connu, la mention disparaît proprement.
+export function fillReply(text, username) {
+  const u = String(username || "").replace(/[^A-Za-z0-9._]/g, "");
+  return u ? text.replaceAll("{username}", "@" + u) : text.replace(/\{username\}[\s,:!]*/g, "").replace(/^\s+/, "");
+}
+
 // Vérifie que flows.json est utilisable ; renvoie la liste des problèmes.
 export function checkConfig(cfg) {
   const errs = [];

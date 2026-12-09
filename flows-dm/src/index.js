@@ -3,7 +3,7 @@
 // -> appui sur le bouton -> DM 2 avec le lien (guide, checklist…), clic compté par /r/<flow>.
 // Réglages : flows.json du dépôt (lu en direct), routes post -> flow dans D1.
 // Secrets Cloudflare (jamais dans le dépôt) : META_TOKEN, APP_SECRET, VERIFY_TOKEN.
-import { pickFlow, allowed, parisDay, pick, checkConfig } from "./logic.js";
+import { pickFlow, allowed, parisDay, checkConfig, fillReply } from "./logic.js";
 
 const RAW = "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main";
 const API = "https://api.github.com/repos/Aerodynamic911/mode-parano-assets/contents";
@@ -17,6 +17,7 @@ export default {
     if (p.startsWith("/r/")) return click(p.slice(3), env, ctx);
     if (p === "/stats.json") return stats(env);
     if (p === "/health") return health(env);
+    if (p === "/medias.json") return medias(env);
     if (p === "/setup" && req.method === "POST") { await ensurePageToken(env); await ensureAppSubscription(env); await ensureSubscribed(env); return health(env); }
     return new Response("Mode Parano", { status: 404 });
   },
@@ -25,6 +26,21 @@ export default {
     ctx.waitUntil((async () => { await ensurePageToken(env); await Promise.all([refreshRoutes(env, true), ensureAppSubscription(env), ensureSubscribed(env)]); })());
   },
 };
+
+// Liste des posts Instagram publiés (infos publiques) pour relier chaque flow à son post.
+async function medias(env) {
+  const out = [];
+  let after = "";
+  for (let i = 0; i < 6; i++) {
+    const q = { fields: "id,timestamp,media_type,caption,permalink,comments_count", limit: "100" };
+    if (after) q.after = after;
+    const r = await graph(env, "GET", `${env.IG_USER_ID}/media`, q);
+    for (const m of r.data || []) out.push({ id: m.id, ts: m.timestamp, type: m.media_type, url: m.permalink, comments: m.comments_count, caption: (m.caption || "").slice(0, 120) });
+    after = r.paging?.next ? r.paging?.cursors?.after : "";
+    if (!after) break;
+  }
+  return json({ count: out.length, medias: out });
+}
 
 // ---------- webhook ----------
 function verifyHandshake(url, env) {
@@ -143,13 +159,24 @@ async function onComment(v, env) {
     await env.DB.prepare("DELETE FROM sent WHERE flow_id = ? AND user_hash = ?").bind(flow.id, uh).run();
     return log(env, { type: "dm_error", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: String(e).slice(0, 300) });
   }
-  const reply = pick(flow.public_replies || d.public_replies, commentId);
+  const reply = await nextReply(env, flow, d, from.username);
   if (reply) {
     try {
       await graph(env, "POST", `${commentId}/replies`, { message: reply });
       await log(env, { type: "public_reply", flow_id: flow.id, media_id: mediaId });
     } catch (e) { await log(env, { type: "error", flow_id: flow.id, detail: "réponse publique : " + String(e).slice(0, 250) }); }
   }
+}
+
+// Réponses publiques à tour de rôle (aucune répétée avant que toutes soient passées), {username} -> @pseudo.
+async function nextReply(env, flow, d, username) {
+  const list = flow.public_replies || d.public_replies || [];
+  if (!list.length) return null;
+  const k = "rr:" + flow.id;
+  const row = await env.DB.prepare("SELECT v FROM kv WHERE k = ?").bind(k).first();
+  const n = Number(row?.v || 0);
+  await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES (?, ?)").bind(k, String(n + 1)).run();
+  return fillReply(list[n % list.length], username);
 }
 
 // ---------- bouton -> DM 2 ----------
