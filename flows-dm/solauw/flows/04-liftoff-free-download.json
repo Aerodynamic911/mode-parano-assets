@@ -1,0 +1,27 @@
+{
+  "id": "liftoff",
+  "title": "Liftoff, free download",
+  "keyword": "LIFTOFF",
+  "keywords": [
+    "lift off"
+  ],
+  "active": "test",
+  "auto_link": "all",
+  "active_since": "2026-12-09T16:30:00Z",
+  "dm1": "Hey! 👋 Thanks for the comment.\n\nLiftoff is yours for free (MP3 320). Two steps: follow my Neon Nights playlist on Spotify, then download the track 🚀\n\nTap « Get the link » just below 👇",
+  "dm2": "Here's the download page. Follow Neon Nights first, then the download button unlocks. Enjoy, and tell me where you'll play it 💜",
+  "link_button": "Download Liftoff",
+  "url": "https://solauw.fr/free/liftoff/",
+  "public_replies": [
+    "{username} the download link is in your DMs 🚀",
+    "Sent! Check your messages 📩",
+    "{username} check your inbox 👀",
+    "Liftoff is on its way to your DMs ✈️",
+    "Done, it's in your messages 💜",
+    "{username} sent, enjoy the track 🚀",
+    "In your DMs 📩",
+    "Check your messages, enjoy Liftoff ✈️",
+    "{username} link sent 💜",
+    "On its way to your inbox 📩"
+  ]
+}
