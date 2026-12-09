@@ -51,7 +51,9 @@ export function autoLinks(flows, medias, routes) {
   const out = [];
   const takenMedia = new Set(routes.map((r) => r.media_id));
   const linkedFlows = new Set(routes.map((r) => r.flow_id));
-  const waiting = flows.filter((f) => f.active && f.active_since && !(f.media_ids || []).length && !(f.jobs || []).length && !linkedFlows.has(f.id));
+  // auto_link "all" : le flow se relie à TOUS les posts « Comment(e) MOT » publiés après active_since.
+  const waiting = flows.filter((f) => f.active && f.active_since &&
+    (f.auto_link === "all" || (!(f.media_ids || []).length && !(f.jobs || []).length && !linkedFlows.has(f.id))));
   const sorted = [...medias].sort((a, b) => Date.parse(a.timestamp) - Date.parse(b.timestamp));
   for (const f of waiting) {
     const since = Date.parse(f.active_since);
@@ -59,7 +61,7 @@ export function autoLinks(flows, medias, routes) {
     const re = new RegExp(`COMMENT\\w*\\W{0,4}(${kws.join("|")})(?![A-Z0-9])`);
     for (const m of sorted) {
       if (takenMedia.has(m.id) || Date.parse(m.timestamp) < since) continue;
-      if (re.test(norm(m.caption || ""))) { out.push([m.id, f.id]); takenMedia.add(m.id); break; }
+      if (re.test(norm(m.caption || ""))) { out.push([m.id, f.id]); takenMedia.add(m.id); if (f.auto_link !== "all") break; }
     }
   }
   return out;
@@ -76,6 +78,7 @@ export function checkConfig(cfg) {
     if (ids.has(f.id)) errs.push(`${where}: id en double`);
     ids.add(f.id);
     if (!f.keyword) errs.push(`${where}: keyword manquant`);
+    if (f.auto_link !== undefined && f.auto_link !== "all") errs.push(`${where}: auto_link doit valoir "all" ou être absent`);
     if (![true, false, "test"].includes(f.active)) errs.push(`${where}: active doit être true, false ou "test"`);
     if (!f.dm1 || f.dm1.length > 1000) errs.push(`${where}: dm1 vide ou plus de 1000 caractères`);
     if (!f.dm2 || f.dm2.length > 640) errs.push(`${where}: dm2 vide ou plus de 640 caractères`);

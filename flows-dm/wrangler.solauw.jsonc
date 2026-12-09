@@ -1,0 +1,24 @@
+// Worker des flows DM Instagram de Solauw Sound (@solauw_sound) : même code que mp-flows-dm, réglages flows-dm/solauw/flows.json.
+// Déployé par .github/workflows/flows-dm.yml. Secrets (rangés par Julien dans Cloudflare, jamais ici) : META_TOKEN (Solauw), APP_SECRET.
+// Pas de PUBLIC_WEBHOOK : l'appli Meta n'a qu'une adresse de webhook (celle de mp-flows-dm), qui renvoie ici les événements de Solauw.
+{
+  "name": "ss-flows-dm",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "triggers": { "crons": ["*/10 * * * *", "* * * * *"] },
+  "vars": {
+    "NAME": "Solauw Sound",
+    "IG_USER_ID": "17841476218128465",
+    "PAGE_ID": "353991624456629",
+    "APP_ID": "1485833153193181",
+    "GRAPH_VERSION": "v26.0",
+    "PUBLIC_BASE": "https://ss-flows-dm.benichoujulien.workers.dev",
+    "CONFIG_URL": "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/flows-dm/solauw/flows.json",
+    "HOME_URL": "https://solauw.fr/"
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "ss-flows-dm", "database_id": "REMPLI_AU_DEPLOIEMENT" }
+  ],
+  "observability": { "enabled": true }
+}

@@ -19,7 +19,7 @@ export default {
     if (p === "/health") return health(env);
     if (p === "/medias.json") return medias(env);
     if (p === "/setup" && req.method === "POST") { await ensurePageToken(env); await ensureAppSubscription(env); await ensureSubscribed(env); return health(env); }
-    return new Response("Mode Parano", { status: 404 });
+    return new Response(env.NAME || "Mode Parano", { status: 404 });
   },
   async scheduled(ev, env, ctx) {
     if (ev.cron !== "*/10 * * * *") return ctx.waitUntil((async () => {
@@ -62,6 +62,14 @@ async function receive(req, env, ctx) {
   }
   let body;
   try { body = JSON.parse(raw); } catch { return new Response("bad json", { status: 400 }); }
+  // Même appli Meta pour plusieurs comptes : un seul webhook possible. Les événements d'un autre compte
+  // (FORWARD_IDS, ex. @solauw_sound) sont renvoyés tels quels, signature comprise, à son Worker (FORWARD_URL).
+  const fwd = (env.FORWARD_IDS || "").split(",").map((x) => x.trim()).filter(Boolean);
+  if (env.FORWARD_URL && fwd.length && (body.entry || []).some((e) => fwd.includes(String(e.id)))) {
+    ctx.waitUntil(fetch(env.FORWARD_URL, { method: "POST", body: raw,
+      headers: { "Content-Type": "application/json", "x-hub-signature-256": req.headers.get("x-hub-signature-256") } })
+      .catch((e) => log(env, { type: "error", detail: "renvoi : " + String(e).slice(0, 200) })));
+  }
   ctx.waitUntil(handle(body, env).catch((e) => log(env, { type: "error", detail: String(e).slice(0, 300) })));
   return new Response("EVENT_RECEIVED"); // Meta veut une réponse rapide
 }
@@ -261,7 +269,7 @@ async function onButton(flowId, senderId, env) {
 async function click(id, env, ctx) {
   const cfg = await config(env);
   const flow = cfg.flows.find((f) => f.id === decodeURIComponent(id));
-  if (!flow) return Response.redirect("https://mode-parano.com/", 302);
+  if (!flow) return Response.redirect(env.HOME_URL || "https://mode-parano.com/", 302);
   ctx.waitUntil(log(env, { type: "click", flow_id: flow.id }));
   return Response.redirect(flow.url, 302);
 }

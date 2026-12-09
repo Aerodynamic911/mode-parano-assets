@@ -60,3 +60,15 @@ test("autoLinks : relie le post « Commente MOT-CLÉ » publié après l'ouvertu
   assert.deepEqual(autoLinks(flows, medias, [{ media_id: "6", flow_id: "72" }]), []);
   assert.deepEqual(autoLinks(flows, [{ id: "8", timestamp: "2026-12-19T17:57:00+0000", caption: "Commente PARENTSX" }], []), []);
 });
+
+test("autoLinks : auto_link all relie tous les posts « Comment MOT » (Solauw)", async () => {
+  const { autoLinks, checkConfig } = await import("../src/logic.js");
+  const flows = [{ id: "neon", keyword: "NEON", active: "test", auto_link: "all", active_since: "2026-12-09T14:30:00Z" }];
+  const medias = [{ id: "1", timestamp: "2026-12-08T10:00:00+0000", caption: "Comment NEON" },
+    { id: "2", timestamp: "2026-12-10T18:00:00+0000", caption: "New tracks! Comment NEON and I'll DM you the playlist" },
+    { id: "3", timestamp: "2026-12-12T18:00:00+0000", caption: "Comment NEON 🌃" },
+    { id: "4", timestamp: "2026-12-13T18:00:00+0000", caption: "Comment NEONS" }];
+  assert.deepEqual(autoLinks(flows, medias, [{ media_id: "2", flow_id: "neon" }]), [["3", "neon"]]);
+  assert.deepEqual(autoLinks(flows, medias, []), [["2", "neon"], ["3", "neon"]]);
+  assert.ok(checkConfig({ flows: [{ ...flows[0], auto_link: "yes", dm1: "a", dm2: "b", url: "https://x" }] }).some((e) => e.includes("auto_link")));
+});

@@ -1,0 +1,26 @@
+{
+  "id": "neon",
+  "title": "Neon Nights (playlist)",
+  "keyword": "NEON",
+  "keywords": [
+    "neon nights"
+  ],
+  "active": "test",
+  "auto_link": "all",
+  "active_since": "2026-12-09T14:30:00Z",
+  "dm1": "Hey! 👋 Thanks for the comment.\n\nNeon Nights is my synthwave night drive playlist: retrowave, nu disco and great new artists, refreshed every Sunday 🌃\n\nTap « Get the link » just below 👇",
+  "dm2": "Here it is! Tap Follow (the + icon) on Spotify so the new tracks land in your library every Sunday. A song I should add? Reply here, I read everything 💜",
+  "url": "https://open.spotify.com/playlist/7nnZL0cWhL5AK44YVdhci3",
+  "public_replies": [
+    "{username} the playlist is in your DMs 🌃",
+    "Sent! Check your messages 📩",
+    "{username} check your inbox 👀",
+    "Neon Nights is on its way to your DMs 🚗",
+    "Done, it's in your messages 💜",
+    "{username} sent, enjoy the drive 🌃",
+    "In your DMs, new tracks every Sunday 📩",
+    "Check your messages, see you on the night drive 🌆",
+    "{username} link sent 💜",
+    "On its way to your inbox 📩"
+  ]
+}
