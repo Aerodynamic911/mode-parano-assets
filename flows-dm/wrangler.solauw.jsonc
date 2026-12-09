@@ -15,7 +15,8 @@
     "GRAPH_VERSION": "v26.0",
     "PUBLIC_BASE": "https://ss-flows-dm.benichoujulien.workers.dev",
     "CONFIG_URL": "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/flows-dm/solauw/flows.json",
-    "HOME_URL": "https://solauw.fr/"
+    "HOME_URL": "https://solauw.fr/",
+    "SUBSCRIBE_FIELDS": "feed,messages,messaging_postbacks"
   },
   "d1_databases": [
     { "binding": "DB", "database_name": "ss-flows-dm", "database_id": "REMPLI_AU_DEPLOIEMENT" }
