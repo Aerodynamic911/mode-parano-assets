@@ -25,7 +25,8 @@
         4,
         15
       ]
-    }
+    },
+    "direct_link": true
   },
   "flows": [
     {
@@ -66,6 +67,7 @@
       "media_ids": [
         "18134355781899672"
       ],
+      "dm1_direct": "Hey! 👋 Thanks for the comment.\n\nNeon Nights is my synthwave night drive playlist: retrowave, nu disco and great new artists, refreshed every Sunday 🌃\n\nTap the button below, then hit Follow (the + icon) on Spotify so the new tracks land in your library every Sunday. A song I should add? Reply here, I read everything 💜",
       "fichier": "01-neon-nights.json"
     },
     {
@@ -103,6 +105,7 @@
         "Check your DMs, it's there ✨",
         "{username} sent! Enjoy 🎧"
       ],
+      "dm1_direct": "Hey! 👋 Thanks for the comment.\n\nSynthwave Christmas is my retro 80s Christmas playlist: retrowave and outrun Xmas songs for the whole season 🎄\n\nTap the button below, then hit Follow (the + icon) on Spotify to keep it in your library until Christmas. A song I should add? Reply here, I read everything 💜",
       "fichier": "02-synthwave-christmas.json"
     },
     {
@@ -140,6 +143,7 @@
         "Check your DMs, it's there ✨",
         "{username} sent! Enjoy 🎧"
       ],
+      "dm1_direct": "Hey! 👋 Thanks for the comment.\n\nWinter Deep House is my chill house playlist for cold nights: stutter house, melodic house and new artists ❄️\n\nTap the button below, then hit Follow (the + icon) on Spotify so new tracks show up in your library. A song I should add? Reply here, I read everything 💜",
       "fichier": "03-winter-deep-house.json"
     },
     {
@@ -178,6 +182,7 @@
         "Check your DMs, it's there ✨",
         "{username} sent! Enjoy 🎧"
       ],
+      "dm1_direct": "Hey! 👋 Thanks for the comment.\n\nLiftoff is yours for free (MP3 320) 🚀 Tap the button below: follow my Neon Nights playlist on Spotify first, then the download button unlocks.\n\nEnjoy, and tell me where you'll play it 💜",
       "fichier": "04-liftoff-free-download.json"
     }
   ]
