@@ -1,0 +1,30 @@
+{
+  "id": "63",
+  "title": "Proton Drive (Black Friday)",
+  "keyword": "DRIVE",
+  "active": "test",
+  "media_ids": [
+    "18025708568948808"
+  ],
+  "dm1": "Merci pour ton commentaire 💚 Tes photos et tes fichiers, chiffrés, chez une société suisse.\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le lien vers Proton Drive. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
+  "link_button": "Voir Proton Drive",
+  "url": "https://go.getproton.me/aff_c?offer_id=43&aff_id=20541&source=dm63",
+  "public_replies": [
+    "{username} je t'envoie ça en DM 💚",
+    "C'est parti, regarde tes messages ! 🔒",
+    "{username} envoyé en DM 📩",
+    "Tes photos chiffrées, c'est dans tes DM ☁️",
+    "Hop, dans ta boîte de réception 📲",
+    "{username} regarde tes messages privés 👀",
+    "Envoyé ! 🔐",
+    "C'est dans tes DM 💚",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 👀"
+  ],
+  "metricool": {
+    "flow_id": 19506,
+    "post": "2026-11-25 19:09",
+    "caption": "Commente DRIVE pour recevoir la checklist et le lien. Tes photos, tes…"
+  }
+}

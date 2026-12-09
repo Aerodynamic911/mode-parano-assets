@@ -8,7 +8,9 @@
     "check ups"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "18642418942065017"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages Instagram à faire :\n\n1️⃣ Double authentification : Centre de comptes > Mot de passe et sécurité. Une appli plutôt que le SMS.\n\n2️⃣ Où tu es connecté·e : déconnecte les appareils inconnus.\n\n3️⃣ Compte perso ? Passe-le en privé.\n\n4️⃣ Messages et réponses aux stories : filtre les inconnus.\n\n5️⃣ Statut d'activité : désactive-le.\n\n(Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Ouvrir le guide",

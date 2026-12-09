@@ -10,7 +10,9 @@
     "rançongiciel"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "18088135343695503"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. La règle 3-2-1 des pros :\n\n3️⃣ copies de tes fichiers : l'original + 2 sauvegardes.\n\n2️⃣ supports différents : un disque dur externe + un cloud (Proton Drive a une offre gratuite, par exemple).\n\n1️⃣ copie déconnectée : le disque externe se débranche après chaque sauvegarde, sinon il se fait chiffrer aussi.\n\n📅 Une sauvegarde par mois, avec un rappel.\n\n🚨 Déjà touché ? Ne paie pas, coupe internet, et cherche un outil de déchiffrement gratuit sur No More Ransom.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Ouvrir la checklist",

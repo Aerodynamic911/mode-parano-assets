@@ -6,7 +6,9 @@
     "deepfakes"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "18107779457228215"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Se protéger et réagir face aux deepfakes :\n\n1️⃣ Limite les photos très exploitables en public : visage de face, haute résolution. Pas besoin de tout supprimer, juste de choisir ce qui reste public.\n\n2️⃣ De temps en temps, fais une recherche d'image inversée sur ton visage pour repérer un usage frauduleux.\n\n3️⃣ Victime ? Garde des preuves (captures, liens, dates), signale sur la plateforme et sur signal.gouv.fr. Le droit à l'image s'applique aussi aux deepfakes.\n\nLa suite est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà ma page sur les arnaques courantes et les bons réflexes. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Voir les arnaques",

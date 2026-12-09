@@ -6,7 +6,9 @@
     "emplois"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "17952803325258839"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Avant de répondre à une offre d'emploi suspecte :\n\n1️⃣ Vérifie l'entreprise : site officiel, avis, SIRET sur un annuaire officiel.\n\n2️⃣ Exige un entretien en visio. Un refus systématique = on fuit.\n\n3️⃣ Ne paie jamais pour un emploi : matériel, formation, frais… même « remboursé plus tard ».\n\n4️⃣ Ni RIB ni pièce d'identité avant un vrai contrat signé.\n\n🚨 Signaux d'alarme : salaire trop beau, embauche en 48 h, entretien uniquement par chat.\n\nUn doute sur une offre ? Réponds ici, on vérifie ensemble.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Ouvrir le guide",

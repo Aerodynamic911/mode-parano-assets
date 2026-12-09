@@ -6,7 +6,9 @@
     "bilans"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "18138330175736003"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Si tu ne retiens que 3 choses :\n\n1️⃣ Un gestionnaire de mots de passe + la double authentification (Bitwarden et 2FAS sont gratuits). Ça bloque la grande majorité des attaques.\n\n2️⃣ Un VPN de confiance, audité, sans revente de données. Indispensable sur le Wi-Fi public.\n\n3️⃣ Le réflexe de la pause : 5 minutes avant toute action demandée en urgence. L'urgence est leur arme n°1.\n\nMerci de suivre le compte 💚 Une question sur un post ? Réponds ici.\n\nTous mes guides sont sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà tous mes guides, gratuits et pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Voir tous les guides",

@@ -6,7 +6,9 @@
     "achats"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "18110598932611821"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Avant de sortir la carte sur un site inconnu :\n\n1️⃣ L'âge du site : tape son nom sur whois.com. Moins de 6 mois = prudence maximale.\n\n2️⃣ Les vrais avis : Google, Trustpilot. Jamais seulement ceux affichés sur le site.\n\n3️⃣ Le nom de domaine : marque-outlet-france.shop, .top, .xyz… les vraies marques n'en utilisent pas.\n\n4️⃣ Paie par carte, jamais par virement : la carte offre un recours, le virement aucun.\n\n🚨 Prix trop bas + urgence = presque toujours une arnaque.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Ouvrir le guide",

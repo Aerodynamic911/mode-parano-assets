@@ -4,7 +4,7 @@
 import fs from "node:fs";
 const dir = new URL("./flows/", import.meta.url);
 const base = JSON.parse(fs.readFileSync(new URL("_reglages.json", dir)));
-const files = fs.readdirSync(dir).filter((f) => /^\d+-.+\.json$/.test(f)).sort((a, b) => parseInt(a) - parseInt(b) || a.localeCompare(b));
+const files = fs.readdirSync(dir).filter((f) => /^\d+[a-z]?-.+\.json$/.test(f)).sort((a, b) => parseInt(a) - parseInt(b) || a.localeCompare(b));
 const flows = files.map((f) => ({ ...JSON.parse(fs.readFileSync(new URL(f, dir))), fichier: f }));
 const out = JSON.stringify({ ...base, flows }, null, 2) + "\n";
 const target = new URL("./flows.json", import.meta.url);

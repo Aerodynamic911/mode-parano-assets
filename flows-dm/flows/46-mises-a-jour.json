@@ -6,7 +6,9 @@
     "updates"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "18039924311656390"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta routine mises à jour en 5 minutes :\n\n1️⃣ Mises à jour automatiques sur ton téléphone et ton ordinateur.\n\n2️⃣ Navigateur et extensions à jour.\n\n3️⃣ Box et objets connectés : vérifie dans l'appli du fabricant.\n\n4️⃣ Redémarre quand l'appareil te le demande.\n\n5️⃣ Un appareil qui ne reçoit plus de correctifs ? Remplace-le ou isole-le de ton réseau.\n\n📅 À refaire une fois par mois.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Ouvrir la checklist",

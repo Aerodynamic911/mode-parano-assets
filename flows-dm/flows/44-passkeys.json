@@ -6,7 +6,9 @@
     "passkeys"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "18147013621579456"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Passer aux passkeys (clés d'accès) :\n\n1️⃣ Commence par ton compte Google ou Apple : sécurité, puis « Clés d'accès ».\n\n2️⃣ Valide avec ton empreinte, ton visage ou le code du téléphone.\n\n3️⃣ Garde la double authentification et tes codes de récupération en secours.\n\n4️⃣ Ton gestionnaire de mots de passe gère les passkeys ? Enregistre-les dedans.\n\n5️⃣ Puis tes autres comptes, un par un.\n\n🚫 Ne tape jamais ton mot de passe sur un lien reçu par message.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Ouvrir le guide",
