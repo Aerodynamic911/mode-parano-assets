@@ -5,7 +5,7 @@
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
-  "triggers": { "crons": ["*/10 * * * *"] },
+  "triggers": { "crons": ["*/10 * * * *", "* * * * *"] },
   "vars": {
     "IG_USER_ID": "17841448188647170",
     "PAGE_ID": "1163345373534617",
