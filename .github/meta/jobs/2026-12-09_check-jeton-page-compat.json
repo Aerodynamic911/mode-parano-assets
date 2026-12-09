@@ -1,0 +1,5 @@
+{
+  "network": "facebook",
+  "type": "check",
+  "note": "Contrôle après le passage au jeton utilisateur partagé : ici avec l’ancien jeton de Page (compatibilité)."
+}
