@@ -15,3 +15,20 @@ il reçoit un DM avec le bouton « Recevoir le lien 🔗 », puis un 2e DM avec 
 - **Secrets du dépôt** pour le déploiement : `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
 - Adresse du webhook à donner à Meta : `https://mp-flows-dm.<compte>.workers.dev/webhook` (champs Instagram : `comments`, `messages`, `messaging_postbacks`).
 - Test local : `node --test test/logic.test.mjs` et `node check.mjs`.
+
+## Créer un nouveau flow (tâches du 2 du mois, ou à la main)
+
+Depuis le 09/12/2026, **plus aucun flow dans Metricool** (décision de Julien). Un nouveau post « Commente MOT » = un fichier ici.
+
+1. **Mot-clé** : nouveau, absent de tous les `keyword` et `keywords` de `flows/*.json` (`grep -ri '"MOT"' flows-dm/flows/`), pas un mot court contenu dans d'autres mots.
+2. **Fichier** `flows/NN-sujet.json` (NN = numéro du post, sujet en minuscules avec tirets). Modèles : `57-reglages-whatsapp.json` (guide du site), `66-checklist.json` (checklist), `83-proton-vpn-tunnel.json` (Proton). Champs :
+   - `id` (« NN », texte), `title` (titre du post, + « (Proton <produit>) » si affilié), `keyword` (MAJUSCULES, sans accent), `keywords` (variantes en minuscules : pluriel, accent, en deux mots).
+   - `active` : `true` ; `active_since` : heure UTC de création (`AAAA-MM-JJTHH:MM:SSZ`), les commentaires plus anciens sont ignorés.
+   - Lien au post : `jobs` = `["<job>_ig.json"]` si le post part par l'API Meta (`.github/meta/jobs/`) ; sinon `media_ids: []` et le flow se **relie tout seul** au premier post publié après `active_since` dont la légende contient « Commente MOT ».
+   - `dm1` (**640 caractères au plus**, sinon pas de vrai bouton) : « Salut ! 👋 Merci pour ton commentaire. » + l'essentiel en puces 1️⃣ 2️⃣ 3️⃣ (Proton : 3 questions courtes) + « Appuie sur « Recevoir le lien » juste en dessous 👇 ». Ni lien, ni prix, ni mention de partenariat ou d'affiliation.
+   - `dm2` (≤ 640) : « Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚 » (Proton : « Voilà le lien vers <produit>. Si tu as besoin d'aide, réponds ici, je lis tout 💚 »).
+   - `link_button` (≤ 20) : « Ouvrir le guide », « Ouvrir la checklist » ou « Voir Proton <produit> ».
+   - `url` : guide du même sujet `https://mode-parano.com/guides/<slug>/?utm_source=dmNN` (en ligne au plus tard le jour du post), à défaut la checklist `https://mode-parano.com/checklist/?utm_source=dmNN` ; Proton : `https://go.getproton.me/aff_c?offer_id=<Mail 7|VPN 26|Pass 38|Drive 43|Lumo 68>&aff_id=20541&source=dmNN`.
+   - `public_replies` : 10 réponses courtes et différentes (≤ 300 caractères, 1 emoji), dont 4 avec `{username}` (devient @pseudo), sans lien ni prix.
+3. `node flows-dm/build.mjs` puis `node flows-dm/build.mjs --check` et `node flows-dm/check.mjs` (doivent dire OK).
+4. Branche, commit (`flows/*.json` + `flows.json`), PR vers `main`, fusion une fois les vérifications au vert. Le Worker lit `flows.json` sur `main` (1 min de cache) : rien à déployer. Contrôle : `/health` (nombre de flows, erreurs).
