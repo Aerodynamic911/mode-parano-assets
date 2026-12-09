@@ -1,0 +1,31 @@
+{
+  "id": "35",
+  "title": "Deepfake, ton visage sans toi",
+  "keyword": "DEEPFAKE",
+  "keywords": [
+    "deepfakes"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Se protéger et réagir face aux deepfakes :\n\n1️⃣ Limite les photos très exploitables en public : visage de face, haute résolution. Pas besoin de tout supprimer, juste de choisir ce qui reste public.\n\n2️⃣ De temps en temps, fais une recherche d'image inversée sur ton visage pour repérer un usage frauduleux.\n\n3️⃣ Victime ? Garde des preuves (captures, liens, dates), signale sur la plateforme et sur signal.gouv.fr. Le droit à l'image s'applique aussi aux deepfakes.\n\nLa suite est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà ma page sur les arnaques courantes et les bons réflexes. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Voir les arnaques",
+  "url": "https://mode-parano.com/arnaques/?utm_source=dm35",
+  "public_replies": [
+    "{username} le guide deepfake est dans tes DM 📩",
+    "Envoyé ! Ça ne touche pas que les célébrités, malheureusement 😕",
+    "{username} regarde tes messages privés 👀",
+    "Une poignée de photos publiques suffit. Comment réduire le risque : en DM 🎭",
+    "C'est parti en DM ! Et si ça t'arrive, la marche à suivre y est aussi 🧭",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Difficile à empêcher, mais pas à détecter et signaler. Tout est en DM 🔍",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM, ça prend 2 minutes à lire 👀"
+  ],
+  "metricool": {
+    "flow_id": 13171,
+    "post": "2026-10-11 19:04",
+    "caption": "Il suffit d'une poignée de photos publiques pour qu'une IA génère un f…"
+  }
+}

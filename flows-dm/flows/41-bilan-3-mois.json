@@ -1,0 +1,31 @@
+{
+  "id": "41",
+  "title": "Bilan : 3 mois, 40 menaces démontées",
+  "keyword": "BILAN",
+  "keywords": [
+    "bilans"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Si tu ne retiens que 3 choses :\n\n1️⃣ Un gestionnaire de mots de passe + la double authentification (Bitwarden et 2FAS sont gratuits). Ça bloque la grande majorité des attaques.\n\n2️⃣ Un VPN de confiance, audité, sans revente de données. Indispensable sur le Wi-Fi public.\n\n3️⃣ Le réflexe de la pause : 5 minutes avant toute action demandée en urgence. L'urgence est leur arme n°1.\n\nMerci de suivre le compte 💚 Une question sur un post ? Réponds ici.\n\nTous mes guides sont sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà tous mes guides, gratuits et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Voir tous les guides",
+  "url": "https://mode-parano.com/guides/?utm_source=dm41",
+  "public_replies": [
+    "{username} ton kit de démarrage est dans tes DM 📩",
+    "Envoyé ! Le point commun de presque toutes les arnaques : l'urgence ⏱️",
+    "{username} regarde tes messages privés 👀",
+    "Mots de passe + double authentification = la majorité des attaques bloquées. Le récap est en DM",
+    "C'est parti en DM ! Merci d'être là depuis le début 💚",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Tu nous rejoins ? Le récap complet est en DM pour rattraper 😉",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM, l'essentiel en 3 points 🎯"
+  ],
+  "metricool": {
+    "flow_id": 13178,
+    "post": "2026-10-29 19:05",
+    "caption": "Juillet à octobre : FAI, Wi-Fi public, fuites de données, phishing, ar…"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "37",
+  "title": "Compartimenter sa vie numérique",
+  "keyword": "COMPARTIMENT",
+  "keywords": [
+    "compartiments"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Compartimenter sa vie numérique :\n\n1️⃣ 2 ou 3 adresses email distinctes :\n🏦 « Sérieuse » : banque, impôts, santé. Jamais pour s'inscrire ailleurs.\n📱 « Quotidienne » : réseaux, streaming, applis.\n🗑️ « Jetable » : essais gratuits, forums.\n\n2️⃣ Des alias (SimpleLogin, par exemple) : une adresse par inscription risquée. Un spam ? Tu sais qui a revendu ton adresse.\n\n3️⃣ Migre petit à petit : l'adresse « sérieuse » d'abord, avec banque, impôts et santé.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas.\n\nPour ton adresse « sérieuse », je te conseille Proton Mail, gratuit pour commencer : https://mode-parano.com/mail/dm37\n\nUne question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/alias-email-masquer-adresse/?utm_source=dm37",
+  "public_replies": [
+    "{username} le guide pour compartimenter est dans tes DM 📩",
+    "Envoyé ! Une fuite sur un site random ne doit jamais toucher ta banque 🏦",
+    "{username} regarde tes messages privés 👀",
+    "Pas besoin de tout changer d'un coup. La méthode progressive est en DM 🐢",
+    "C'est parti en DM ! Un alias par inscription risquée, ça change tout ✉️",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Sérieuse, quotidienne, jetable : les 3 adresses sont expliquées en DM",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM, petit chantier pour ce week-end 🛠️"
+  ],
+  "metricool": {
+    "flow_id": 13174,
+    "post": "2026-10-17 19:05",
+    "caption": "Un seul email pour la banque, les réseaux, les achats ET le travail"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "43",
+  "title": "Tes données sont à vendre (Incogni)",
+  "keyword": "DONNEES",
+  "keywords": [
+    "donnee",
+    "donnée",
+    "données"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Pour faire effacer tes données chez les courtiers :\n\n1️⃣ Cherche ton nom, ton email et ton numéro sur les sites de courtiers.\n\n2️⃣ Envoie une demande d'effacement (RGPD, article 17) à chaque entreprise trouvée.\n\n3️⃣ Garde une trace et relance après un mois sans réponse.\n\n4️⃣ Recommence régulièrement : les données réapparaissent.\n\nTu peux tout faire toi-même, gratuitement, mais c'est long. Des services comme Incogni le font à ta place (plus efficaces aux États-Unis qu'en Europe, résultats en quelques semaines).\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le lien. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
+  "link_button": "Voir Incogni",
+  "url": "https://deal.incogni.io/aff_c?offer_id=2&aff_id=A_COMPLETER&source=dm43",
+  "public_replies": [
+    "{username} c'est dans tes DM, la méthode pour effacer tes données 📩",
+    "Envoyé ! Ton nom, ton adresse, ton email se revendent… La marche à suivre est en DM",
+    "{username} regarde tes messages privés 👀",
+    "C'est parti en DM ! Article 17 du RGPD, ton meilleur ami 📜",
+    "Faisable gratuitement, juste un peu long. Tout est en DM 🕰️",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Tes données réapparaissent souvent, d'où la routine en DM 🔁",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM, un pas à la fois 💚"
+  ],
+  "metricool": {
+    "flow_id": 13181,
+    "post": "2026-10-05 19:02",
+    "caption": "Des entreprises revendent tes données personnelles : nom, adresse, e-m…"
+  },
+  "a_completer": "lien affilié Incogni (Julien)"
+}

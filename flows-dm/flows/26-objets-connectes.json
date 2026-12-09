@@ -1,0 +1,31 @@
+{
+  "id": "26",
+  "title": "Les objets connectés",
+  "keyword": "MAISON",
+  "keywords": [
+    "maisons"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. La checklist maison connectée :\n\n🔊 Enceintes : bouton mute quand tu ne t'en sers pas, historique vocal effacé souvent.\n\n📺 TV : désactive « ACR », « données d'usage » et « pubs personnalisées ».\n\n📷 Caméras : change le mot de passe d'usine, active la double authentification, coupe l'accès à distance inutile.\n\n🤖 Aspirateur robot : refuse le partage de données et la carte dans le cloud.\n\n✅ Règle d'or : chaque objet a un mot de passe d'usine. Change-les TOUS.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir la checklist",
+  "url": "https://mode-parano.com/checklist/?utm_source=dm26",
+  "public_replies": [
+    "{username} la checklist maison connectée est dans tes DM 📩",
+    "Envoyé ! Le souci, ce n'est pas les objets, c'est la config d'usine 😉",
+    "{username} regarde tes messages privés 👀",
+    "Ta TV analyse peut-être ce que tu regardes… Le réglage est en DM 📺",
+    "C'est parti en DM ! Commence par les caméras 📷",
+    "{username} envoyé en privé, un objet à la fois 💪",
+    "Hop, dans ta boîte de réception 📲",
+    "Les mots de passe d'usine, c'est la faille n°1. Tout est en DM 🔐",
+    "{username} checklist envoyée ✅",
+    "Reçu ! Va voir tes DM, ta maison sera un peu moins bavarde 🏠"
+  ],
+  "metricool": {
+    "flow_id": 13162,
+    "post": "2026-09-14 19:06",
+    "caption": "Enceinte connectée, TV intelligente, aspirateur robot, caméras, jouets…"
+  }
+}

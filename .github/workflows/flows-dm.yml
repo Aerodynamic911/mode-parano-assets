@@ -17,6 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node --test flows-dm/test/logic.test.mjs
+      - run: node flows-dm/build.mjs --check
       - run: node flows-dm/check.mjs
   deploy:
     needs: check

@@ -1,0 +1,31 @@
+{
+  "id": "46",
+  "title": "Mises à jour : le bouton que tu repousses",
+  "keyword": "UPDATE",
+  "keywords": [
+    "updates"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta routine mises à jour en 5 minutes :\n\n1️⃣ Mises à jour automatiques sur ton téléphone et ton ordinateur.\n\n2️⃣ Navigateur et extensions à jour.\n\n3️⃣ Box et objets connectés : vérifie dans l'appli du fabricant.\n\n4️⃣ Redémarre quand l'appareil te le demande.\n\n5️⃣ Un appareil qui ne reçoit plus de correctifs ? Remplace-le ou isole-le de ton réseau.\n\n📅 À refaire une fois par mois.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir la checklist",
+  "url": "https://mode-parano.com/checklist/?utm_source=dm46",
+  "public_replies": [
+    "{username} ta routine mises à jour est dans tes DM 📩",
+    "Envoyé ! « Plus tard », on dit tous ça… 5 minutes et c'est réglé 🔄",
+    "{username} regarde tes messages privés 👀",
+    "C'est parti en DM ! Commence par activer le mode automatique ⚙️",
+    "Une mise à jour repoussée, c'est une faille laissée ouverte. Le détail est en DM 🔓",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Ta box aussi a des mises à jour 😉 Tout est en DM",
+    "{username} checklist envoyée ✅",
+    "Reçu ! Va voir tes DM, et cette fois on clique sur « Installer » 😄"
+  ],
+  "metricool": {
+    "flow_id": 13186,
+    "post": "2026-11-10 19:07",
+    "caption": "« Plus tard. » C'est la réponse qu'on donne tous à la notification de…"
+  }
+}

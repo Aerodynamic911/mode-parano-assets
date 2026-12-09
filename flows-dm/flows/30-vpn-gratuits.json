@@ -1,0 +1,33 @@
+{
+  "id": "30",
+  "title": "VPN gratuits : le vrai prix",
+  "keyword": "GRATUIT",
+  "keywords": [
+    "gratuits",
+    "gratuite",
+    "gratuites"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. VPN gratuits : comment faire le tri.\n\n✅ Gratuit acceptable : le freemium transparent. Les abonnés payants financent la version gratuite, sans revente de données (c'est le cas de Proton VPN). Moins de serveurs, mais une vraie protection.\n\n❌ Gratuit dangereux : appli inconnue 100 % gratuite, bourrée de pubs, « illimité à vie ». Là, ce sont tes données qui paient.\n\n🔍 Le bon réflexe : un service audité, qui publie ses audits.\n\nTu hésites ? Réponds ici avec ton usage, je t'aide.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/faut-il-un-vpn/?utm_source=dm30",
+  "public_replies": [
+    "{username} le tri des VPN gratuits est dans tes DM 📩",
+    "Envoyé ! Si c'est gratuit, quelqu'un paie. Souvent toi 😬",
+    "{username} regarde tes messages privés 👀",
+    "Il y a du gratuit correct et du gratuit dangereux. La différence est en DM 🔍",
+    "C'est parti en DM ! Et réponds-moi si tu hésites 💬",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Plusieurs VPN gratuits ont revendu l'historique de leurs utilisateurs… Les détails en DM",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM avant d'installer quoi que ce soit 📶"
+  ],
+  "metricool": {
+    "flow_id": 13166,
+    "post": "2026-09-26 19:04",
+    "caption": "Un VPN, c'est des serveurs partout dans le monde, de la bande passante…"
+  }
+}

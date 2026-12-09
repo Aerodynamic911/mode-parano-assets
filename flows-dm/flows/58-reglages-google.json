@@ -1,0 +1,31 @@
+{
+  "id": "58",
+  "title": "5 réglages compte Google",
+  "keyword": "GOOGLE",
+  "keywords": [
+    "googles"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages Google à faire :\n\n1️⃣ Contrôle de sécurité (myaccount.google.com > Sécurité) : appareils, applis tierces, récupération.\n\n2️⃣ Validation en deux étapes, ou mieux, une clé d'accès (passkey).\n\n3️⃣ Suppression automatique de l'activité : 3, 18 ou 36 mois.\n\n4️⃣ Historique des positions : vérifie et supprime ce que tu ne veux pas garder.\n\n5️⃣ Pubs personnalisées : désactive-les.\n\n(Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-google/?utm_source=dm58",
+  "public_replies": [
+    "{username} tes 5 réglages Google sont dans tes DM 📩",
+    "Envoyé ! Un seul compte, toute ta vie numérique… autant le régler 😉",
+    "{username} regarde tes messages privés 👀",
+    "C'est parti en DM ! Commence par le contrôle de sécurité 🔍",
+    "Google garde ton activité longtemps. Le réglage pour l'effacer est en DM 🗑️",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "La clé d'accès, c'est l'avenir du mot de passe. Les détails en DM 🔑",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM, 10 minutes suffisent ⏱️"
+  ],
+  "metricool": {
+    "flow_id": 15178,
+    "post": "2026-11-02 19:07",
+    "caption": "5 réglages à changer sur ton compte Google : un seul compte, tes mails…"
+  }
+}

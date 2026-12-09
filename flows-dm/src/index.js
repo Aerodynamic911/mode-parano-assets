@@ -22,7 +22,10 @@ export default {
     return new Response("Mode Parano", { status: 404 });
   },
   async scheduled(ev, env, ctx) {
-    if (ev.cron !== "*/10 * * * *") return ctx.waitUntil(pollComments(env).catch((e) => log(env, { type: "error", detail: "relevé : " + String(e).slice(0, 250) })));
+    if (ev.cron !== "*/10 * * * *") return ctx.waitUntil((async () => {
+      await runQueue(env).catch((e) => log(env, { type: "error", detail: "file : " + String(e).slice(0, 250) }));
+      await pollComments(env).catch((e) => log(env, { type: "error", detail: "relevé : " + String(e).slice(0, 250) }));
+    })());
     ctx.waitUntil((async () => { await ensurePageToken(env); await Promise.all([refreshRoutes(env, true), ensureAppSubscription(env), ensureSubscribed(env)]); })());
   },
 };
@@ -139,7 +142,43 @@ async function onComment(v, env) {
   await log(env, { type: "comment", flow_id: flow.id, media_id: mediaId, user_hash: uh });
   const first = await env.DB.prepare("INSERT OR IGNORE INTO sent (flow_id, user_hash, ts) VALUES (?, ?, ?)").bind(flow.id, uh, now()).run();
   if (!first.meta.changes) return log(env, { type: "skipped", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: "déjà reçu" });
+  const delay = randomDelay(cfg, flow, "dm1", [60, 240]);
+  await enqueue(env, delay, "dm1", { flow_id: flow.id, comment_id: commentId, media_id: mediaId, user_hash: uh, username: from.username || "" });
+}
+
+// ---------- envois différés : délai aléatoire pour une réponse « humaine » ----------
+// delays (secondes) dans defaults ou dans le flow : { "dm1": [min, max], "public": [min, max], "dm2": [min, max] }
+function randomDelay(cfg, flow, kind, fallback) {
+  const r = flow?.delays?.[kind] || cfg.defaults?.delays?.[kind] || fallback;
+  const [a, b] = [Number(r[0]) || 0, Number(r[1]) || 0];
+  return Math.round(a + Math.random() * Math.max(0, b - a));
+}
+
+function enqueue(env, seconds, kind, data) {
+  const due = new Date(Date.now() + seconds * 1000).toISOString();
+  return env.DB.prepare("INSERT INTO queue (due, kind, data) VALUES (?, ?, ?)").bind(due, kind, JSON.stringify(data)).run();
+}
+
+// Lancé chaque minute : envoie ce qui est arrivé à échéance (au plus 20 par passage).
+async function runQueue(env) {
+  const { results } = await env.DB.prepare("SELECT id, kind, data FROM queue WHERE due <= ? ORDER BY due LIMIT 20").bind(now()).all();
+  for (const row of results || []) {
+    const del = await env.DB.prepare("DELETE FROM queue WHERE id = ?").bind(row.id).run();
+    if (!del.meta.changes) continue; // déjà pris par un autre passage
+    const t = JSON.parse(row.data);
+    try {
+      if (row.kind === "dm1") await sendDm1(t, env);
+      else if (row.kind === "public") await sendPublic(t, env);
+    } catch (e) { await log(env, { type: "error", flow_id: t.flow_id, detail: `file ${row.kind} : ` + String(e).slice(0, 250) }); }
+  }
+}
+
+async function sendDm1(t, env) {
+  const cfg = await config(env);
+  const flow = cfg.flows.find((f) => f.id === t.flow_id);
+  if (!flow || !flow.active) return;
   const d = cfg.defaults || {};
+  const commentId = t.comment_id, mediaId = t.media_id, uh = t.user_hash;
   const message = {
     attachment: { type: "template", payload: { template_type: "button", text: flow.dm1,
       buttons: [{ type: "postback", title: flow.button_title || d.button_title || "Recevoir le lien 🔗", payload: "FLOW:" + flow.id }] } },
@@ -159,13 +198,19 @@ async function onComment(v, env) {
     await env.DB.prepare("DELETE FROM sent WHERE flow_id = ? AND user_hash = ?").bind(flow.id, uh).run();
     return log(env, { type: "dm_error", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: String(e).slice(0, 300) });
   }
-  const reply = await nextReply(env, flow, d, from.username);
-  if (reply) {
-    try {
-      await graph(env, "POST", `${commentId}/replies`, { message: reply });
-      await log(env, { type: "public_reply", flow_id: flow.id, media_id: mediaId });
-    } catch (e) { await log(env, { type: "error", flow_id: flow.id, detail: "réponse publique : " + String(e).slice(0, 250) }); }
-  }
+  await enqueue(env, randomDelay(cfg, flow, "public", [60, 360]), "public", t);
+}
+
+async function sendPublic(t, env) {
+  const cfg = await config(env);
+  const flow = cfg.flows.find((f) => f.id === t.flow_id);
+  if (!flow || !flow.active) return;
+  const reply = await nextReply(env, flow, cfg.defaults || {}, t.username);
+  if (!reply) return;
+  try {
+    await graph(env, "POST", `${t.comment_id}/replies`, { message: reply });
+    await log(env, { type: "public_reply", flow_id: flow.id, media_id: t.media_id });
+  } catch (e) { await log(env, { type: "error", flow_id: flow.id, detail: "réponse publique : " + String(e).slice(0, 250) }); }
 }
 
 // Réponses publiques à tour de rôle (aucune répétée avant que toutes soient passées), {username} -> @pseudo.
@@ -187,6 +232,8 @@ async function onButton(flowId, senderId, env) {
   if (!flow) return;
   const uh = await hash(senderId, env);
   await log(env, { type: "button", flow_id: flow.id, user_hash: uh });
+  const pause = Math.min(25, randomDelay(cfg, flow, "dm2", [4, 15])); // reste dans la limite d'un webhook
+  await new Promise((r) => setTimeout(r, pause * 1000));
   const base = env.PUBLIC_BASE || ORIGIN;
   const message = {
     attachment: { type: "template", payload: { template_type: "button", text: flow.dm2,
@@ -242,7 +289,7 @@ async function health(env) {
       missing: ["instagram_basic", "instagram_manage_comments", "instagram_manage_messages", "pages_manage_metadata"].filter((x) => !(d.scopes || []).includes(x)),
       error: d.error?.message };
   } catch (e) { token = "vérification impossible : " + String(e).slice(0, 100); }
-  return json({ ok: true, webhook_meta: sub ? JSON.parse(sub.v) : "pas encore tenté", meta_token: token, jeton_page: JSON.parse((await env.DB.prepare("SELECT v FROM kv WHERE k = 'page_token_state'").first())?.v || '"pas encore tenté"'), derniers_posts: recent, releve: JSON.parse((await env.DB.prepare("SELECT v FROM kv WHERE k = 'poll'").first())?.v || '"pas encore"'), flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, recent_errors: last.results,
+  return json({ ok: true, webhook_meta: sub ? JSON.parse(sub.v) : "pas encore tenté", meta_token: token, jeton_page: JSON.parse((await env.DB.prepare("SELECT v FROM kv WHERE k = 'page_token_state'").first())?.v || '"pas encore tenté"'), derniers_posts: recent, releve: JSON.parse((await env.DB.prepare("SELECT v FROM kv WHERE k = 'poll'").first())?.v || '"pas encore"'), flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, file_attente: (await env.DB.prepare("SELECT COUNT(*) AS n, MIN(due) AS prochain FROM queue").first()), recent_errors: last.results,
     secrets: { META_TOKEN: !!env.META_TOKEN, APP_SECRET: !!env.APP_SECRET, VERIFY_TOKEN: !!env.VERIFY_TOKEN } });
 }
 

@@ -1,0 +1,31 @@
+{
+  "id": "47",
+  "title": "Voyager sans tout exposer",
+  "keyword": "VOYAGE",
+  "keywords": [
+    "voyages"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta checklist avant de partir :\n\n1️⃣ Téléphone et applis à jour.\n2️⃣ Photos et documents sauvegardés.\n3️⃣ Localisation de l'appareil et verrouillage à distance activés.\n4️⃣ Double authentification sur tes comptes importants.\n5️⃣ Batterie externe et chargeur.\n6️⃣ Un VPN prêt pour les réseaux publics.\n\n✈️ Sur place : demande le nom exact du Wi-Fi, évite les connexions sensibles sur un réseau ouvert, et publie tes photos au retour.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/faut-il-un-vpn/?utm_source=dm47",
+  "public_replies": [
+    "{username} ta checklist voyage est dans tes DM 🧳",
+    "Envoyé ! Bon voyage, version prudente ✈️",
+    "{username} regarde tes messages privés 👀",
+    "Aéroport, hôtel, café : le Wi-Fi n'est pas toujours celui qu'on croit. Tout est en DM 📶",
+    "C'est parti en DM ! À faire avant de boucler la valise 🧳",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Les photos de vacances, on les poste au retour 😉 Le reste est en DM",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM et bon voyage 🌍"
+  ],
+  "metricool": {
+    "flow_id": 13187,
+    "post": "2026-11-13 19:06",
+    "caption": "Aéroport, hôtel, gare, café : en voyage, tu te connectes partout…"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "38",
+  "title": "Rançongiciel version particuliers",
+  "keyword": "RANCON",
+  "keywords": [
+    "rancons",
+    "rançon",
+    "rançons",
+    "rancongiciel",
+    "rançongiciel"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. La règle 3-2-1 des pros :\n\n3️⃣ copies de tes fichiers : l'original + 2 sauvegardes.\n\n2️⃣ supports différents : un disque dur externe + un cloud (Proton Drive a une offre gratuite, par exemple).\n\n1️⃣ copie déconnectée : le disque externe se débranche après chaque sauvegarde, sinon il se fait chiffrer aussi.\n\n📅 Une sauvegarde par mois, avec un rappel.\n\n🚨 Déjà touché ? Ne paie pas, coupe internet, et cherche un outil de déchiffrement gratuit sur No More Ransom.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir la checklist",
+  "url": "https://mode-parano.com/checklist/?utm_source=dm38",
+  "public_replies": [
+    "{username} la règle 3-2-1 est dans tes DM 📩",
+    "Envoyé ! Payer ne garantit rien, et ça finance le pirate 💸",
+    "{username} regarde tes messages privés 👀",
+    "Une sauvegarde branchée en permanence se fait chiffrer aussi. La bonne méthode est en DM 💾",
+    "C'est parti en DM ! Un petit chantier pour ce week-end 😉",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "10 ans de photos peuvent disparaître en minutes. La parade est en DM 📸",
+    "{username} checklist envoyée ✅",
+    "Reçu ! Va voir tes DM et programme ta première sauvegarde 📅"
+  ],
+  "metricool": {
+    "flow_id": 13175,
+    "post": "2026-10-20 19:06",
+    "caption": "Tes 10 ans de photos de famille. Chiffrées du jour au lendemain par un…"
+  }
+}

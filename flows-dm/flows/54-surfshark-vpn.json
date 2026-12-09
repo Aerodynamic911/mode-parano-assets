@@ -1,0 +1,32 @@
+{
+  "id": "54",
+  "title": "Un VPN ne te rend pas invisible (Surfshark VPN)",
+  "keyword": "SURFSHARK",
+  "keywords": [
+    "surf shark"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt. Appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Choisir un VPN en 4 critères :\n\n1️⃣ Politique sans journaux vérifiée par un audit indépendant.\n2️⃣ Entreprise identifiable, juridiction claire.\n3️⃣ Kill switch : si le VPN tombe, ta connexion se coupe.\n4️⃣ Modèle économique clair, méfiance face au « 100 % gratuit ».\n\nSurfshark coche ces cases sur le papier (audit annoncé en 2023, société aux Pays-Bas, kill switch, satisfait ou remboursé 30 jours). Le rapport complet n'est pas public : vérifie les conditions du moment.\n\nUne question ? Réponds ici, je lis tout 💚",
+  "link_button": "Voir l'offre",
+  "url": "https://get.surfshark.net/aff_c?offer_id=2065&aff_id=A_COMPLETER&source=dm54",
+  "public_replies": [
+    "{username} c'est dans tes DM 📩",
+    "Envoyé ! Un VPN ne rend pas invisible, il déplace ta confiance 🔐",
+    "{username} regarde tes messages privés 👀",
+    "Les 4 critères pour choisir un VPN sont en DM ✅",
+    "C'est parti en DM ! Méfie-toi du « 100 % gratuit » 😉",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Audit, juridiction, kill switch : tout est expliqué en DM 🔍",
+    "{username} tout est en DM 💚",
+    "Reçu ! Va voir tes DM 📶"
+  ],
+  "metricool": {
+    "flow_id": 13788,
+    "post": "2026-10-27 19:04",
+    "caption": "Un VPN ne te rend pas invisible. Il déplace ta confiance : ton fournis…"
+  },
+  "a_completer": "lien affilié Surfshark (Julien)"
+}

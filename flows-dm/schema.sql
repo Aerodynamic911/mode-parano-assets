@@ -30,3 +30,10 @@ CREATE TABLE IF NOT EXISTS kv (          -- dernière copie de flows.json, horod
   k TEXT PRIMARY KEY,
   v TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS queue (       -- envois différés (délai « humain » aléatoire)
+  id   INTEGER PRIMARY KEY AUTOINCREMENT,
+  due  TEXT NOT NULL,                    -- heure ISO à partir de laquelle envoyer
+  kind TEXT NOT NULL,                    -- dm1 | public
+  data TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS queue_due ON queue(due);

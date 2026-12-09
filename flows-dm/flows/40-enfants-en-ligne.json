@@ -1,0 +1,31 @@
+{
+  "id": "40",
+  "title": "Protéger les enfants en ligne",
+  "keyword": "ENFANT",
+  "keywords": [
+    "enfants"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Les réglages qui comptent vraiment :\n\n1️⃣ Contrôle parental intégré, gratuit, 10 min.\nAndroid : Family Link. iPhone : Réglages > Temps d'écran.\n\n2️⃣ Comptes réseaux sociaux en privé dès la création, abonnés validés un par un.\n\n3️⃣ Une règle répétée souvent : « un inconnu en ligne reste un inconnu, même sympa, même dans un jeu ».\n\n4️⃣ Explique ce que tu règles et pourquoi : un enfant qui comprend se protège mieux.\n\n📞 Harcèlement ou contact suspect : le 3018, gratuit.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir la checklist",
+  "url": "https://mode-parano.com/checklist/?utm_source=dm40",
+  "public_replies": [
+    "{username} le guide pour protéger tes enfants est dans tes DM 📩",
+    "Envoyé ! Le contrôle parental intégré est gratuit, et trop peu utilisé 👨‍👩‍👧",
+    "{username} regarde tes messages privés 👀",
+    "Les messages privés dans les jeux, c'est la porte d'entrée n°1. Les réglages sont en DM 🎮",
+    "C'est parti en DM ! Le dialogue d'abord, les réglages ensuite 💬",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Un enfant informé se protège mieux qu'un enfant surveillé. Tout est en DM 🧠",
+    "{username} checklist envoyée ✅",
+    "Reçu ! Et retiens le 3018, le numéro contre le harcèlement en ligne 📞"
+  ],
+  "metricool": {
+    "flow_id": 13177,
+    "post": "2026-10-26 19:03",
+    "caption": "13 ans : l'âge minimum légal sur la plupart des réseaux sociaux…"
+  }
+}

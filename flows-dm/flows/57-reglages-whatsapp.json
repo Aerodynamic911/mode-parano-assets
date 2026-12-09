@@ -1,0 +1,32 @@
+{
+  "id": "57",
+  "title": "5 réglages WhatsApp",
+  "keyword": "WHATSAPP",
+  "keywords": [
+    "whatsapps",
+    "whats app"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages WhatsApp à faire ce soir :\n\n1️⃣ Vérification en deux étapes : Paramètres > Compte.\n\n2️⃣ Groupes : Confidentialité > Groupes > « Mes contacts ».\n\n3️⃣ Photo, infos, dernière connexion : « Mes contacts ».\n\n4️⃣ Confidentialité > Avancé : « Protéger l'adresse IP pendant les appels ».\n\n5️⃣ Verrouillage de l'appli par empreinte ou Face ID.\n\n🚫 Ne donne jamais le code reçu par SMS, même à un proche. (Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-whatsapp/?utm_source=dm57",
+  "public_replies": [
+    "{username} tes 5 réglages WhatsApp sont dans tes DM 📩",
+    "Envoyé ! 3 minutes ce soir et c'est fait ⏱️",
+    "{username} regarde tes messages privés 👀",
+    "C'est parti en DM ! Commence par la vérification en deux étapes 🔐",
+    "Le code reçu par SMS, on ne le donne à personne. Le reste est en DM 🚫",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "Qui peut t'ajouter à un groupe ? Le réglage est en DM 👥",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM, WhatsApp sera plus discret 🤫"
+  ],
+  "metricool": {
+    "flow_id": 15177,
+    "post": "2026-10-28 19:03",
+    "caption": "5 réglages à changer sur WhatsApp, ce soir, en 3 minutes…"
+  }
+}

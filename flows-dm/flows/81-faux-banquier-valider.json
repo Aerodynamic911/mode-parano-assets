@@ -1,0 +1,32 @@
+{
+  "id": "81",
+  "title": "Ton « banquier » t'appelle : ne valide rien",
+  "keyword": "VALIDER",
+  "keywords": [
+    "valide",
+    "valides"
+  ],
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réflexes anti faux banquier :\n\n1️⃣ « On bloque une fraude » : ta banque n'a besoin d'aucune action de ta part pour ça.\n2️⃣ Ni code, ni mot de passe, ni identifiant. Une banque ne les demande jamais.\n3️⃣ Ne valide dans l'appli aucune opération que tu n'as pas lancée, même « pour l'annuler ».\n4️⃣ Raccroche et rappelle toi-même via l'appli ou le numéro de ta carte.\n5️⃣ Trop tard ? Opposition, preuves, plainte. Info Escroqueries : 0 805 805 817 (gratuit).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm81",
+  "public_replies": [
+    "{username} les 5 réflexes anti faux banquier sont dans tes DM 📩",
+    "Bon réflexe de t'en préoccuper 👏 Tout est en DM",
+    "{username} regarde tes messages privés 👀 (et tes demandes de messages)",
+    "Envoyé ! Ne valide rien que tu n'as pas lancé toi-même 🏦",
+    "C'est parti en DM ! À partager à tes proches 🔁",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📲",
+    "« Validez pour annuler l'opération »… c'est le piège. Les détails en DM",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM avant le prochain appel « de ta banque » 📞"
+  ],
+  "metricool": {
+    "flow_id": 32399,
+    "post": "2027-01-15 18:57 (programmé)",
+    "caption": "Commente VALIDER — carrousel du 15/01/2027"
+  }
+}

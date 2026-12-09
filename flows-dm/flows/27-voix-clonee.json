@@ -1,0 +1,28 @@
+{
+  "id": "27",
+  "title": "L'arnaque à la voix clonée",
+  "keyword": "VOIX",
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Le pare-feu familial en 3 règles :\n\n1️⃣ Un mot de code secret, connu de ta famille seulement. Demande d'argent urgente au téléphone ? On demande le code. Un clone de voix ne le connaît pas.\n\n2️⃣ Raccroche et rappelle ton proche sur SON numéro habituel.\n\n3️⃣ Urgence + argent = alarme. C'est LA signature de l'arnaque.\n\n👵 Parles-en à tes parents et grands-parents AVANT qu'ils reçoivent ce genre d'appel. Transfère-leur ce message.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm27",
+  "public_replies": [
+    "{username} le pare-feu familial est dans tes DM 📩",
+    "Envoyé ! 3 secondes de voix suffisent pour un clone, la parade est en DM 🎙️",
+    "{username} regarde tes messages privés 👀",
+    "C'est parti en DM ! Le mot de code, c'est à faire dès ce soir en famille 👨‍👩‍👧",
+    "La parade date d'avant internet et marche toujours. Tout est en DM 😉",
+    "{username} envoyé, à transférer à tes parents 🔁",
+    "Hop, dans ta boîte de réception 📲",
+    "Urgence + argent = alarme. Le détail est dans tes DM 🚨",
+    "{username} tout est en privé 🔒",
+    "Reçu ! Va voir tes DM et parles-en à ta famille 💬"
+  ],
+  "metricool": {
+    "flow_id": 13163,
+    "post": "2026-09-17 19:06",
+    "caption": "« Maman, j'ai eu un accident, j'ai besoin d'argent tout de suite. »…"
+  }
+}

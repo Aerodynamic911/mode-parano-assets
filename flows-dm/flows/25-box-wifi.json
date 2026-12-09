@@ -1,0 +1,28 @@
+{
+  "id": "25",
+  "title": "Ta box Wi-Fi",
+  "keyword": "BOX",
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Le check-up de ta box en 10 minutes :\n\n1️⃣ Ouvre l'interface : 192.168.1.1 dans ton navigateur (ou l'adresse au dos de la box).\n\n2️⃣ Change le mot de passe admin, c'est le plus important.\n\n3️⃣ Chiffrement : WPA2 minimum, WPA3 si possible.\n\n4️⃣ Désactive le WPS, une faille connue.\n\n5️⃣ Active le réseau invité pour tes visiteurs.\n\n🔍 Bonus : regarde les appareils connectés. Un inconnu ? Change le mot de passe Wi-Fi.\n\nUne question sur ta box (Orange, Free, SFR, Bouygues) ? Réponds ici avec ton opérateur.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-box/?utm_source=dm25",
+  "public_replies": [
+    "{username} le check-up de ta box est dans tes DM 📩",
+    "Envoyé ! 10 minutes ce soir et ton réseau est propre 🔒",
+    "{username} regarde tes messages privés 👀",
+    "admin/admin, c'est encore la norme chez beaucoup… Le correctif est en DM 😅",
+    "C'est parti en DM ! Commence par le mot de passe admin 😉",
+    "{username} envoyé, et dis-moi ton opérateur si tu bloques",
+    "Le WPS activé par défaut, on en parle dans ton DM 📲",
+    "Hop, dans ta boîte de réception 📩",
+    "{username} tout est en privé, à toi de jouer 💪",
+    "Reçu ! Va voir tes DM, ta box va te dire merci 📡"
+  ],
+  "metricool": {
+    "flow_id": 13160,
+    "post": "2026-09-11 19:04",
+    "caption": "Quand as-tu ouvert l'interface de ta box pour la dernière fois ? Jamai…"
+  }
+}
