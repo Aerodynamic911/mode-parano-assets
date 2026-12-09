@@ -12,7 +12,9 @@
     "APP_ID": "1485833153193181",
     "GRAPH_VERSION": "v26.0",
     "PUBLIC_BASE": "https://mp-flows-dm.benichoujulien.workers.dev",
-    "PUBLIC_WEBHOOK": "https://mp-flows-dm.benichoujulien.workers.dev/webhook"
+    "PUBLIC_WEBHOOK": "https://mp-flows-dm.benichoujulien.workers.dev/webhook",
+    "FORWARD_URL": "https://ss-flows-dm.benichoujulien.workers.dev/webhook",
+    "FORWARD_IDS": "17841476218128465"
   },
   "d1_databases": [
     { "binding": "DB", "database_name": "mp-flows-dm", "database_id": "REMPLI_AU_DEPLOIEMENT" }

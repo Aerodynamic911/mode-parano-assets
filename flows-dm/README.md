@@ -32,3 +32,10 @@ Depuis le 09/12/2026, **plus aucun flow dans Metricool** (décision de Julien). 
    - `public_replies` : 10 réponses courtes et différentes (≤ 300 caractères, 1 emoji), dont 4 avec `{username}` (devient @pseudo), sans lien ni prix.
 3. `node flows-dm/build.mjs` puis `node flows-dm/build.mjs --check` et `node flows-dm/check.mjs` (doivent dire OK).
 4. Branche, commit (`flows/*.json` + `flows.json`), PR vers `main`, fusion une fois les vérifications au vert. Le Worker lit `flows.json` sur `main` (1 min de cache) : rien à déployer. Contrôle : `/health` (nombre de flows, erreurs).
+
+## Solauw Sound (@solauw_sound) : Worker `ss-flows-dm`
+
+Même code, deuxième Worker (`wrangler.solauw.jsonc`), réglages dans `flows-dm/solauw/flows/` (textes en anglais), `node flows-dm/build.mjs solauw` puis `node flows-dm/check.mjs solauw`.
+- L'appli Meta (Channel Publisher) n'a qu'UNE adresse de webhook : celle de `mp-flows-dm`. Il renvoie tels quels à `ss-flows-dm` les événements du compte Solauw (`FORWARD_URL`, `FORWARD_IDS`). `ss-flows-dm` n'inscrit jamais de webhook (pas de `PUBLIC_WEBHOOK`).
+- Flows des playlists : NEON (Neon Nights), XMAS (Synthwave Christmas), WINTER (Winter Deep House), avec `auto_link: "all"` : chaque post Instagram Solauw dont la légende dit « Comment NEON » (etc.) est relié tout seul.
+- Secrets Cloudflare de `ss-flows-dm` (Julien) : `META_TOKEN` (jeton avec les droits instagram_basic, instagram_manage_comments, instagram_manage_messages, pages_manage_metadata, page Solauw Sound), `APP_SECRET` (même valeur que pour mp-flows-dm). Contrôle : `https://ss-flows-dm.benichoujulien.workers.dev/health`.

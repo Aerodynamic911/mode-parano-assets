@@ -1,0 +1,26 @@
+{
+  "id": "xmas",
+  "title": "Synthwave Christmas (playlist)",
+  "keyword": "XMAS",
+  "keywords": [
+    "christmas"
+  ],
+  "active": "test",
+  "auto_link": "all",
+  "active_since": "2026-12-09T14:30:00Z",
+  "dm1": "Hey! 👋 Thanks for the comment.\n\nSynthwave Christmas is my retro 80s Christmas playlist: retrowave and outrun Xmas songs for the whole season 🎄\n\nTap « Get the link » just below 👇",
+  "dm2": "Here it is! Tap Follow (the + icon) on Spotify to keep it in your library until Christmas. A song I should add? Reply here, I read everything 💜",
+  "url": "https://open.spotify.com/playlist/0xq3Myi0z0norI3kSCGZ4d",
+  "public_replies": [
+    "{username} the playlist is in your DMs 🎄",
+    "Sent! Check your messages 📩",
+    "{username} check your inbox 👀",
+    "Synthwave Christmas is on its way 🎅",
+    "Done, it's in your messages 💜",
+    "{username} sent, merry retro Christmas 🎄",
+    "In your DMs, enjoy the season 📩",
+    "Check your messages ✨",
+    "{username} link sent 💜",
+    "On its way to your inbox 🎁"
+  ]
+}

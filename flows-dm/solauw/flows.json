@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "about": "Flows DM Instagram de @solauw_sound (Worker ss-flows-dm, même code que mp-flows-dm). Fichier GÉNÉRÉ par node flows-dm/build.mjs solauw à partir de flows/*.json. Textes en anglais. auto_link \"all\" : chaque post dont la légende dit « Comment MOT » après active_since est relié au flow. active : false, \"test\" (seulement test_users), true (tout le monde).",
+  "test_users": [
+    "quizzle.app"
+  ],
+  "defaults": {
+    "button_title": "Get the link 🔗",
+    "link_button": "Open on Spotify",
+    "public_replies": [
+      "Sent to your DMs 📩",
+      "Check your messages 📩",
+      "It's in your inbox 📩"
+    ],
+    "delays": {
+      "dm1": [
+        60,
+        240
+      ],
+      "public": [
+        60,
+        420
+      ],
+      "dm2": [
+        4,
+        15
+      ]
+    }
+  },
+  "flows": [
+    {
+      "id": "neon",
+      "title": "Neon Nights (playlist)",
+      "keyword": "NEON",
+      "keywords": [
+        "neon nights"
+      ],
+      "active": "test",
+      "auto_link": "all",
+      "active_since": "2026-12-09T14:30:00Z",
+      "dm1": "Hey! 👋 Thanks for the comment.\n\nNeon Nights is my synthwave night drive playlist: retrowave, nu disco and great new artists, refreshed every Sunday 🌃\n\nTap « Get the link » just below 👇",
+      "dm2": "Here it is! Tap Follow (the + icon) on Spotify so the new tracks land in your library every Sunday. A song I should add? Reply here, I read everything 💜",
+      "url": "https://open.spotify.com/playlist/7nnZL0cWhL5AK44YVdhci3",
+      "public_replies": [
+        "{username} the playlist is in your DMs 🌃",
+        "Sent! Check your messages 📩",
+        "{username} check your inbox 👀",
+        "Neon Nights is on its way to your DMs 🚗",
+        "Done, it's in your messages 💜",
+        "{username} sent, enjoy the drive 🌃",
+        "In your DMs, new tracks every Sunday 📩",
+        "Check your messages, see you on the night drive 🌆",
+        "{username} link sent 💜",
+        "On its way to your inbox 📩"
+      ],
+      "fichier": "01-neon-nights.json"
+    },
+    {
+      "id": "xmas",
+      "title": "Synthwave Christmas (playlist)",
+      "keyword": "XMAS",
+      "keywords": [
+        "christmas"
+      ],
+      "active": "test",
+      "auto_link": "all",
+      "active_since": "2026-12-09T14:30:00Z",
+      "dm1": "Hey! 👋 Thanks for the comment.\n\nSynthwave Christmas is my retro 80s Christmas playlist: retrowave and outrun Xmas songs for the whole season 🎄\n\nTap « Get the link » just below 👇",
+      "dm2": "Here it is! Tap Follow (the + icon) on Spotify to keep it in your library until Christmas. A song I should add? Reply here, I read everything 💜",
+      "url": "https://open.spotify.com/playlist/0xq3Myi0z0norI3kSCGZ4d",
+      "public_replies": [
+        "{username} the playlist is in your DMs 🎄",
+        "Sent! Check your messages 📩",
+        "{username} check your inbox 👀",
+        "Synthwave Christmas is on its way 🎅",
+        "Done, it's in your messages 💜",
+        "{username} sent, merry retro Christmas 🎄",
+        "In your DMs, enjoy the season 📩",
+        "Check your messages ✨",
+        "{username} link sent 💜",
+        "On its way to your inbox 🎁"
+      ],
+      "fichier": "02-synthwave-christmas.json"
+    },
+    {
+      "id": "winter",
+      "title": "Winter Deep House (playlist)",
+      "keyword": "WINTER",
+      "keywords": [
+        "winter deep house"
+      ],
+      "active": "test",
+      "auto_link": "all",
+      "active_since": "2026-12-09T14:30:00Z",
+      "dm1": "Hey! 👋 Thanks for the comment.\n\nWinter Deep House is my chill house playlist for cold nights: stutter house, melodic house and new artists ❄️\n\nTap « Get the link » just below 👇",
+      "dm2": "Here it is! Tap Follow (the + icon) on Spotify so new tracks show up in your library. A song I should add? Reply here, I read everything 💜",
+      "url": "https://open.spotify.com/playlist/1XQTewcOsVKvHIv0tb4ztf",
+      "public_replies": [
+        "{username} the playlist is in your DMs ❄️",
+        "Sent! Check your messages 📩",
+        "{username} check your inbox 👀",
+        "Winter Deep House is on its way 🎧",
+        "Done, it's in your messages 💜",
+        "{username} sent, stay warm ❄️",
+        "In your DMs, enjoy 📩",
+        "Check your messages 🎧",
+        "{username} link sent 💜",
+        "On its way to your inbox ❄️"
+      ],
+      "fichier": "03-winter-deep-house.json"
+    }
+  ]
+}
