@@ -20,7 +20,8 @@ export default {
     if (p === "/setup" && req.method === "POST") { await ensurePageToken(env); await ensureAppSubscription(env); await ensureSubscribed(env); return health(env); }
     return new Response("Mode Parano", { status: 404 });
   },
-  async scheduled(_ev, env, ctx) {
+  async scheduled(ev, env, ctx) {
+    if (ev.cron === "* * * * *") return ctx.waitUntil(pollComments(env).catch((e) => log(env, { type: "error", detail: "relevé : " + String(e).slice(0, 250) })));
     ctx.waitUntil((async () => { await ensurePageToken(env); await Promise.all([refreshRoutes(env, true), ensureAppSubscription(env), ensureSubscribed(env)]); })());
   },
 };
@@ -68,6 +69,22 @@ async function handle(body, env) {
       if (m.message?.is_echo) continue;
       const payload = m.postback?.payload || m.message?.quick_reply?.payload;
       if (payload && payload.startsWith("FLOW:")) await onButton(payload.slice(5), m.sender?.id, env);
+    }
+  }
+}
+
+// ---------- relevé des commentaires (secours tant que Meta n'envoie pas les webhooks de commentaires) ----------
+// Chaque minute : nouveaux commentaires des posts reliés à un flow actif, traités comme un webhook.
+async function pollComments(env) {
+  const cfg = await config(env);
+  const live = new Set(cfg.flows.filter((f) => f.active).map((f) => f.id));
+  const { results } = await env.DB.prepare("SELECT media_id, flow_id FROM routes").all();
+  const since = Date.now() - 2 * 86400_000;
+  for (const r of results.filter((x) => live.has(x.flow_id))) {
+    const data = await graph(env, "GET", `${r.media_id}/comments`, { fields: "id,text,timestamp,from{id,username}", limit: "50" });
+    for (const c of data.data || []) {
+      if (Date.parse(c.timestamp) < since) continue;
+      await onComment({ id: c.id, text: c.text, from: c.from || {}, media: { id: r.media_id } }, env);
     }
   }
 }
