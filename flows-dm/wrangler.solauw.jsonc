@@ -6,7 +6,7 @@
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
-  "triggers": { "crons": ["*/10 * * * *", "* * * * *"] },
+  "triggers": { "crons": [] }, // pas de cron (limite de 5 du compte gratuit) : mp-flows-dm envoie le top sur /tick
   "vars": {
     "NAME": "Solauw Sound",
     "IG_USER_ID": "17841476218128465",

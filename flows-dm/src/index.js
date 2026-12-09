@@ -18,10 +18,33 @@ export default {
     if (p === "/stats.json") return stats(env);
     if (p === "/health") return health(env);
     if (p === "/medias.json") return medias(env);
+    if (p === "/tick" && req.method === "POST") return tick(req, url, env, ctx);
     if (p === "/setup" && req.method === "POST") { await ensurePageToken(env); await ensureAppSubscription(env); await ensureSubscribed(env); return health(env); }
     return new Response(env.NAME || "Mode Parano", { status: 404 });
   },
   async scheduled(ev, env, ctx) {
+    // Compte Cloudflare gratuit = 5 crons en tout : ce Worker donne aussi le top (TICK_URL) au Worker de Solauw.
+    if (env.TICK_URL) ctx.waitUntil(fetch(`${env.TICK_URL}?cron=${encodeURIComponent(ev.cron)}`, { method: "POST", headers: { "x-tick": await tickSig(env, 0) } })
+      .catch((e) => log(env, { type: "error", detail: "top Solauw : " + String(e).slice(0, 200) })));
+    return runCron(ev.cron, env, ctx);
+  },
+};
+
+// Top envoyé par un autre Worker de la même appli (même APP_SECRET) à la place d'un cron.
+async function tick(req, url, env, ctx) {
+  const sig = req.headers.get("x-tick") || "";
+  if (!env.APP_SECRET || (sig !== await tickSig(env, 0) && sig !== await tickSig(env, -1))) return new Response("forbidden", { status: 403 });
+  const cron = url.searchParams.get("cron") === "*/10 * * * *" ? "*/10 * * * *" : "* * * * *";
+  runCron(cron, env, ctx);
+  return new Response("ok");
+}
+async function tickSig(env, minuteOffset) {
+  return hash("tick:" + (Math.floor(Date.now() / 60_000) + minuteOffset), env);
+}
+
+const worker = {
+  runCron(cron, env, ctx) {
+    const ev = { cron };
     if (ev.cron !== "*/10 * * * *") return ctx.waitUntil((async () => {
       await runQueue(env).catch((e) => log(env, { type: "error", detail: "file : " + String(e).slice(0, 250) }));
       await pollComments(env).catch((e) => log(env, { type: "error", detail: "relevé : " + String(e).slice(0, 250) }));
@@ -29,6 +52,7 @@ export default {
     ctx.waitUntil((async () => { await ensurePageToken(env); await Promise.all([refreshRoutes(env, true), ensureAppSubscription(env), ensureSubscribed(env)]); })());
   },
 };
+const runCron = (cron, env, ctx) => worker.runCron(cron, env, ctx);
 
 // Liste des posts Instagram publiés (infos publiques) pour relier chaque flow à son post.
 async function medias(env) {
