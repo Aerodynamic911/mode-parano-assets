@@ -5,7 +5,7 @@
   "keywords": [
     "livraisons"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réflexes anti faux colis :\n\n1️⃣ Le SMS tombe pile quand tu attends un colis : c'est voulu.\n2️⃣ Ne clique sur aucun lien. Aucune société sérieuse ne demande tes données par SMS.\n3️⃣ Ouvre toi-même l'appli ou le site du transporteur.\n4️⃣ Vérifie l'adresse exacte, et n'installe aucune appli hors des magasins officiels.\n5️⃣ Transfère le SMS au 33700 (gratuit).\n\n🚨 Tu as cliqué ? Opposition sur ta carte et nouveaux mots de passe.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
@@ -27,5 +27,6 @@
     "flow_id": 32396,
     "post": "2026-12-28 18:57 (programmé)",
     "caption": "Commente LIVRAISON — carrousel du 28/12"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

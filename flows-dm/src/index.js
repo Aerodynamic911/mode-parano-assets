@@ -3,7 +3,7 @@
 // -> appui sur le bouton -> DM 2 avec le lien (guide, checklist…), clic compté par /r/<flow>.
 // Réglages : flows.json du dépôt (lu en direct), routes post -> flow dans D1.
 // Secrets Cloudflare (jamais dans le dépôt) : META_TOKEN, APP_SECRET, VERIFY_TOKEN.
-import { pickFlow, allowed, parisDay, checkConfig, fillReply } from "./logic.js";
+import { pickFlow, allowed, parisDay, checkConfig, fillReply, autoLinks } from "./logic.js";
 
 const RAW = "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main";
 const API = "https://api.github.com/repos/Aerodynamic911/mode-parano-assets/contents";
@@ -104,8 +104,16 @@ async function pollComments(env) {
   const routed = new Map(results.filter((x) => live.has(x.flow_id)).map((x) => [x.media_id, x.flow_id]));
   const prev = JSON.parse((await env.DB.prepare("SELECT v FROM kv WHERE k = 'counts'").first())?.v || "{}");
   const counts = {};
-  const list = await graph(env, "GET", `${env.IG_USER_ID}/media`, { fields: "id,comments_count", limit: "50" });
+  const list = await graph(env, "GET", `${env.IG_USER_ID}/media`, { fields: "id,comments_count,caption,timestamp", limit: "50" });
   for (const m of list.data || []) counts[m.id] = m.comments_count || 0;
+  // Reliage automatique : flow ouvert sans post relié -> premier post publié après active_since
+  // dont la légende dit « Commente MOT-CLÉ ». Ses commentaires sont alors tous relus.
+  for (const [mediaId, flowId] of autoLinks(cfg.flows, list.data || [], results)) {
+    await upsertRoute(env, mediaId, flowId, "auto").run();
+    routed.set(mediaId, flowId);
+    delete prev[mediaId];
+    await log(env, { type: "auto_link", flow_id: flowId, media_id: mediaId });
+  }
   const minute = new Date().getUTCMinutes();
   const toRead = [...routed.keys()].filter((id) => id in counts ? counts[id] !== prev[id] : minute % 5 === 0);
   const since = Date.now() - 7 * 86400_000;
