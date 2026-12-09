@@ -2,7 +2,7 @@
   "id": "71",
   "title": "Réglages Facebook",
   "keyword": "FACEBOOK",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18113024312362903"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 30773,
     "post": "2026-12-04 18:57 (programmé)",
     "caption": "Ton Facebook garde des années de messages, de photos et de contacts…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

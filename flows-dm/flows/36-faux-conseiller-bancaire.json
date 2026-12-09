@@ -5,7 +5,7 @@
   "keywords": [
     "virements"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18125129188788842"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13173,
     "post": "2026-10-14 19:09",
     "caption": "Il connaît ton nom, ta banque, ton dernier achat…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

@@ -2,7 +2,7 @@
   "id": "73",
   "title": "Réglages ChatGPT",
   "keyword": "CHATBOT",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18017160563764166"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 30778,
     "post": "2026-12-01 19:07",
     "caption": "Santé, travail, argent, relations : on raconte tout à un chatbot…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

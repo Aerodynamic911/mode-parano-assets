@@ -2,7 +2,7 @@
   "id": "63",
   "title": "Proton Drive (Black Friday)",
   "keyword": "DRIVE",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18025708568948808"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 19506,
     "post": "2026-11-25 19:09",
     "caption": "Commente DRIVE pour recevoir la checklist et le lien. Tes photos, tes…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

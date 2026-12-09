@@ -5,7 +5,7 @@
   "keywords": [
     "updates"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18039924311656390"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13186,
     "post": "2026-11-10 19:07",
     "caption": "« Plus tard. » C'est la réponse qu'on donne tous à la notification de…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

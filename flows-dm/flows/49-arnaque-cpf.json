@@ -2,7 +2,7 @@
   "id": "49",
   "title": "L'arnaque au CPF",
   "keyword": "CPF",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18063334877801797"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 13190,
     "post": "2026-11-19 19:03",
     "caption": "« Votre CPF va expirer, rappelez-nous. »…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

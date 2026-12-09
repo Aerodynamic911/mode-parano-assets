@@ -5,7 +5,7 @@
   "keywords": [
     "filtres"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18115785254114400"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13791,
     "post": "2026-10-30 19:05",
     "caption": "« Colis bloqué, régularise sous 24 h. » Un faux SMS de colis, d'amende…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

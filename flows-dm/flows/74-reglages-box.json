@@ -2,7 +2,7 @@
   "id": "74",
   "title": "Réglages box",
   "keyword": "BOX",
-  "active": "test",
+  "active": true,
   "media_ids": [],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur ta box internet :\n\n1️⃣ Mot de passe d'administration.\n2️⃣ Wi-Fi.\n3️⃣ WPS.\n4️⃣ Réseau invité.\n5️⃣ Mises à jour.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
@@ -27,5 +27,6 @@
   },
   "jobs": [
     "2026-12-09_2000_box-est-porte-entree-tous_ig.json"
-  ]
+  ],
+  "active_since": "2026-12-09T13:11:34Z"
 }

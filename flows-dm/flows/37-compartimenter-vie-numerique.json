@@ -5,7 +5,7 @@
   "keywords": [
     "compartiments"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18017060510762972"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13174,
     "post": "2026-10-17 19:05",
     "caption": "Un seul email pour la banque, les réseaux, les achats ET le travail"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

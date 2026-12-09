@@ -5,7 +5,7 @@
   "keywords": [
     "chantages"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18116709812519827"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13169,
     "post": "2026-11-01 19:06",
     "caption": "« On a ta vidéo. Paie ou on diffuse à tous tes contacts. »"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

@@ -5,7 +5,7 @@
   "keywords": [
     "maisons"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18432524674182683"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13162,
     "post": "2026-09-14 19:06",
     "caption": "Enceinte connectée, TV intelligente, aspirateur robot, caméras, jouets…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

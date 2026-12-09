@@ -5,7 +5,7 @@
   "keywords": [
     "reventes"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18291158692288448"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13191,
     "post": "2026-11-22 19:02",
     "caption": "Tu t'apprêtes à vendre, donner ou recycler ton téléphone ?…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

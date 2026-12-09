@@ -2,7 +2,7 @@
   "id": "60",
   "title": "Gestionnaire de mots de passe (NordPass)",
   "keyword": "NORDPASS",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "17985769944084618"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 17620,
     "post": "2026-10-31 19:06",
     "caption": "Un mot de passe unique pour chaque compte, c'est impossible à retenir…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

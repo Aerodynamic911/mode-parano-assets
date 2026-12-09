@@ -2,7 +2,7 @@
   "id": "62",
   "title": "Un e-mail différent pour chaque site (Proton Pass)",
   "keyword": "ALIAS",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18065459168630886"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 21534,
     "post": "2026-11-07 19:06",
     "caption": "Ton adresse e-mail est partout : chaque inscription la donne à un site"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }
