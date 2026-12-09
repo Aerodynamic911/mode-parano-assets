@@ -76,25 +76,35 @@ async function handle(body, env) {
 // ---------- relevé des commentaires (secours tant que Meta n'envoie pas les webhooks de commentaires) ----------
 // Chaque minute : nouveaux commentaires des posts reliés à un flow actif, traités comme un webhook.
 async function pollComments(env) {
+  // Économe en appels Meta : 1 appel par minute pour les compteurs de commentaires des 50 derniers posts,
+  // puis lecture des commentaires seulement des posts reliés dont le compteur a bougé.
+  // Posts reliés plus anciens (hors des 50) : relus toutes les 15 minutes.
   const cfg = await config(env);
   const live = new Set(cfg.flows.filter((f) => f.active).map((f) => f.id));
   const { results } = await env.DB.prepare("SELECT media_id, flow_id FROM routes").all();
-  const since = Date.now() - 2 * 86400_000;
-  const state = { at: now(), posts: 0, comments: 0, recent: 0, sans_auteur: 0, champs: [] };
-  for (const r of results.filter((x) => live.has(x.flow_id))) {
-    state.posts++;
-    const data = await graph(env, "GET", `${r.media_id}/comments`, { fields: "id,text,timestamp,username,from", limit: "50" });
+  const routed = new Map(results.filter((x) => live.has(x.flow_id)).map((x) => [x.media_id, x.flow_id]));
+  const prev = JSON.parse((await env.DB.prepare("SELECT v FROM kv WHERE k = 'counts'").first())?.v || "{}");
+  const counts = {};
+  const list = await graph(env, "GET", `${env.IG_USER_ID}/media`, { fields: "id,comments_count", limit: "50" });
+  for (const m of list.data || []) counts[m.id] = m.comments_count || 0;
+  const minute = new Date().getUTCMinutes();
+  const toRead = [...routed.keys()].filter((id) => id in counts ? counts[id] !== prev[id] : minute % 15 === 0);
+  const since = Date.now() - 7 * 86400_000;
+  const state = { at: now(), posts_relies: routed.size, lus: toRead.length, comments: 0, sans_auteur: 0 };
+  for (const id of toRead) {
+    const data = await graph(env, "GET", `${id}/comments`, { fields: "id,text,timestamp,username,from", limit: "50" });
     for (const c of data.data || []) {
-      state.comments++;
-      state.champs = [...new Set([...state.champs, ...Object.keys(c)])];
       if (Date.parse(c.timestamp) < since) continue;
-      state.recent++;
+      state.comments++;
       const from = c.from || {};
       if (!from.id) { state.sans_auteur++; continue; }
-      await onComment({ id: c.id, text: c.text, from: { id: from.id, username: from.username || c.username }, media: { id: r.media_id } }, env);
+      await onComment({ id: c.id, text: c.text, from: { id: from.id, username: from.username || c.username }, media: { id } }, env);
     }
   }
-  await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES ('poll', ?)").bind(JSON.stringify(state)).run();
+  await env.DB.batch([
+    env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES ('counts', ?)").bind(JSON.stringify(counts)),
+    env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES ('poll', ?)").bind(JSON.stringify(state)),
+  ]);
 }
 
 // ---------- commentaire -> DM 1 ----------
@@ -120,6 +130,7 @@ async function onComment(v, env) {
   };
   try {
     try {
+      if (flow.dm1.length > 640) throw new Error("texte de plus de 640 caractères"); // limite du bouton : réponse rapide directement
       await graph(env, "POST", "me/messages", { recipient: { comment_id: commentId }, message });
     } catch (e) {
       // Secours : même texte avec une « réponse rapide » au lieu du bouton.

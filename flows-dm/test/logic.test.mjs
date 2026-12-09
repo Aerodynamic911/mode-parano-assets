@@ -20,6 +20,12 @@ test("relié à SON post seulement", () => {
   assert.equal(pickFlow([{ id: "84", keyword: "BOX", active: false }], { flow_id: "84" }, "BOX"), null);
 });
 
+test("plusieurs mots-clés", () => {
+  const flows = [{ id: "72", keyword: "PARENTS", keywords: ["parent"], active: true }];
+  assert.equal(pickFlow(flows, { flow_id: "72" }, "parent")?.id, "72");
+  assert.equal(pickFlow(flows, { flow_id: "72" }, "Parents !")?.id, "72");
+});
+
 test("mode test", () => {
   assert.ok(allowed({ active: "test" }, "Testeur", ["testeur"]));
   assert.ok(!allowed({ active: "test" }, "quelquun", ["testeur"]));

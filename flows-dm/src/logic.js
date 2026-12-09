@@ -17,7 +17,7 @@ export function pickFlow(flows, route, text) {
   if (!route) return null;
   const f = flows.find((x) => x.id === route.flow_id);
   if (!f || !f.active) return null;
-  return matches(text, f.keyword) ? f : null;
+  return [f.keyword, ...(f.keywords || [])].some((k) => k && matches(text, k)) ? f : null;
 }
 
 // "test" = seulement les comptes testeurs ; true = tout le monde.
@@ -50,7 +50,7 @@ export function checkConfig(cfg) {
     ids.add(f.id);
     if (!f.keyword) errs.push(`${where}: keyword manquant`);
     if (![true, false, "test"].includes(f.active)) errs.push(`${where}: active doit être true, false ou "test"`);
-    if (!f.dm1 || f.dm1.length > 640) errs.push(`${where}: dm1 vide ou plus de 640 caractères`);
+    if (!f.dm1 || f.dm1.length > 1000) errs.push(`${where}: dm1 vide ou plus de 1000 caractères`);
     if (!f.dm2 || f.dm2.length > 640) errs.push(`${where}: dm2 vide ou plus de 640 caractères`);
     if (!/^https:\/\//.test(f.url || "")) errs.push(`${where}: url https manquante`);
     if (/\d+[,.]?\d*\s?(€|eur)/i.test((f.dm1 || "") + (f.dm2 || ""))) errs.push(`${where}: pas de prix dans les DM`);
