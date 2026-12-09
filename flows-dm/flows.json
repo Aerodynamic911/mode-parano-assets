@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "about": "Flows DM Instagram de @mode.parano. Fichier GÉNÉRÉ par build.mjs à partir de flows/*.json (un fichier par flow) et flows/_reglages.json : modifier ces fichiers, puis node flows-dm/build.mjs. Un flow = un mot-clé relié à SES posts (jobs publiés par l'API ou media_ids). active : false (coupé), \"test\" (seulement test_users), true (tout le monde, seulement après avoir coupé le flow Metricool du même post). Pas de prix dans les DM, pas de lien dans dm1, pas de mention d'affiliation. public_replies : servies à tour de rôle, {username} devient @pseudo. delays (secondes, [min, max]) : délai aléatoire avant le DM 1 (après le commentaire repéré), avant la réponse publique (après le DM 1), avant le DM 2 (après le bouton, 25 s au plus).",
+  "about": "Flows DM Instagram de @mode.parano. Fichier GÉNÉRÉ par build.mjs à partir de flows/*.json (un fichier par flow) et flows/_reglages.json : modifier ces fichiers, puis node flows-dm/build.mjs. Un flow = un mot-clé relié à SES posts (jobs publiés par l'API ou media_ids). active : false (coupé), \"test\" (seulement test_users), true (tout le monde, seulement après avoir coupé le flow Metricool du même post). Pas de prix dans les DM, pas de lien dans dm1, pas de mention d'affiliation. public_replies : servies à tour de rôle, {username} devient @pseudo. delays (secondes, [min, max]) : délai aléatoire, compté depuis le commentaire repéré, avant la réponse publique et avant le DM 1 ; avant le DM 2 après le bouton (25 s au plus). direct_link (true depuis le 09/12 au soir) : le bouton « Recevoir le lien 🔗 » du DM 1 ouvre directement le lien (/r/<flow>, clic compté), car Meta ne transmet pas le clic d'un bouton « postback » des comptes non testeurs tant que l'App Review n'est pas faite ; dm2 ne sert que si direct_link est false.",
   "test_users": [
     "quizzle.app"
   ],
@@ -14,18 +14,20 @@
     ],
     "delays": {
       "dm1": [
-        60,
-        240
+        120,
+        180
       ],
       "public": [
-        60,
-        420
+        20,
+        120
       ],
       "dm2": [
         4,
         15
       ]
-    }
+    },
+    "direct_link": true,
+    "direct_button": "Recevoir le lien 🔗"
   },
   "flows": [
     {

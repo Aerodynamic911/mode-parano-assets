@@ -188,8 +188,10 @@ async function onComment(v, env) {
   await log(env, { type: "comment", flow_id: flow.id, media_id: mediaId, user_hash: uh });
   const first = await env.DB.prepare("INSERT OR IGNORE INTO sent (flow_id, user_hash, ts) VALUES (?, ?, ?)").bind(flow.id, uh, now()).run();
   if (!first.meta.changes) return log(env, { type: "skipped", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: "déjà reçu" });
-  const delay = randomDelay(cfg, flow, "dm1", [60, 240]);
-  await enqueue(env, delay, "dm1", { flow_id: flow.id, comment_id: commentId, media_id: mediaId, user_hash: uh, username: from.username || "" });
+  // Délais comptés depuis le commentaire repéré (Julien, 09/12) : réponse publique d'abord, puis le DM 1.
+  const t = { flow_id: flow.id, comment_id: commentId, media_id: mediaId, user_hash: uh, username: from.username || "" };
+  await enqueue(env, randomDelay(cfg, flow, "public", [20, 120]), "public", t);
+  await enqueue(env, randomDelay(cfg, flow, "dm1", [120, 180]), "dm1", t);
 }
 
 // ---------- envois différés : délai aléatoire pour une réponse « humaine » ----------
@@ -207,8 +209,13 @@ function enqueue(env, seconds, kind, data) {
 
 // Lancé chaque minute : envoie ce qui est arrivé à échéance (au plus 20 par passage).
 async function runQueue(env) {
-  const { results } = await env.DB.prepare("SELECT id, kind, data FROM queue WHERE due <= ? ORDER BY due LIMIT 20").bind(now()).all();
+  // Prend aussi ce qui arrive à échéance dans la minute qui vient et attend l'heure exacte :
+  // le cron ne passe qu'une fois par minute, les délais sont ainsi respectés à la seconde près.
+  const horizon = new Date(Date.now() + 58_000).toISOString();
+  const { results } = await env.DB.prepare("SELECT id, kind, due, data FROM queue WHERE due <= ? ORDER BY due LIMIT 40").bind(horizon).all();
   for (const row of results || []) {
+    const wait = Date.parse(row.due) - Date.now();
+    if (wait > 0) await new Promise((r) => setTimeout(r, wait));
     const del = await env.DB.prepare("DELETE FROM queue WHERE id = ?").bind(row.id).run();
     if (!del.meta.changes) continue; // déjà pris par un autre passage
     const t = JSON.parse(row.data);
@@ -232,7 +239,7 @@ async function sendDm1(t, env) {
   const message = {
     attachment: { type: "template", payload: { template_type: "button", text: direct ? (flow.dm1_direct || flow.dm1) : flow.dm1,
       buttons: [direct
-        ? { type: "web_url", url: `${base}/r/${encodeURIComponent(flow.id)}`, title: flow.link_button || d.link_button || "Ouvrir le guide" }
+        ? { type: "web_url", url: `${base}/r/${encodeURIComponent(flow.id)}`, title: flow.direct_button || d.direct_button || flow.link_button || d.link_button || "Ouvrir le guide" }
         : { type: "postback", title: flow.button_title || d.button_title || "Recevoir le lien 🔗", payload: "FLOW:" + flow.id }] } },
   };
   try {
@@ -252,7 +259,6 @@ async function sendDm1(t, env) {
     await env.DB.prepare("DELETE FROM sent WHERE flow_id = ? AND user_hash = ?").bind(flow.id, uh).run();
     return log(env, { type: "dm_error", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: String(e).slice(0, 300) });
   }
-  await enqueue(env, randomDelay(cfg, flow, "public", [60, 360]), "public", t);
 }
 
 async function sendPublic(t, env) {
@@ -286,7 +292,7 @@ async function onButton(flowId, senderId, env) {
   if (!flow) return;
   const uh = await hash(senderId, env);
   await log(env, { type: "button", flow_id: flow.id, user_hash: uh });
-  const pause = Math.min(25, randomDelay(cfg, flow, "dm2", [4, 15])); // reste dans la limite d'un webhook
+  const pause = Math.min(25, randomDelay(cfg, flow, "dm2", [4, 15])); // clic : réponse en 30 s au plus // reste dans la limite d'un webhook
   await new Promise((r) => setTimeout(r, pause * 1000));
   const base = env.PUBLIC_BASE || ORIGIN;
   const message = {
