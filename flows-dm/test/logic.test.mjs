@@ -42,3 +42,9 @@ test("contrôle de flows.json", () => {
     { id: "2", keyword: "Y", active: true, dm1: "a", dm2: "b", url: "https://a", media_ids: ["9"] }] };
   assert.ok(checkConfig(dup).some((e) => e.includes("déjà relié")));
 });
+
+test("fillReply : @pseudo ou rien", async () => {
+  const { fillReply } = await import("../src/logic.js");
+  assert.equal(fillReply("{username} c'est parti 📩", "jean.dupont"), "@jean.dupont c'est parti 📩");
+  assert.equal(fillReply("{username}, c'est parti 📩", ""), "c'est parti 📩");
+});
