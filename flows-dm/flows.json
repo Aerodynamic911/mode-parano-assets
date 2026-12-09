@@ -13,5 +13,22 @@
       "Regarde tes messages 📩"
     ]
   },
-  "flows": []
+  "flows": [
+    {
+      "id": "test",
+      "title": "Test outil maison (Vinted 08/12)",
+      "keyword": "TESTDM",
+      "active": "test",
+      "media_ids": [
+        "18120764270604501"
+      ],
+      "dm1": "Salut 👋 Ceci est un test de l'outil maison de Mode Parano. Appuie sur le bouton « Recevoir le lien » juste en dessous 👇",
+      "dm2": "Voici la checklist gratuite : 5 réglages en 10 minutes pour protéger tes comptes 🔒",
+      "link_button": "Ouvrir la checklist",
+      "url": "https://mode-parano.com/checklist/?utm_source=dmtest",
+      "public_replies": [
+        "Test : envoyé en DM 📩"
+      ]
+    }
+  ]
 }
