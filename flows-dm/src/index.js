@@ -272,7 +272,7 @@ async function ensureSubscribed(env) {
   try {
     const cur = await graph(env, "GET", `${env.PAGE_ID}/subscribed_apps`);
     const mine = (cur.data || []).find((a) => a.id === env.APP_ID);
-    const need = (env.SUBSCRIBE_FIELDS || "feed,messages,messaging_postbacks").split(",");
+    const need = (env.SUBSCRIBE_FIELDS || "feed").split(",");
     if (!mine || need.some((f) => !(mine.subscribed_fields || []).includes(f)))
       await graph(env, "POST", `${env.PAGE_ID}/subscribed_apps`, { subscribed_fields: need.join(",") });
   } catch (e) { await log(env, { type: "error", detail: "abonnement : " + String(e).slice(0, 250) }); }
