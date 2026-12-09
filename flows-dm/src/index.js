@@ -21,7 +21,7 @@ export default {
     return new Response("Mode Parano", { status: 404 });
   },
   async scheduled(ev, env, ctx) {
-    if (ev.cron === "* * * * *") return ctx.waitUntil(pollComments(env).catch((e) => log(env, { type: "error", detail: "relevé : " + String(e).slice(0, 250) })));
+    if (ev.cron !== "*/10 * * * *") return ctx.waitUntil(pollComments(env).catch((e) => log(env, { type: "error", detail: "relevé : " + String(e).slice(0, 250) })));
     ctx.waitUntil((async () => { await ensurePageToken(env); await Promise.all([refreshRoutes(env, true), ensureAppSubscription(env), ensureSubscribed(env)]); })());
   },
 };
@@ -80,13 +80,21 @@ async function pollComments(env) {
   const live = new Set(cfg.flows.filter((f) => f.active).map((f) => f.id));
   const { results } = await env.DB.prepare("SELECT media_id, flow_id FROM routes").all();
   const since = Date.now() - 2 * 86400_000;
+  const state = { at: now(), posts: 0, comments: 0, recent: 0, sans_auteur: 0, champs: [] };
   for (const r of results.filter((x) => live.has(x.flow_id))) {
-    const data = await graph(env, "GET", `${r.media_id}/comments`, { fields: "id,text,timestamp,from{id,username}", limit: "50" });
+    state.posts++;
+    const data = await graph(env, "GET", `${r.media_id}/comments`, { fields: "id,text,timestamp,username,from", limit: "50" });
     for (const c of data.data || []) {
+      state.comments++;
+      state.champs = [...new Set([...state.champs, ...Object.keys(c)])];
       if (Date.parse(c.timestamp) < since) continue;
-      await onComment({ id: c.id, text: c.text, from: c.from || {}, media: { id: r.media_id } }, env);
+      state.recent++;
+      const from = c.from || {};
+      if (!from.id) { state.sans_auteur++; continue; }
+      await onComment({ id: c.id, text: c.text, from: { id: from.id, username: from.username || c.username }, media: { id: r.media_id } }, env);
     }
   }
+  await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES ('poll', ?)").bind(JSON.stringify(state)).run();
 }
 
 // ---------- commentaire -> DM 1 ----------
@@ -196,7 +204,7 @@ async function health(env) {
       missing: ["instagram_basic", "instagram_manage_comments", "instagram_manage_messages", "pages_manage_metadata"].filter((x) => !(d.scopes || []).includes(x)),
       error: d.error?.message };
   } catch (e) { token = "vérification impossible : " + String(e).slice(0, 100); }
-  return json({ ok: true, webhook_meta: sub ? JSON.parse(sub.v) : "pas encore tenté", meta_token: token, jeton_page: JSON.parse((await env.DB.prepare("SELECT v FROM kv WHERE k = 'page_token_state'").first())?.v || '"pas encore tenté"'), derniers_posts: recent, flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, recent_errors: last.results,
+  return json({ ok: true, webhook_meta: sub ? JSON.parse(sub.v) : "pas encore tenté", meta_token: token, jeton_page: JSON.parse((await env.DB.prepare("SELECT v FROM kv WHERE k = 'page_token_state'").first())?.v || '"pas encore tenté"'), derniers_posts: recent, releve: JSON.parse((await env.DB.prepare("SELECT v FROM kv WHERE k = 'poll'").first())?.v || '"pas encore"'), flows: cfg.flows.length, config_errors: checkConfig(cfg), routes, recent_errors: last.results,
     secrets: { META_TOKEN: !!env.META_TOKEN, APP_SECRET: !!env.APP_SECRET, VERIFY_TOKEN: !!env.VERIFY_TOKEN } });
 }
 
