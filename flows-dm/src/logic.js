@@ -89,6 +89,8 @@ export function checkConfig(cfg) {
     if (f.active === true && !f.active_since) errs.push(`${where}: active_since (date d'ouverture) manquant`);
     if (f.active === true && /A_COMPLETER/.test(f.url || "")) errs.push(`${where}: lien à compléter avant d'ouvrir le flow`);
     if (/https?:\/\//.test(f.dm1 || "")) errs.push(`${where}: pas de lien dans dm1 (il passe par le bouton)`);
+    if (/https?:\/\//.test(f.dm1_direct || "")) errs.push(`${where}: pas de lien dans dm1_direct (il passe par le bouton)`);
+    if ([...(f.dm1_direct || "")].length > 640) errs.push(`${where}: dm1_direct de plus de 640 caractères`);
     for (const r of f.public_replies || []) if ([...r].length > 300) errs.push(`${where}: réponse publique trop longue`);
     for (const m of f.media_ids || []) {
       if (media.has(m)) errs.push(`${where}: post ${m} déjà relié au flow ${media.get(m)}`);
