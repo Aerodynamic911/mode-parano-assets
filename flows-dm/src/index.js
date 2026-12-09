@@ -193,8 +193,8 @@ async function onComment(v, env) {
   const t0 = Date.parse(v.ts || "");
   const base = Number.isFinite(t0) && t0 <= Date.now() && Date.now() - t0 < 10 * 60_000 ? t0 : Date.now();
   const task = { flow_id: flow.id, comment_id: commentId, media_id: mediaId, user_hash: uh, username: from.username || "" };
-  await enqueueAt(env, base + randomDelay(cfg, flow, "dm1", [120, 150]) * 1000, "dm1", task);
-  await enqueueAt(env, base + randomDelay(cfg, flow, "public", [20, 90]) * 1000, "public", task);
+  await enqueueAt(env, base + randomDelay(cfg, flow, "dm1", [121, 180]) * 1000, "dm1", task);
+  await enqueueAt(env, base + randomDelay(cfg, flow, "public", [20, 120]) * 1000, "public", task);
 }
 
 // ---------- envois différés : délai aléatoire pour une réponse « humaine » ----------
