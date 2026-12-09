@@ -1,5 +1,5 @@
 {
-  "about": "Réglages COMMUNS aux deux outils de flows DM (Mode Parano et Solauw), demande de Julien du 09/12/2026 : un seul réglage. delays en secondes [min, max], au hasard, comptés depuis le commentaire repéré : public = réponse publique, dm1 = DM avec le lien ; dm2 = réponse au bouton (sert seulement si direct_link est false). direct_link true = le lien part dans le 1er DM (bouton qui ouvre directement le lien), sans autre échange. Assemblé dans flows.json de chaque outil par build.mjs.",
+  "about": "Réglages COMMUNS aux deux outils de flows DM (Mode Parano et Solauw), demande de Julien du 09/12/2026 : un seul réglage, modifié seulement depuis le projet Mode Parano. delays en secondes [min, max], au hasard, comptés depuis le commentaire repéré : public = réponse publique (20 s-2 min), dm1 = 1er DM (2-3 min) ; dm2 = réponse à un bouton (inutilisé en mode texte). direct_link \"texte\" = le 1er DM contient le texte puis le lien écrit en clair, rien à cliquer avant (true = bouton qui ouvre le lien ; false = bouton « Recevoir le lien » puis 2e DM). Assemblé dans flows.json de chaque outil par build.mjs.",
   "delays": {
     "public": [
       20,
@@ -14,5 +14,5 @@
       15
     ]
   },
-  "direct_link": true
+  "direct_link": "texte"
 }
