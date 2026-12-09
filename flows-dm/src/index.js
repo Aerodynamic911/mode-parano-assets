@@ -36,8 +36,10 @@ let ORIGIN = "";
 async function receive(req, env, ctx) {
   ORIGIN = new URL(req.url).origin;
   const raw = await req.text();
-  if (!(await signatureOk(raw, req.headers.get("x-hub-signature-256"), env.APP_SECRET)))
+  if (!(await signatureOk(raw, req.headers.get("x-hub-signature-256"), env.APP_SECRET))) {
+    ctx.waitUntil(log(env, { type: "webhook_bad_sig", detail: raw.slice(0, 60).replace(/"id":"\d+"/g, '"id":"…"') }));
     return new Response("bad signature", { status: 401 });
+  }
   let body;
   try { body = JSON.parse(raw); } catch { return new Response("bad json", { status: 400 }); }
   ctx.waitUntil(handle(body, env).catch((e) => log(env, { type: "error", detail: String(e).slice(0, 300) })));
@@ -57,6 +59,8 @@ async function signatureOk(raw, header, secret) {
 }
 
 async function handle(body, env) {
+  const kinds = (body.entry || []).flatMap((e) => [...(e.changes || []).map((c) => c.field), ...(e.messaging || []).map((m) => Object.keys(m).filter((k) => !["sender", "recipient", "timestamp"].includes(k)).join("+"))]);
+  await log(env, { type: "webhook", detail: `${body.object}: ${kinds.join(",")}`.slice(0, 200) });
   if (body.object !== "instagram") return;
   for (const entry of body.entry || []) {
     for (const ch of entry.changes || []) if (ch.field === "comments") await onComment(ch.value || {}, env);
@@ -160,7 +164,7 @@ async function stats(env) {
 async function health(env) {
   const cfg = await config(env);
   const routes = (await env.DB.prepare("SELECT COUNT(*) AS n FROM routes").first()).n;
-  const last = await env.DB.prepare("SELECT ts, type, flow_id, detail FROM events WHERE type IN ('dm_error','error') ORDER BY id DESC LIMIT 5").all();
+  const last = await env.DB.prepare("SELECT ts, type, flow_id, detail FROM events WHERE type IN ('dm_error','error','webhook','webhook_bad_sig','skipped') ORDER BY id DESC LIMIT 8").all();
   const sub = await env.DB.prepare("SELECT v FROM kv WHERE k = 'app_sub'").first();
   let recent = [];
   try { recent = ((await graph(env, "GET", `${env.IG_USER_ID}/media`, { fields: "id,timestamp,caption", limit: "6" })).data || [])
