@@ -17,11 +17,11 @@ export default {
     if (p.startsWith("/r/")) return click(p.slice(3), env, ctx);
     if (p === "/stats.json") return stats(env);
     if (p === "/health") return health(env);
-    if (p === "/setup" && req.method === "POST") { await ensureAppSubscription(env); return health(env); }
+    if (p === "/setup" && req.method === "POST") { await ensurePageToken(env); await ensureAppSubscription(env); await ensureSubscribed(env); return health(env); }
     return new Response("Mode Parano", { status: 404 });
   },
   async scheduled(_ev, env, ctx) {
-    ctx.waitUntil(Promise.all([refreshRoutes(env, true), ensureAppSubscription(env), ensureSubscribed(env)]));
+    ctx.waitUntil((async () => { await ensurePageToken(env); await Promise.all([refreshRoutes(env, true), ensureAppSubscription(env), ensureSubscribed(env)]); })());
   },
 };
 
@@ -165,9 +165,9 @@ async function health(env) {
   let token = "absent";
   if (env.META_TOKEN && env.APP_SECRET) try {
     const r = await fetch(`${env.GRAPH_BASE || "https://graph.facebook.com"}/${env.GRAPH_VERSION || "v26.0"}/debug_token?` +
-      new URLSearchParams({ input_token: env.META_TOKEN, access_token: `${env.APP_ID}|${env.APP_SECRET}` }));
+      new URLSearchParams({ input_token: await pageToken(env), access_token: `${env.APP_ID}|${env.APP_SECRET}` }));
     const d = (await r.json()).data || {};
-    token = { valid: d.is_valid, type: d.type, app_ok: d.app_id === env.APP_ID, page_ok: d.profile_id ? d.profile_id === env.PAGE_ID : undefined,
+    token = { source: (await pageToken(env)) === env.META_TOKEN ? "META_TOKEN tel quel" : "jeton de page tiré de META_TOKEN", valid: d.is_valid, type: d.type, app_ok: d.app_id === env.APP_ID, page_ok: d.profile_id ? d.profile_id === env.PAGE_ID : undefined,
       expires: d.expires_at ? (d.expires_at === 0 ? "jamais" : new Date(d.expires_at * 1000).toISOString()) : "jamais", scopes: d.scopes,
       missing: ["instagram_basic", "instagram_manage_comments", "instagram_manage_messages", "pages_manage_metadata"].filter((x) => !(d.scopes || []).includes(x)),
       error: d.error?.message };
@@ -275,11 +275,45 @@ async function ensureSubscribed(env) {
   } catch (e) { await log(env, { type: "error", detail: "abonnement : " + String(e).slice(0, 250) }); }
 }
 
+// ---------- jeton ----------
+// META_TOKEN peut être un jeton d'utilisateur (court) : le Worker l'échange une fois contre un jeton
+// d'utilisateur long, puis prend le jeton de la page Mode.parano (permanent), gardé dans D1 (jamais affiché).
+let pageTok = null;
+async function pageToken(env) {
+  if (pageTok && pageTok.src === env.META_TOKEN) return pageTok.tok;
+  const row = await env.DB.prepare("SELECT v FROM kv WHERE k = 'page_token'").first();
+  if (row) { const o = JSON.parse(row.v); if (o.src_hash === await hash(env.META_TOKEN || "", env)) { pageTok = { src: env.META_TOKEN, tok: o.tok }; return o.tok; } }
+  return env.META_TOKEN;
+}
+async function ensurePageToken(env) {
+  if (!env.META_TOKEN || !env.APP_SECRET) return "secrets manquants";
+  const srcHash = await hash(env.META_TOKEN, env);
+  const row = await env.DB.prepare("SELECT v FROM kv WHERE k = 'page_token'").first();
+  if (row && JSON.parse(row.v).src_hash === srcHash) return "ok (déjà fait)";
+  const G = `${env.GRAPH_BASE || "https://graph.facebook.com"}/${env.GRAPH_VERSION || "v26.0"}`;
+  const hide = (m) => String(m).split(env.META_TOKEN).join("***").split(env.APP_SECRET).join("***");
+  try {
+    const dbg = (await (await fetch(`${G}/debug_token?` + new URLSearchParams({ input_token: env.META_TOKEN, access_token: `${env.APP_ID}|${env.APP_SECRET}` }))).json()).data || {};
+    let tok = env.META_TOKEN;
+    if (dbg.type === "USER") {
+      const ex = await (await fetch(`${G}/oauth/access_token?` + new URLSearchParams({ grant_type: "fb_exchange_token", client_id: env.APP_ID, client_secret: env.APP_SECRET, fb_exchange_token: env.META_TOKEN }))).json();
+      if (!ex.access_token) return "échange refusé : " + hide(ex.error?.message || "?");
+      const acc = await (await fetch(`${G}/me/accounts?` + new URLSearchParams({ fields: "id,access_token", limit: "100", access_token: ex.access_token }))).json();
+      const pg = (acc.data || []).find((a) => a.id === env.PAGE_ID);
+      if (!pg) return "page Mode.parano introuvable avec ce jeton : " + hide(acc.error?.message || "");
+      tok = pg.access_token;
+    }
+    await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES ('page_token', ?)").bind(JSON.stringify({ src_hash: srcHash, tok, at: now() })).run();
+    pageTok = null;
+    return "ok";
+  } catch (e) { return "erreur : " + hide(e).slice(0, 200); }
+}
+
 // ---------- outils ----------
 async function graph(env, method, path, body) {
   const v = env.GRAPH_VERSION || "v26.0";
   const u = new URL(`${env.GRAPH_BASE || "https://graph.facebook.com"}/${v}/${path}`);
-  const init = { method, headers: { Authorization: `Bearer ${env.META_TOKEN}` } };
+  const init = { method, headers: { Authorization: `Bearer ${await pageToken(env)}` } };
   if (method === "GET") for (const [k, val] of Object.entries(body || {})) u.searchParams.set(k, val);
   else { init.headers["Content-Type"] = "application/json"; init.body = JSON.stringify(body || {}); }
   const r = await fetch(u, init);
