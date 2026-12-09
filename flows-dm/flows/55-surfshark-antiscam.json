@@ -12,7 +12,7 @@
   "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt. Appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Faux SMS (colis, amende, banque) :\n\n1️⃣ Ne clique pas sur le lien.\n2️⃣ Va sur le site ou l'appli officielle en tapant toi-même l'adresse.\n3️⃣ Signale le SMS en le transférant au 33700.\n4️⃣ Active « Filtrer les expéditeurs inconnus » (iPhone) ou l'antispam de Messages (Android).\n\nEn plus : l'option Antiscam de Surfshark analyse les SMS reçus. Aucun filtre n'attrape tout et les conditions (formule, pays, téléphone) varient : vérifie avant de t'abonner.\n\nUne question ? Réponds ici 💚",
   "link_button": "Voir l'offre",
-  "url": "https://get.surfshark.net/aff_c?offer_id=2069&aff_id=A_COMPLETER&source=dm55",
+  "url": "https://get.surfshark.net/aff_c?offer_id=2069&aff_id=50400&source=dm55",
   "public_replies": [
     "{username} c'est dans tes DM 📩",
     "Envoyé ! Le lien du SMS, on n'y touche pas 🚫",
@@ -29,6 +29,5 @@
     "flow_id": 13791,
     "post": "2026-10-30 19:05",
     "caption": "« Colis bloqué, régularise sous 24 h. » Un faux SMS de colis, d'amende…"
-  },
-  "a_completer": "lien affilié Surfshark (Julien)"
+  }
 }

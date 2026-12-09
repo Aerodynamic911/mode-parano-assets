@@ -9,7 +9,7 @@
   "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt. Appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà, comme promis ! 🔐\n\nNordPass range tes mots de passe dans un coffre chiffré : tu n'en retiens qu'un seul. Il existe une version gratuite (un appareil à la fois) et une payante pour tous tes appareils.\n\nÀ savoir avant de t'abonner :\n• les meilleurs prix demandent souvent un engagement de 2 ans ;\n• son audit indépendant date de 2020 ;\n• Bitwarden et KeePass existent en gratuit.\n\nVérifie le prix du moment sur la page. Et active la double authentification sur tes comptes importants 🙂",
   "link_button": "Voir l'offre",
-  "url": "https://www.tkqlhce.com/click-101916059-13977273?sid=dm60",
+  "url": "https://go.nordpass.io/aff_c?offer_id=754&aff_id=34741&url_id=23176&source=dm60",
   "public_replies": [
     "{username} le guide est dans tes DM 🔐",
     "Bien reçu ! Regarde tes messages 📩",
@@ -26,6 +26,5 @@
     "flow_id": 17620,
     "post": "2026-10-31 19:06",
     "caption": "Un mot de passe unique pour chaque compte, c'est impossible à retenir…"
-  },
-  "a_completer": "vérifier le paramètre sid du lien NordPass (Julien)"
+  }
 }
