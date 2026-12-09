@@ -3,8 +3,14 @@
 
 Run by .github/workflows/meta-publish.yml for every job in .github/meta/jobs/*.json
 that has no result yet in .github/meta/results/.
-Secret (GitHub Actions): META_PUBLISH_TOKEN_MP = Page access token of the
-Mode Parano Page (never expires), app "Channel Publisher". Never print it.
+Secret (GitHub Actions): META_PUBLISH_TOKEN_MP, app "Channel Publisher". Never print it.
+It can be:
+  - a long-lived USER token (shared by several brands): at start the tool calls
+    GET /me/accounts and takes the access_token of the Mode Parano Page (PAGE_ID);
+    that Page token is then used for every Facebook and Instagram call;
+  - or, as before, the Page token itself (no /me/accounts on a Page): used as is.
+The "check" job shows the Page found, the linked Instagram account, the
+permissions and the expiry of the token, never the token.
 
 Facebook schedules natively (10 min to 29 days ahead): the job is sent as soon as
 it is seen. Instagram has no scheduling in the API: the job waits until its time;
@@ -31,6 +37,8 @@ import requests
 
 GRAPH = "https://graph.facebook.com/v26.0"
 IG_USERNAME = "mode.parano"
+PAGE_ID = "1163345373534617"  # Facebook Page "Mode.parano"
+SECRETS = []  # every token value, masked in errors
 ROOT = pathlib.Path(os.environ.get("PUBLISH_DIR") or pathlib.Path(__file__).resolve().parent)
 JOBS, RESULTS = ROOT / "jobs", ROOT / "results"
 IG_LEAD = int(os.environ.get("IG_LEAD_MIN", "45"))  # IG jobs due within this many minutes are handled now
@@ -57,16 +65,65 @@ def call(method, path, token, **params):
         if r.status_code >= 500 or err.get("is_transient"):
             time.sleep(5 * (attempt + 1)); continue
         msg = f"HTTP {r.status_code} {err.get('type', '')} code {err.get('code', '')}/{err.get('error_subcode', '')}: {err.get('message', body)}"
-        raise GraphError(msg.replace(token, "***"))
+        for sec in [token, *SECRETS]:
+            msg = msg.replace(sec, "***")
+        raise GraphError(msg)
     raise GraphError(f"HTTP {r.status_code} after retries")
+
+
+def hide(value):
+    """Mask a token in errors and in the GitHub Actions log."""
+    if value and value not in SECRETS:
+        SECRETS.append(value)
+        if os.environ.get("GITHUB_ACTIONS"):
+            print(f"::add-mask::{value}", flush=True)
+
+
+def page_token(secret):
+    """Return (page_token, kind). kind = "user" (Page found through /me/accounts) or "page"."""
+    try:
+        res = call("GET", "me/accounts", secret, fields="id,name,access_token,instagram_business_account", limit=100)
+    except GraphError:
+        return secret, "page"  # a Page token has no /me/accounts: keep it as is
+    while True:
+        for acc in res.get("data", []):
+            if acc.get("id") == PAGE_ID:
+                if not acc.get("access_token"):
+                    raise GraphError(f"/me/accounts gives no access_token for Page {PAGE_ID} (permissions?)")
+                hide(acc["access_token"])
+                return acc["access_token"], "user"
+        nxt = (res.get("paging") or {}).get("next")
+        if not nxt:
+            break
+        res = call("GET", nxt, secret)
+    raise GraphError(f"Page {PAGE_ID} not found in /me/accounts of the user token (Page not granted?)")
 
 
 def identity(token):
     page = call("GET", "me", token, fields="id,name,instagram_business_account{id,username}")
+    if page.get("id") != PAGE_ID:
+        raise GraphError(f"token page {page.get('name')!r} ({page.get('id')}) is not the Mode Parano Page {PAGE_ID}")
     ig = page.get("instagram_business_account") or {}
     if ig.get("username") != IG_USERNAME:
         raise GraphError(f"token page {page.get('name')!r} is not linked to @{IG_USERNAME} (got {ig.get('username')!r})")
     return page["id"], page["name"], ig["id"]
+
+
+def ts(v):
+    if not v:
+        return "never"
+    return dt.datetime.fromtimestamp(int(v), dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def token_info(tok, debug_with):
+    """Type, permissions and expiry of a token (debug_token), without the token."""
+    try:
+        d = call("GET", "debug_token", debug_with, input_token=tok).get("data", {})
+    except GraphError as e:
+        return {"error": str(e)[:300]}
+    return {"type": d.get("type"), "valid": d.get("is_valid"), "app": d.get("application"),
+            "scopes": d.get("scopes"), "expires_at": ts(d.get("expires_at")),
+            "data_access_expires_at": ts(d.get("data_access_expires_at"))}
 
 
 def when(job):
@@ -183,7 +240,7 @@ def due(job):
     return ahead <= IG_LEAD * 60
 
 
-def run(job_path, token, ident):
+def run(job_path, token, ident, secret=None, kind=None):
     job = json.loads(job_path.read_text())
     res = {"job": job_path.name, "network": job.get("network"), "type": job.get("type"),
            "publish_at": job.get("publish_at"), "started": NOW().strftime("%Y-%m-%dT%H:%M:%SZ")}
@@ -195,7 +252,10 @@ def run(job_path, token, ident):
         at = when(job)
         if job["type"] == "check":
             lim = call("GET", f"{ig_id}/content_publishing_limit", token, fields="quota_usage,config")
-            res.update(page_id=page_id, ig_user_id=ig_id, ig_quota=lim.get("data"))
+            res.update(page_id=page_id, ig_user_id=ig_id, ig_quota=lim.get("data"), secret_kind=kind)
+            if kind == "user":
+                res["user_token"] = token_info(secret, secret)
+            res["page_token"] = token_info(token, secret or token)
         elif job["network"] == "facebook":
             if at and (at - NOW()).total_seconds() < FB_MIN:
                 at = None  # too close (or past): publish now
@@ -228,15 +288,19 @@ def main():
             print(f"later: {jp.name} ({job.get('publish_at')})")
     if not todo:
         print("nothing due"); return
-    token = os.environ["META_PUBLISH_TOKEN_MP"]
+    secret = os.environ["META_PUBLISH_TOKEN_MP"].strip()
+    hide(secret)
+    token, kind = secret, None
     try:
+        token, kind = page_token(secret)
+        print(f"token: {'user token -> Page token from /me/accounts' if kind == 'user' else 'Page token'}", flush=True)
         ident = identity(token)
     except Exception as e:  # noqa: BLE001
         ident = e
     failed = False
     for *_, jp in sorted(todo):  # Facebook and checks first, then Instagram by time
         print(f"job {jp.name}", flush=True)
-        res = run(jp, token, ident)
+        res = run(jp, token, ident, secret, kind)
         (RESULTS / jp.name).write_text(json.dumps(res, indent=2, ensure_ascii=False) + "\n")
         print(json.dumps({k: v for k, v in res.items() if k != "error"}, ensure_ascii=False), flush=True)
         if res["status"] != "ok":
