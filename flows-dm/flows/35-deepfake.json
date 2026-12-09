@@ -5,7 +5,7 @@
   "keywords": [
     "deepfakes"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18107779457228215"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13171,
     "post": "2026-10-11 19:04",
     "caption": "Il suffit d'une poignée de photos publiques pour qu'une IA génère un f…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

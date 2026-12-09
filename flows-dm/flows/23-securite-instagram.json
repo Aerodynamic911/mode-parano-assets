@@ -2,7 +2,7 @@
   "id": "23",
   "title": "Sécurise ton compte Instagram",
   "keyword": "INSTA",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "17869080483639759"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 13157,
     "post": "2026-09-05 19:03",
     "caption": "Ironique de lire ça sur Instagram ? Peut-être. Indispensable ? Certain…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

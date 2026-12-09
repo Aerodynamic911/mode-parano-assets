@@ -49,7 +49,7 @@
       "id": "23",
       "title": "Sécurise ton compte Instagram",
       "keyword": "INSTA",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17869080483639759"
       ],
@@ -74,6 +74,7 @@
         "post": "2026-09-05 19:03",
         "caption": "Ironique de lire ça sur Instagram ? Peut-être. Indispensable ? Certain…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "23-securite-instagram.json"
     },
     {
@@ -83,7 +84,7 @@
       "keywords": [
         "supports"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17907418473498050"
       ],
@@ -108,13 +109,14 @@
         "post": "2026-09-08 19:05",
         "caption": "« Votre ordinateur est infecté. Appelez immédiatement le support Micro…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "24-faux-support-technique.json"
     },
     {
       "id": "25",
       "title": "Ta box Wi-Fi",
       "keyword": "BOX",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18405139660089740"
       ],
@@ -139,6 +141,7 @@
         "post": "2026-09-11 19:04",
         "caption": "Quand as-tu ouvert l'interface de ta box pour la dernière fois ? Jamai…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "25-box-wifi.json"
     },
     {
@@ -148,7 +151,7 @@
       "keywords": [
         "maisons"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18432524674182683"
       ],
@@ -173,13 +176,14 @@
         "post": "2026-09-14 19:06",
         "caption": "Enceinte connectée, TV intelligente, aspirateur robot, caméras, jouets…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "26-objets-connectes.json"
     },
     {
       "id": "27",
       "title": "L'arnaque à la voix clonée",
       "keyword": "VOIX",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18244244593312909"
       ],
@@ -204,6 +208,7 @@
         "post": "2026-09-17 19:06",
         "caption": "« Maman, j'ai eu un accident, j'ai besoin d'argent tout de suite. »…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "27-voix-clonee.json"
     },
     {
@@ -213,7 +218,7 @@
       "keywords": [
         "urgences"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18109091144177447"
       ],
@@ -238,6 +243,7 @@
         "post": "2026-09-20 19:03",
         "caption": "Ça arrive un mardi soir. Un mail : « Nouvelle connexion depuis un appa…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "28-plan-urgence-piratage.json"
     },
     {
@@ -247,7 +253,7 @@
       "keywords": [
         "photos"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18340265980283261"
       ],
@@ -272,6 +278,7 @@
         "post": "2026-09-23 19:07",
         "caption": "Chaque photo prise avec ton téléphone contient des données invisibles…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "29-photos-metadonnees.json"
     },
     {
@@ -283,7 +290,7 @@
         "gratuite",
         "gratuites"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17911885767494136"
       ],
@@ -308,6 +315,7 @@
         "post": "2026-09-26 19:04",
         "caption": "Un VPN, c'est des serveurs partout dans le monde, de la bande passante…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "30-vpn-gratuits.json"
     },
     {
@@ -317,7 +325,7 @@
       "keywords": [
         "nettoyages"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17918375634243395"
       ],
@@ -342,6 +350,7 @@
         "post": "2026-09-29 19:06",
         "caption": "Combien de comptes as-tu créés dans ta vie ? 100 ? 200 ?"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "31-grand-nettoyage-numerique.json"
     },
     {
@@ -351,7 +360,7 @@
       "keywords": [
         "emplois"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17952803325258839"
       ],
@@ -376,6 +385,7 @@
         "post": "2026-10-02 19:05",
         "caption": "Salaire au-dessus du marché, 100% télétravail, embauche en 48h sans vr…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "32-faux-recruteur.json"
     },
     {
@@ -385,7 +395,7 @@
       "keywords": [
         "chantages"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18116709812519827"
       ],
@@ -410,6 +420,7 @@
         "post": "2026-11-01 19:06",
         "caption": "« On a ta vidéo. Paie ou on diffuse à tous tes contacts. »"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "33-sextorsion.json"
     },
     {
@@ -419,7 +430,7 @@
       "keywords": [
         "achats"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18110598932611821"
       ],
@@ -444,6 +455,7 @@
         "post": "2026-10-08 19:07",
         "caption": "-70% sur une marque connue, toute l'année, sur tout le catalogue…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "34-faux-sites-marchands.json"
     },
     {
@@ -453,7 +465,7 @@
       "keywords": [
         "deepfakes"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18107779457228215"
       ],
@@ -478,6 +490,7 @@
         "post": "2026-10-11 19:04",
         "caption": "Il suffit d'une poignée de photos publiques pour qu'une IA génère un f…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "35-deepfake.json"
     },
     {
@@ -487,7 +500,7 @@
       "keywords": [
         "virements"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18125129188788842"
       ],
@@ -512,6 +525,7 @@
         "post": "2026-10-14 19:09",
         "caption": "Il connaît ton nom, ta banque, ton dernier achat…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "36-faux-conseiller-bancaire.json"
     },
     {
@@ -521,7 +535,7 @@
       "keywords": [
         "compartiments"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18017060510762972"
       ],
@@ -546,6 +560,7 @@
         "post": "2026-10-17 19:05",
         "caption": "Un seul email pour la banque, les réseaux, les achats ET le travail"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "37-compartimenter-vie-numerique.json"
     },
     {
@@ -559,7 +574,7 @@
         "rancongiciel",
         "rançongiciel"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18088135343695503"
       ],
@@ -584,6 +599,7 @@
         "post": "2026-10-20 19:06",
         "caption": "Tes 10 ans de photos de famille. Chiffrées du jour au lendemain par un…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "38-rancongiciel.json"
     },
     {
@@ -593,7 +609,7 @@
       "keywords": [
         "rencontres"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18593627875068035"
       ],
@@ -618,6 +634,7 @@
         "post": "2026-10-23 19:05",
         "caption": "Certaines applis de rencontre affichent la distance à laquelle tu te t…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "39-applis-de-rencontre.json"
     },
     {
@@ -627,7 +644,7 @@
       "keywords": [
         "enfants"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17897330250419388"
       ],
@@ -652,6 +669,7 @@
         "post": "2026-10-26 19:03",
         "caption": "13 ans : l'âge minimum légal sur la plupart des réseaux sociaux…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "40-enfants-en-ligne.json"
     },
     {
@@ -661,7 +679,7 @@
       "keywords": [
         "bilans"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18138330175736003"
       ],
@@ -686,6 +704,7 @@
         "post": "2026-10-29 19:05",
         "caption": "Juillet à octobre : FAI, Wi-Fi public, fuites de données, phishing, ar…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "41-bilan-3-mois.json"
     },
     {
@@ -697,7 +716,7 @@
         "donnée",
         "données"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17910954894551967"
       ],
@@ -722,6 +741,7 @@
         "post": "2026-10-05 19:02",
         "caption": "Des entreprises revendent tes données personnelles : nom, adresse, e-m…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "43-incogni-donnees.json"
     },
     {
@@ -731,7 +751,7 @@
       "keywords": [
         "passkeys"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18147013621579456"
       ],
@@ -756,6 +776,7 @@
         "post": "2026-11-04 19:05",
         "caption": "Le mot de passe est le maillon faible de presque tous les comptes"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "44-passkeys.json"
     },
     {
@@ -765,7 +786,7 @@
       "keywords": [
         "updates"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18039924311656390"
       ],
@@ -790,6 +811,7 @@
         "post": "2026-11-10 19:07",
         "caption": "« Plus tard. » C'est la réponse qu'on donne tous à la notification de…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "46-mises-a-jour.json"
     },
     {
@@ -799,7 +821,7 @@
       "keywords": [
         "voyages"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18155357464539690"
       ],
@@ -824,6 +846,7 @@
         "post": "2026-11-13 19:06",
         "caption": "Aéroport, hôtel, gare, café : en voyage, tu te connectes partout…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "47-voyager.json"
     },
     {
@@ -833,7 +856,7 @@
       "keywords": [
         "comptes"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17963797899080598"
       ],
@@ -858,13 +881,14 @@
         "post": "2026-11-16 19:03",
         "caption": "Combien de comptes as-tu créés depuis 10 ans ?"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "48-vieux-comptes.json"
     },
     {
       "id": "49",
       "title": "L'arnaque au CPF",
       "keyword": "CPF",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18063334877801797"
       ],
@@ -889,6 +913,7 @@
         "post": "2026-11-19 19:03",
         "caption": "« Votre CPF va expirer, rappelez-nous. »…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "49-arnaque-cpf.json"
     },
     {
@@ -898,7 +923,7 @@
       "keywords": [
         "reventes"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18291158692288448"
       ],
@@ -923,6 +948,7 @@
         "post": "2026-11-22 19:02",
         "caption": "Tu t'apprêtes à vendre, donner ou recycler ton téléphone ?…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "50-revendre-telephone.json"
     },
     {
@@ -932,7 +958,7 @@
       "keywords": [
         "cadeaux"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18379417741301319"
       ],
@@ -957,6 +983,7 @@
         "post": "2026-11-28 19:05",
         "caption": "« Maman, j'ai besoin d'un service urgent, tu peux acheter des cartes c…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "52-cartes-cadeaux-noel.json"
     },
     {
@@ -966,7 +993,7 @@
       "keywords": [
         "surf shark"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18124920898977487"
       ],
@@ -991,6 +1018,7 @@
         "post": "2026-10-27 19:04",
         "caption": "Un VPN ne te rend pas invisible. Il déplace ta confiance : ton fournis…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "54-surfshark-vpn.json"
     },
     {
@@ -1000,7 +1028,7 @@
       "keywords": [
         "filtres"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18115785254114400"
       ],
@@ -1025,6 +1053,7 @@
         "post": "2026-10-30 19:05",
         "caption": "« Colis bloqué, régularise sous 24 h. » Un faux SMS de colis, d'amende…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "55-surfshark-antiscam.json"
     },
     {
@@ -1035,7 +1064,7 @@
         "whatsapps",
         "whats app"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17918428545259925"
       ],
@@ -1060,6 +1089,7 @@
         "post": "2026-10-28 19:03",
         "caption": "5 réglages à changer sur WhatsApp, ce soir, en 3 minutes…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "57-reglages-whatsapp.json"
     },
     {
@@ -1069,7 +1099,7 @@
       "keywords": [
         "googles"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18130079663482053"
       ],
@@ -1094,6 +1124,7 @@
         "post": "2026-11-02 19:07",
         "caption": "5 réglages à changer sur ton compte Google : un seul compte, tes mails…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "58-reglages-google.json"
     },
     {
@@ -1105,7 +1136,7 @@
         "checkups",
         "check ups"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18642418942065017"
       ],
@@ -1130,13 +1161,14 @@
         "post": "2026-11-06 19:09",
         "caption": "5 réglages à changer sur ton Instagram : qui te voit, qui t'écrit, qui…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "59-reglages-instagram.json"
     },
     {
       "id": "60",
       "title": "Gestionnaire de mots de passe (NordPass)",
       "keyword": "NORDPASS",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17985769944084618"
       ],
@@ -1161,13 +1193,14 @@
         "post": "2026-10-31 19:06",
         "caption": "Un mot de passe unique pour chaque compte, c'est impossible à retenir…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "60-nordpass.json"
     },
     {
       "id": "61",
       "title": "Ton VPN garde-t-il tes traces ? (Proton VPN)",
       "keyword": "VPN",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18130462943308759"
       ],
@@ -1192,13 +1225,14 @@
         "post": "2026-11-05 19:06",
         "caption": "Un VPN déplace la confiance : ton fournisseur d'accès ne voit plus ce…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "61-proton-vpn-traces.json"
     },
     {
       "id": "62",
       "title": "Un e-mail différent pour chaque site (Proton Pass)",
       "keyword": "ALIAS",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18065459168630886"
       ],
@@ -1223,13 +1257,14 @@
         "post": "2026-11-07 19:06",
         "caption": "Ton adresse e-mail est partout : chaque inscription la donne à un site"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "62-proton-pass-alias.json"
     },
     {
       "id": "63",
       "title": "Proton Drive (Black Friday)",
       "keyword": "DRIVE",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18025708568948808"
       ],
@@ -1254,6 +1289,7 @@
         "post": "2026-11-25 19:09",
         "caption": "Commente DRIVE pour recevoir la checklist et le lien. Tes photos, tes…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "63-proton-drive.json"
     },
     {
@@ -1263,7 +1299,7 @@
       "keywords": [
         "check-list"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18124385405052322"
       ],
@@ -1288,13 +1324,14 @@
         "post": "2026-11-20 19:08",
         "caption": "Commente CHECKLIST pour recevoir la checklist gratuite en message privé"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "66-checklist.json"
     },
     {
       "id": "69",
       "title": "Proton (offre Unlimited)",
       "keyword": "PROTON",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18117425972140272",
         "18109088986990213"
@@ -1320,13 +1357,14 @@
         "post": "2026-11-29 (carrousel) + 2026-12-03 (Reel alias)",
         "caption": "N'importe quelle publication dans Metricool : carrousel du 29/11 + Reel alias du 03/12"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "69-proton-unlimited.json"
     },
     {
       "id": "70",
       "title": "Réglages iPhone",
       "keyword": "IPHONE",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18121174418325764"
       ],
@@ -1351,13 +1389,14 @@
         "post": "2026-12-06 20:00 (programmé)",
         "caption": "Si on te vole ton iPhone ce soir, que peut-on faire avec ?…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "70-reglages-iphone.json"
     },
     {
       "id": "71",
       "title": "Réglages Facebook",
       "keyword": "FACEBOOK",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18113024312362903"
       ],
@@ -1382,6 +1421,7 @@
         "post": "2026-12-04 18:57 (programmé)",
         "caption": "Ton Facebook garde des années de messages, de photos et de contacts…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "71-reglages-facebook.json"
     },
     {
@@ -1391,7 +1431,7 @@
       "keywords": [
         "parent"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [],
       "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 arnaques de Noël, 5 parades :\n\n1️⃣ Faux enfant (« j'ai changé de numéro ») : appelle ton enfant sur son numéro habituel.\n2️⃣ Faux banquier : une banque ne demande jamais tes codes.\n3️⃣ Faux colis : aucun lien, site officiel du transporteur, SMS transféré au 33700.\n4️⃣ Faux support « virus » : n'appelle pas, éteins et rallume.\n5️⃣ On te presse ? Raccroche et appelle un proche.\n\n📞 Déjà arrivé : ta banque tout de suite, puis Info Escroqueries 0 805 805 817 (gratuit).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
@@ -1414,13 +1454,14 @@
         "post": "2026-12-19 18:57 (programmé)",
         "caption": "Commente PARENTS — carrousel du 19/12"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "72-noel-previens-tes-parents.json"
     },
     {
       "id": "72a",
       "title": "Réglages Amazon",
       "keyword": "AMAZON",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "17928715494444375"
       ],
@@ -1445,13 +1486,14 @@
         "post": "2026-12-07 20:00 (programmé)",
         "caption": "Ton compte Amazon sait ce que tu regardes, ce que tu achètes…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "72a-reglages-amazon.json"
     },
     {
       "id": "73",
       "title": "Réglages ChatGPT",
       "keyword": "CHATBOT",
-      "active": "test",
+      "active": true,
       "media_ids": [
         "18017160563764166"
       ],
@@ -1476,13 +1518,14 @@
         "post": "2026-12-01 19:07",
         "caption": "Santé, travail, argent, relations : on raconte tout à un chatbot…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "73-reglages-chatgpt.json"
     },
     {
       "id": "74",
       "title": "Réglages box",
       "keyword": "BOX",
-      "active": "test",
+      "active": true,
       "media_ids": [],
       "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur ta box internet :\n\n1️⃣ Mot de passe d'administration.\n2️⃣ Wi-Fi.\n3️⃣ WPS.\n4️⃣ Réseau invité.\n5️⃣ Mises à jour.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
@@ -1508,6 +1551,7 @@
       "jobs": [
         "2026-12-09_2000_box-est-porte-entree-tous_ig.json"
       ],
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "74-reglages-box.json"
     },
     {
@@ -1517,7 +1561,7 @@
       "keywords": [
         "livraisons"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [],
       "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réflexes anti faux colis :\n\n1️⃣ Le SMS tombe pile quand tu attends un colis : c'est voulu.\n2️⃣ Ne clique sur aucun lien. Aucune société sérieuse ne demande tes données par SMS.\n3️⃣ Ouvre toi-même l'appli ou le site du transporteur.\n4️⃣ Vérifie l'adresse exacte, et n'installe aucune appli hors des magasins officiels.\n5️⃣ Transfère le SMS au 33700 (gratuit).\n\n🚨 Tu as cliqué ? Opposition sur ta carte et nouveaux mots de passe.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
@@ -1540,13 +1584,14 @@
         "post": "2026-12-28 18:57 (programmé)",
         "caption": "Commente LIVRAISON — carrousel du 28/12"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "75-faux-livreur-noel.json"
     },
     {
       "id": "75a",
       "title": "Réglages WhatsApp",
       "keyword": "WHATSAPP",
-      "active": "test",
+      "active": true,
       "media_ids": [],
       "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages de sécurité sur WhatsApp :\n\n1️⃣ Vérification en deux étapes.\n2️⃣ Groupes.\n3️⃣ Photo et infos.\n4️⃣ Adresse IP pendant les appels.\n5️⃣ Verrouillage.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
@@ -1569,13 +1614,14 @@
         "post": "2026-12-11 18:57 (programmé)",
         "caption": "Sur WhatsApp, un inconnu qui a ton numéro peut t'ajouter dans un groupe…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "75a-reglages-whatsapp-2.json"
     },
     {
       "id": "76",
       "title": "Réglages Google",
       "keyword": "GOOGLE",
-      "active": "test",
+      "active": true,
       "media_ids": [],
       "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages pour ton compte Google :\n\n1️⃣ Contrôle de sécurité.\n2️⃣ Validation en deux étapes.\n3️⃣ Suppression de l'activité.\n4️⃣ Position.\n5️⃣ Publicités.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
@@ -1598,13 +1644,14 @@
         "post": "2026-12-14 18:57 (programmé)",
         "caption": "Ton compte Google regroupe tes e-mails, tes photos, ta position…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "76-reglages-google-2.json"
     },
     {
       "id": "77",
       "title": "Réglages Instagram",
       "keyword": "INSTAGRAM",
-      "active": "test",
+      "active": true,
       "media_ids": [],
       "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages de sécurité sur Instagram :\n\n1️⃣ Double authentification.\n2️⃣ Appareils connectés.\n3️⃣ Compte privé.\n4️⃣ Messages.\n5️⃣ Statut d'activité.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
@@ -1627,6 +1674,7 @@
         "post": "2026-12-16 18:57 (programmé)",
         "caption": "Qui te voit, qui t'écrit, qui est connecté à ton compte Instagram ?…"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "77-reglages-instagram-2.json"
     },
     {
@@ -1637,7 +1685,7 @@
         "valide",
         "valides"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [],
       "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réflexes anti faux banquier :\n\n1️⃣ « On bloque une fraude » : ta banque n'a besoin d'aucune action de ta part pour ça.\n2️⃣ Ni code, ni mot de passe, ni identifiant. Une banque ne les demande jamais.\n3️⃣ Ne valide dans l'appli aucune opération que tu n'as pas lancée, même « pour l'annuler ».\n4️⃣ Raccroche et rappelle toi-même via l'appli ou le numéro de ta carte.\n5️⃣ Trop tard ? Opposition, preuves, plainte. Info Escroqueries : 0 805 805 817 (gratuit).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
@@ -1660,6 +1708,7 @@
         "post": "2027-01-15 18:57 (programmé)",
         "caption": "Commente VALIDER — carrousel du 15/01/2027"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "81-faux-banquier-valider.json"
     },
     {
@@ -1669,7 +1718,7 @@
       "keywords": [
         "tunnels"
       ],
-      "active": "test",
+      "active": true,
       "media_ids": [],
       "dm1": "Salut ! 👋 Merci pour ton commentaire.\n\n3 questions rapides sur ton VPN :\n1️⃣ Sais-tu quelles données ton VPN actuel garde ?\n2️⃣ L'utilises-tu sur le Wi-Fi public ?\n3️⃣ As-tu déjà lu sa politique de confidentialité ?\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
       "dm2": "Voilà le lien vers Proton VPN. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
@@ -1692,6 +1741,7 @@
         "post": "2026-12-23 12:30 (programmé)",
         "caption": "Commente TUNNEL — carrousel outil du mercredi 23/12"
       },
+      "active_since": "2026-12-09T13:11:34Z",
       "fichier": "83-proton-vpn-tunnel.json"
     }
   ]

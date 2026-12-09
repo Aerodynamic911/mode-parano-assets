@@ -2,7 +2,7 @@
   "id": "75a",
   "title": "Réglages WhatsApp",
   "keyword": "WHATSAPP",
-  "active": "test",
+  "active": true,
   "media_ids": [],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages de sécurité sur WhatsApp :\n\n1️⃣ Vérification en deux étapes.\n2️⃣ Groupes.\n3️⃣ Photo et infos.\n4️⃣ Adresse IP pendant les appels.\n5️⃣ Verrouillage.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
@@ -24,5 +24,6 @@
     "flow_id": 30782,
     "post": "2026-12-11 18:57 (programmé)",
     "caption": "Sur WhatsApp, un inconnu qui a ton numéro peut t'ajouter dans un groupe…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

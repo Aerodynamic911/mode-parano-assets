@@ -48,3 +48,15 @@ test("fillReply : @pseudo ou rien", async () => {
   assert.equal(fillReply("{username} c'est parti 📩", "jean.dupont"), "@jean.dupont c'est parti 📩");
   assert.equal(fillReply("{username}, c'est parti 📩", ""), "c'est parti 📩");
 });
+
+test("autoLinks : relie le post « Commente MOT-CLÉ » publié après l'ouverture", async () => {
+  const { autoLinks } = await import("../src/logic.js");
+  const flows = [{ id: "72", keyword: "PARENTS", keywords: ["parent"], active: true, active_since: "2026-12-09T13:00:00Z" },
+    { id: "57", keyword: "WHATSAPP", active: true, active_since: "2026-12-09T13:00:00Z", media_ids: ["1"] }];
+  const medias = [{ id: "5", timestamp: "2026-12-01T10:00:00+0000", caption: "Commente PARENTS" },
+    { id: "6", timestamp: "2026-12-19T17:57:00+0000", caption: "Avant Noël… 💬 Commente « parents » et je t'envoie la fiche" },
+    { id: "7", timestamp: "2026-12-20T17:57:00+0000", caption: "Commente WHATSAPP" }];
+  assert.deepEqual(autoLinks(flows, medias, []), [["6", "72"]]);
+  assert.deepEqual(autoLinks(flows, medias, [{ media_id: "6", flow_id: "72" }]), []);
+  assert.deepEqual(autoLinks(flows, [{ id: "8", timestamp: "2026-12-19T17:57:00+0000", caption: "Commente PARENTSX" }], []), []);
+});

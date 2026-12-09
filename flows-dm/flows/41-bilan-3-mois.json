@@ -5,7 +5,7 @@
   "keywords": [
     "bilans"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18138330175736003"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13178,
     "post": "2026-10-29 19:05",
     "caption": "Juillet à octobre : FAI, Wi-Fi public, fuites de données, phishing, ar…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

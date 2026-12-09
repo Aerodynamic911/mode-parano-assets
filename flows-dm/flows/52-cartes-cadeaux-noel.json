@@ -5,7 +5,7 @@
   "keywords": [
     "cadeaux"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18379417741301319"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13194,
     "post": "2026-11-28 19:05",
     "caption": "« Maman, j'ai besoin d'un service urgent, tu peux acheter des cartes c…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

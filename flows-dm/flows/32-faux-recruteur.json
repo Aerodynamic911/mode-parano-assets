@@ -5,7 +5,7 @@
   "keywords": [
     "emplois"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "17952803325258839"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13168,
     "post": "2026-10-02 19:05",
     "caption": "Salaire au-dessus du marché, 100% télétravail, embauche en 48h sans vr…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

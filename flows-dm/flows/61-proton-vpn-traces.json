@@ -2,7 +2,7 @@
   "id": "61",
   "title": "Ton VPN garde-t-il tes traces ? (Proton VPN)",
   "keyword": "VPN",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18130462943308759"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 19502,
     "post": "2026-11-05 19:06",
     "caption": "Un VPN déplace la confiance : ton fournisseur d'accès ne voit plus ce…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

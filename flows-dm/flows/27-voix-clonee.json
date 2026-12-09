@@ -2,7 +2,7 @@
   "id": "27",
   "title": "L'arnaque à la voix clonée",
   "keyword": "VOIX",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18244244593312909"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 13163,
     "post": "2026-09-17 19:06",
     "caption": "« Maman, j'ai eu un accident, j'ai besoin d'argent tout de suite. »…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

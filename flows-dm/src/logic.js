@@ -44,6 +44,27 @@ export function fillReply(text, username) {
   return u ? text.replaceAll("{username}", "@" + u) : text.replace(/\{username\}[\s,:!]*/g, "").replace(/^\s+/, "");
 }
 
+// Flows ouverts sans post relié : on relie le premier post publié après active_since dont la légende
+// contient « Commente MOT-CLÉ » (accents et casse ignorés). routes = [{media_id, flow_id}] déjà en base.
+// Renvoie [[media_id, flow_id], ...].
+export function autoLinks(flows, medias, routes) {
+  const out = [];
+  const takenMedia = new Set(routes.map((r) => r.media_id));
+  const linkedFlows = new Set(routes.map((r) => r.flow_id));
+  const waiting = flows.filter((f) => f.active && f.active_since && !(f.media_ids || []).length && !(f.jobs || []).length && !linkedFlows.has(f.id));
+  const sorted = [...medias].sort((a, b) => Date.parse(a.timestamp) - Date.parse(b.timestamp));
+  for (const f of waiting) {
+    const since = Date.parse(f.active_since);
+    const kws = [f.keyword, ...(f.keywords || [])].filter(Boolean).map((k) => norm(k).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    const re = new RegExp(`COMMENT\\w*\\W{0,4}(${kws.join("|")})(?![A-Z0-9])`);
+    for (const m of sorted) {
+      if (takenMedia.has(m.id) || Date.parse(m.timestamp) < since) continue;
+      if (re.test(norm(m.caption || ""))) { out.push([m.id, f.id]); takenMedia.add(m.id); break; }
+    }
+  }
+  return out;
+}
+
 // Vérifie que flows.json est utilisable ; renvoie la liste des problèmes.
 export function checkConfig(cfg) {
   const errs = [];
@@ -61,7 +82,7 @@ export function checkConfig(cfg) {
     if (!/^https:\/\//.test(f.url || "")) errs.push(`${where}: url https manquante`);
     if (/\d+[,.]?\d*\s?(€|eur)/i.test((f.dm1 || "") + (f.dm2 || ""))) errs.push(`${where}: pas de prix dans les DM`);
     const posts = (f.jobs || []).length + (f.media_ids || []).length;
-    if (!posts && f.active === true) errs.push(`${where}: ouvert à tous mais relié à aucun post (jobs ou media_ids)`);
+    // Ouvert sans post relié : reliage automatique au post « Commente MOT-CLÉ » publié après active_since.
     if (f.active === true && !f.active_since) errs.push(`${where}: active_since (date d'ouverture) manquant`);
     if (f.active === true && /A_COMPLETER/.test(f.url || "")) errs.push(`${where}: lien à compléter avant d'ouvrir le flow`);
     if (/https?:\/\//.test(f.dm1 || "")) errs.push(`${where}: pas de lien dans dm1 (il passe par le bouton)`);

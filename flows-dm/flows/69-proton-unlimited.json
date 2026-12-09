@@ -2,7 +2,7 @@
   "id": "69",
   "title": "Proton (offre Unlimited)",
   "keyword": "PROTON",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18117425972140272",
     "18109088986990213"
@@ -27,5 +27,6 @@
     "flow_id": 30577,
     "post": "2026-11-29 (carrousel) + 2026-12-03 (Reel alias)",
     "caption": "N'importe quelle publication dans Metricool : carrousel du 29/11 + Reel alias du 03/12"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

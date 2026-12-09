@@ -2,7 +2,7 @@
   "id": "25",
   "title": "Ta box Wi-Fi",
   "keyword": "BOX",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18405139660089740"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 13160,
     "post": "2026-09-11 19:04",
     "caption": "Quand as-tu ouvert l'interface de ta box pour la dernière fois ? Jamai…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

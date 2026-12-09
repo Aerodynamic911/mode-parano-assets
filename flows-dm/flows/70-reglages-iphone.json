@@ -2,7 +2,7 @@
   "id": "70",
   "title": "Réglages iPhone",
   "keyword": "IPHONE",
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18121174418325764"
   ],
@@ -26,5 +26,6 @@
     "flow_id": 30772,
     "post": "2026-12-06 20:00 (programmé)",
     "caption": "Si on te vole ton iPhone ce soir, que peut-on faire avec ?…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

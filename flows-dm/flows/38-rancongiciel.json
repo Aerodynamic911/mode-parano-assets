@@ -9,7 +9,7 @@
     "rancongiciel",
     "rançongiciel"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18088135343695503"
   ],
@@ -33,5 +33,6 @@
     "flow_id": 13175,
     "post": "2026-10-20 19:06",
     "caption": "Tes 10 ans de photos de famille. Chiffrées du jour au lendemain par un…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

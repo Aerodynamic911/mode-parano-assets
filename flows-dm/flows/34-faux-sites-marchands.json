@@ -5,7 +5,7 @@
   "keywords": [
     "achats"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18110598932611821"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13170,
     "post": "2026-10-08 19:07",
     "caption": "-70% sur une marque connue, toute l'année, sur tout le catalogue…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

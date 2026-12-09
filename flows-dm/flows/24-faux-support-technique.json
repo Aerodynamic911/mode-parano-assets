@@ -5,7 +5,7 @@
   "keywords": [
     "supports"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "17907418473498050"
   ],
@@ -29,5 +29,6 @@
     "flow_id": 13158,
     "post": "2026-09-08 19:05",
     "caption": "« Votre ordinateur est infecté. Appelez immédiatement le support Micro…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }

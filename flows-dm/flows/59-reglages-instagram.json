@@ -7,7 +7,7 @@
     "checkups",
     "check ups"
   ],
-  "active": "test",
+  "active": true,
   "media_ids": [
     "18642418942065017"
   ],
@@ -31,5 +31,6 @@
     "flow_id": 15180,
     "post": "2026-11-06 19:09",
     "caption": "5 réglages à changer sur ton Instagram : qui te voit, qui t'écrit, qui…"
-  }
+  },
+  "active_since": "2026-12-09T13:11:34Z"
 }
