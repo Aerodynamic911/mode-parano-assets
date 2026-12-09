@@ -65,7 +65,8 @@
         "{username} sent! Enjoy 🎧"
       ],
       "media_ids": [
-        "18134355781899672"
+        "18134355781899672",
+        "17927366385449213"
       ],
       "dm1_direct": "Hey! 👋 Thanks for the comment.\n\nNeon Nights is my synthwave night drive playlist: retrowave, nu disco and great new artists, refreshed every Sunday 🌃\n\nTap the button below, then hit Follow (the + icon) on Spotify so the new tracks land in your library every Sunday. A song I should add? Reply here, I read everything 💜",
       "fichier": "01-neon-nights.json"
@@ -106,6 +107,10 @@
         "{username} sent! Enjoy 🎧"
       ],
       "dm1_direct": "Hey! 👋 Thanks for the comment.\n\nSynthwave Christmas is my retro 80s Christmas playlist: retrowave and outrun Xmas songs for the whole season 🎄\n\nTap the button below, then hit Follow (the + icon) on Spotify to keep it in your library until Christmas. A song I should add? Reply here, I read everything 💜",
+      "media_ids": [
+        "18156455260559179",
+        "17993135775084785"
+      ],
       "fichier": "02-synthwave-christmas.json"
     },
     {
