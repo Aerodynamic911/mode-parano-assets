@@ -78,7 +78,7 @@ async function handle(body, env) {
 async function pollComments(env) {
   // Économe en appels Meta : 1 appel par minute pour les compteurs de commentaires des 50 derniers posts,
   // puis lecture des commentaires seulement des posts reliés dont le compteur a bougé.
-  // Posts reliés plus anciens (hors des 50) : relus toutes les 15 minutes.
+  // Posts reliés plus anciens (hors des 50) : relus toutes les 5 minutes.
   const cfg = await config(env);
   const live = new Set(cfg.flows.filter((f) => f.active).map((f) => f.id));
   const { results } = await env.DB.prepare("SELECT media_id, flow_id FROM routes").all();
@@ -88,7 +88,7 @@ async function pollComments(env) {
   const list = await graph(env, "GET", `${env.IG_USER_ID}/media`, { fields: "id,comments_count", limit: "50" });
   for (const m of list.data || []) counts[m.id] = m.comments_count || 0;
   const minute = new Date().getUTCMinutes();
-  const toRead = [...routed.keys()].filter((id) => id in counts ? counts[id] !== prev[id] : minute % 15 === 0);
+  const toRead = [...routed.keys()].filter((id) => id in counts ? counts[id] !== prev[id] : minute % 5 === 0);
   const since = Date.now() - 7 * 86400_000;
   const state = { at: now(), posts_relies: routed.size, lus: toRead.length, comments: 0, sans_auteur: 0 };
   for (const id of toRead) {
