@@ -62,6 +62,7 @@ export function checkConfig(cfg) {
     if (/\d+[,.]?\d*\s?(€|eur)/i.test((f.dm1 || "") + (f.dm2 || ""))) errs.push(`${where}: pas de prix dans les DM`);
     const posts = (f.jobs || []).length + (f.media_ids || []).length;
     if (!posts && f.active === true) errs.push(`${where}: ouvert à tous mais relié à aucun post (jobs ou media_ids)`);
+    if (f.active === true && !f.active_since) errs.push(`${where}: active_since (date d'ouverture) manquant`);
     if (f.active === true && /A_COMPLETER/.test(f.url || "")) errs.push(`${where}: lien à compléter avant d'ouvrir le flow`);
     if (/https?:\/\//.test(f.dm1 || "")) errs.push(`${where}: pas de lien dans dm1 (il passe par le bouton)`);
     for (const r of f.public_replies || []) if ([...r].length > 300) errs.push(`${where}: réponse publique trop longue`);

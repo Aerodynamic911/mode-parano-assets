@@ -117,7 +117,7 @@ async function pollComments(env) {
       state.comments++;
       const from = c.from || {};
       if (!from.id) { state.sans_auteur++; continue; }
-      await onComment({ id: c.id, text: c.text, from: { id: from.id, username: from.username || c.username }, media: { id } }, env);
+      await onComment({ id: c.id, text: c.text, ts: c.timestamp, from: { id: from.id, username: from.username || c.username }, media: { id } }, env);
     }
   }
   await env.DB.batch([
@@ -137,6 +137,8 @@ async function onComment(v, env) {
   if (!route) { await refreshRoutes(env, false); route = await getRoute(env, mediaId); }
   const flow = pickFlow(cfg.flows, route, v.text);
   if (!flow) return;
+  // Commentaire écrit avant l'ouverture du flow (déjà servi par Metricool) : rien.
+  if (flow.active_since && v.ts && Date.parse(v.ts) < Date.parse(flow.active_since)) return;
   const uh = await hash(from.id, env);
   if (!allowed(flow, from.username, cfg.test_users)) return log(env, { type: "skipped", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: "flow pas encore ouvert à tous" });
   await log(env, { type: "comment", flow_id: flow.id, media_id: mediaId, user_hash: uh });
