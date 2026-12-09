@@ -239,7 +239,7 @@ async function sendDm1(t, env) {
   const message = {
     attachment: { type: "template", payload: { template_type: "button", text: direct ? (flow.dm1_direct || flow.dm1) : flow.dm1,
       buttons: [direct
-        ? { type: "web_url", url: `${base}/r/${encodeURIComponent(flow.id)}`, title: flow.link_button || d.link_button || "Ouvrir le guide" }
+        ? { type: "web_url", url: `${base}/r/${encodeURIComponent(flow.id)}`, title: flow.direct_button || d.direct_button || flow.link_button || d.link_button || "Ouvrir le guide" }
         : { type: "postback", title: flow.button_title || d.button_title || "Recevoir le lien 🔗", payload: "FLOW:" + flow.id }] } },
   };
   try {
