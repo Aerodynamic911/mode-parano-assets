@@ -32,5 +32,9 @@
     "{username} you've got mail 📬",
     "Check your DMs, it's there ✨",
     "{username} sent! Enjoy 🎧"
+  ],
+  "dm1_direct": "Hey! 👋 Thanks for the comment.\n\nWinter Deep House is my chill house playlist for cold nights: stutter house, melodic house and new artists ❄️\n\nTap the button below, then hit Follow (the + icon) on Spotify so new tracks show up in your library. A song I should add? Reply here, I read everything 💜",
+  "media_ids": [
+    "17927366385449213"
   ]
 }

@@ -232,9 +232,15 @@ async function sendDm1(t, env) {
   if (!flow || !flow.active) return;
   const d = cfg.defaults || {};
   const commentId = t.comment_id, mediaId = t.media_id, uh = t.user_hash;
+  // direct_link : le lien part dès le 1er DM (bouton web_url), sans attendre le clic « Recevoir le lien »
+  // (secours quand Meta n'envoie pas les postbacks d'un compte).
+  const direct = flow.direct_link ?? d.direct_link;
+  const base = env.PUBLIC_BASE || ORIGIN;
   const message = {
-    attachment: { type: "template", payload: { template_type: "button", text: flow.dm1,
-      buttons: [{ type: "postback", title: flow.button_title || d.button_title || "Recevoir le lien 🔗", payload: "FLOW:" + flow.id }] } },
+    attachment: { type: "template", payload: { template_type: "button", text: direct ? (flow.dm1_direct || flow.dm1) : flow.dm1,
+      buttons: [direct
+        ? { type: "web_url", url: `${base}/r/${encodeURIComponent(flow.id)}`, title: flow.link_button || d.link_button || "Ouvrir le guide" }
+        : { type: "postback", title: flow.button_title || d.button_title || "Recevoir le lien 🔗", payload: "FLOW:" + flow.id }] } },
   };
   try {
     try {
@@ -242,11 +248,13 @@ async function sendDm1(t, env) {
       await graph(env, "POST", "me/messages", { recipient: { comment_id: commentId }, message });
     } catch (e) {
       // Secours : même texte avec une « réponse rapide » au lieu du bouton.
+      if (direct) throw e;
       const quick = { text: flow.dm1, quick_replies: [{ content_type: "text", title: message.attachment.payload.buttons[0].title, payload: "FLOW:" + flow.id }] };
       await graph(env, "POST", "me/messages", { recipient: { comment_id: commentId }, message: quick });
       await log(env, { type: "error", flow_id: flow.id, detail: "bouton refusé, réponse rapide envoyée : " + String(e).slice(0, 220) });
     }
     await log(env, { type: "dm_sent", flow_id: flow.id, media_id: mediaId, user_hash: uh });
+    if (direct) await log(env, { type: "link_sent", flow_id: flow.id, user_hash: uh });
   } catch (e) {
     await env.DB.prepare("DELETE FROM sent WHERE flow_id = ? AND user_hash = ?").bind(flow.id, uh).run();
     return log(env, { type: "dm_error", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: String(e).slice(0, 300) });
