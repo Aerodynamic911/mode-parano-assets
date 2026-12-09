@@ -1,0 +1,30 @@
+{
+  "id": "72a",
+  "title": "Réglages Amazon",
+  "keyword": "AMAZON",
+  "active": "test",
+  "media_ids": [
+    "17928715494444375"
+  ],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur ton compte Amazon :\n\n1️⃣ Clé d'accès (passkey).\n2️⃣ Vérification en deux étapes.\n3️⃣ Moyens de paiement.\n4️⃣ Historique.\n5️⃣ Confidentialité d'Alexa.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-amazon/?utm_source=dm72",
+  "public_replies": [
+    "{username} le guide est dans tes DM 💚",
+    "C'est parti, regarde tes messages ! 🔒",
+    "{username} envoyé en DM 📩",
+    "5 réglages Amazon, à faire ce soir. Tout est en DM ⏱️",
+    "Hop, dans ta boîte de réception 📲",
+    "{username} regarde tes messages privés 👀",
+    "Ton compte Amazon en sait beaucoup… Le guide est en DM 📦",
+    "C'est dans tes DM, à toi de jouer 💪",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 👀"
+  ],
+  "metricool": {
+    "flow_id": 30774,
+    "post": "2026-12-07 20:00 (programmé)",
+    "caption": "Ton compte Amazon sait ce que tu regardes, ce que tu achètes…"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "61",
+  "title": "Ton VPN garde-t-il tes traces ? (Proton VPN)",
+  "keyword": "VPN",
+  "active": "test",
+  "media_ids": [
+    "18130462943308759"
+  ],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire.\n\nAvant de choisir un VPN, regarde 3 choses :\n1️⃣ Sa politique de non-conservation des journaux.\n2️⃣ Son pays d'origine.\n3️⃣ S'il publie des audits indépendants.\n\nTon lien Proton VPN est prêt : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le lien vers Proton VPN. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
+  "link_button": "Voir Proton VPN",
+  "url": "https://go.getproton.me/aff_c?offer_id=26&aff_id=20541&source=dm61",
+  "public_replies": [
+    "{username} je t'envoie ça en message privé 📩",
+    "Je te l'envoie tout de suite en DM 🔐",
+    "{username} merci ! Regarde tes messages 💚",
+    "Journaux, pays, audits : les 3 critères sont en DM ✅",
+    "C'est parti en DM 📲",
+    "{username} envoyé en privé 🔒",
+    "Hop, dans ta boîte de réception 📩",
+    "Un VPN déplace ta confiance, autant bien la placer 😉 La suite en DM",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 👀"
+  ],
+  "metricool": {
+    "flow_id": 19502,
+    "post": "2026-11-05 19:06",
+    "caption": "Un VPN déplace la confiance : ton fournisseur d'accès ne voit plus ce…"
+  }
+}

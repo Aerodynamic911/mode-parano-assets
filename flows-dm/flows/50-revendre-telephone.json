@@ -6,7 +6,9 @@
     "reventes"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "18291158692288448"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta liste avant de revendre ou donner un appareil :\n\n1️⃣ Sauvegarde photos, contacts et messages, et vérifie la copie.\n2️⃣ Déconnecte ton compte Apple ou Google.\n3️⃣ Désactive la localisation de l'appareil (Localiser).\n4️⃣ Réinitialisation d'usine.\n5️⃣ Retire la carte SIM et la carte mémoire.\n6️⃣ Vérifie qu'il redémarre comme neuf, sans ton compte.\n\n💻 Ordinateur : sauvegarde, déconnexion des comptes, puis réinitialisation complète.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Ouvrir la checklist",

@@ -1,0 +1,28 @@
+{
+  "id": "75a",
+  "title": "Réglages WhatsApp",
+  "keyword": "WHATSAPP",
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages de sécurité sur WhatsApp :\n\n1️⃣ Vérification en deux étapes.\n2️⃣ Groupes.\n3️⃣ Photo et infos.\n4️⃣ Adresse IP pendant les appels.\n5️⃣ Verrouillage.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-whatsapp/?utm_source=dm75",
+  "public_replies": [
+    "{username} le guide est dans tes DM 💚",
+    "C'est parti, regarde tes messages ! 🔒",
+    "{username} envoyé en DM 📩",
+    "5 réglages WhatsApp, à faire ce soir. Tout est en DM ⏱️",
+    "Hop, dans ta boîte de réception 📲",
+    "{username} regarde tes messages privés 👀",
+    "Fini les groupes d'inconnus 👥 Le guide est en DM",
+    "C'est dans tes DM, à toi de jouer 💪",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 👀"
+  ],
+  "metricool": {
+    "flow_id": 30782,
+    "post": "2026-12-11 18:57 (programmé)",
+    "caption": "Sur WhatsApp, un inconnu qui a ton numéro peut t'ajouter dans un groupe…"
+  }
+}

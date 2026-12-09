@@ -1,0 +1,30 @@
+{
+  "id": "70",
+  "title": "Réglages iPhone",
+  "keyword": "IPHONE",
+  "active": "test",
+  "media_ids": [
+    "18121174418325764"
+  ],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à faire avant qu'on te vole ton iPhone :\n\n1️⃣ Mises à jour.\n2️⃣ Code de déverrouillage.\n3️⃣ Compte Apple.\n4️⃣ Localisation (Localiser).\n5️⃣ Contrôle de sécurité.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-iphone/?utm_source=dm70",
+  "public_replies": [
+    "{username} le guide est dans tes DM 💚",
+    "C'est parti, regarde tes messages ! 🔒",
+    "{username} envoyé en DM 📩",
+    "5 réglages iPhone, à faire ce soir. Tout est en DM ⏱️",
+    "Hop, dans ta boîte de réception 📲",
+    "{username} regarde tes messages privés 👀",
+    "Ton iPhone volé ne doit rien livrer. Le guide est en DM 📱",
+    "C'est dans tes DM, à toi de jouer 💪",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 👀"
+  ],
+  "metricool": {
+    "flow_id": 30772,
+    "post": "2026-12-06 20:00 (programmé)",
+    "caption": "Si on te vole ton iPhone ce soir, que peut-on faire avec ?…"
+  }
+}

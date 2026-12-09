@@ -1,0 +1,28 @@
+{
+  "id": "77",
+  "title": "Réglages Instagram",
+  "keyword": "INSTAGRAM",
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages de sécurité sur Instagram :\n\n1️⃣ Double authentification.\n2️⃣ Appareils connectés.\n3️⃣ Compte privé.\n4️⃣ Messages.\n5️⃣ Statut d'activité.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-instagram/?utm_source=dm77",
+  "public_replies": [
+    "{username} le guide est dans tes DM 💚",
+    "C'est parti, regarde tes messages ! 🔒",
+    "{username} envoyé en DM 📩",
+    "5 réglages Instagram, à faire ce soir. Tout est en DM ⏱️",
+    "Hop, dans ta boîte de réception 📲",
+    "{username} regarde tes messages privés 👀",
+    "Qui te voit, qui t'écrit : tu reprends la main 🔒 C'est en DM",
+    "C'est dans tes DM, à toi de jouer 💪",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 👀"
+  ],
+  "metricool": {
+    "flow_id": 30784,
+    "post": "2026-12-16 18:57 (programmé)",
+    "caption": "Qui te voit, qui t'écrit, qui est connecté à ton compte Instagram ?…"
+  }
+}

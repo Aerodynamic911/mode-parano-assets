@@ -6,7 +6,9 @@
     "googles"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "18130079663482053"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages Google à faire :\n\n1️⃣ Contrôle de sécurité (myaccount.google.com > Sécurité) : appareils, applis tierces, récupération.\n\n2️⃣ Validation en deux étapes, ou mieux, une clé d'accès (passkey).\n\n3️⃣ Suppression automatique de l'activité : 3, 18 ou 36 mois.\n\n4️⃣ Historique des positions : vérifie et supprime ce que tu ne veux pas garder.\n\n5️⃣ Pubs personnalisées : désactive-les.\n\n(Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Ouvrir le guide",

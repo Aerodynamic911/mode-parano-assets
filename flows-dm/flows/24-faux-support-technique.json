@@ -6,7 +6,9 @@
     "supports"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "17907418473498050"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 3 règles d'or, à partager à tes proches :\n\n1️⃣ Personne n'appelle pour un virus. Microsoft, Apple, ta banque, ton opérateur : jamais.\n\n2️⃣ Jamais de prise en main à distance (AnyDesk, TeamViewer…) pour un inconnu.\n\n3️⃣ Popup alarmante = on ferme le navigateur. L'ordi va bien, la popup EST l'arnaque.\n\n🚨 Si un proche s'est fait avoir : couper internet, faire opposition à la banque, changer les mots de passe depuis un autre appareil, porter plainte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Ouvrir le guide",

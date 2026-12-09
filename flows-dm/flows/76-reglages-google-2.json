@@ -1,0 +1,28 @@
+{
+  "id": "76",
+  "title": "Réglages Google",
+  "keyword": "GOOGLE",
+  "active": "test",
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages pour ton compte Google :\n\n1️⃣ Contrôle de sécurité.\n2️⃣ Validation en deux étapes.\n3️⃣ Suppression de l'activité.\n4️⃣ Position.\n5️⃣ Publicités.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+  "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-google/?utm_source=dm76",
+  "public_replies": [
+    "{username} le guide est dans tes DM 💚",
+    "C'est parti, regarde tes messages ! 🔒",
+    "{username} envoyé en DM 📩",
+    "5 réglages Google, à faire ce soir. Tout est en DM ⏱️",
+    "Hop, dans ta boîte de réception 📲",
+    "{username} regarde tes messages privés 👀",
+    "Mails, photos, position : tout passe par ce compte. Le guide est en DM 🔍",
+    "C'est dans tes DM, à toi de jouer 💪",
+    "{username} tout est en DM ✅",
+    "Reçu ! Va voir tes DM 👀"
+  ],
+  "metricool": {
+    "flow_id": 30783,
+    "post": "2026-12-14 18:57 (programmé)",
+    "caption": "Ton compte Google regroupe tes e-mails, tes photos, ta position…"
+  }
+}

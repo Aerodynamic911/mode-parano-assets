@@ -6,7 +6,9 @@
     "virements"
   ],
   "active": "test",
-  "media_ids": [],
+  "media_ids": [
+    "18125129188788842"
+  ],
   "dm1": "Salut ! 👋 Merci pour ton commentaire. Le réflexe qui bloque l'arnaque au faux conseiller :\n\n🚫 Ta banque ne te demande JAMAIS de lire un code reçu par SMS. Aucune exception.\n\n📞 « Ta banque » t'appelle ?\n1️⃣ Raccroche, même si on te parle d'urgence.\n2️⃣ Rappelle le numéro au dos de ta carte, jamais celui qu'on te donne.\n\n📲 On te demande d'installer AnyDesk ou TeamViewer ? Refuse, toujours.\n\n🚨 Code déjà donné ? Appelle tout de suite ta banque au numéro officiel pour faire opposition, puis porte plainte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
   "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
   "link_button": "Ouvrir le guide",
