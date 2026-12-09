@@ -236,6 +236,18 @@ async function sendDm1(t, env) {
   // (secours quand Meta n'envoie pas les postbacks d'un compte).
   const direct = flow.direct_link ?? d.direct_link;
   const base = env.PUBLIC_BASE || ORIGIN;
+  // direct_link "texte" (Julien, 09/12) : 1er DM = le texte puis le lien écrit en clair, rien à cliquer avant.
+  if (direct === "texte") {
+    const text = ((flow.dm1_direct || flow.dm1) + "\n\n" + flow.url).slice(0, 1000);
+    try {
+      await graph(env, "POST", "me/messages", { recipient: { comment_id: commentId }, message: { text } });
+    } catch (e) {
+      await env.DB.prepare("DELETE FROM sent WHERE flow_id = ? AND user_hash = ?").bind(flow.id, uh).run();
+      return log(env, { type: "dm_error", flow_id: flow.id, media_id: mediaId, user_hash: uh, detail: String(e).slice(0, 300) });
+    }
+    await log(env, { type: "dm_sent", flow_id: flow.id, media_id: mediaId, user_hash: uh });
+    return log(env, { type: "link_sent", flow_id: flow.id, user_hash: uh });
+  }
   const message = {
     attachment: { type: "template", payload: { template_type: "button", text: direct ? (flow.dm1_direct || flow.dm1) : flow.dm1,
       buttons: [direct

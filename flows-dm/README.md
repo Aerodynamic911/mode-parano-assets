@@ -1,7 +1,7 @@
 # Flows DM Instagram (Mode Parano)
 
 Outil maison qui remplace les flows Metricool : quelqu'un commente un mot-clé sous un post de @mode.parano,
-il reçoit un DM avec le bouton « Recevoir le lien 🔗 », puis un 2e DM avec le lien (guide, checklist…).
+il reçoit, 2 à 3 minutes après, un DM avec le texte et le lien écrit en clair (guide, checklist…), plus une réponse publique sous son commentaire.
 
 - **Worker Cloudflare** `mp-flows-dm` (`src/index.js`), déployé par `.github/workflows/flows-dm.yml` à chaque changement du code sur `main`.
 - **`flows.json`** : les flows. Lu en direct par le Worker (1 min de cache) : **pas besoin de redéployer** pour ajouter ou changer un flow.
@@ -18,7 +18,7 @@ il reçoit un DM avec le bouton « Recevoir le lien 🔗 », puis un 2e DM avec 
 
 ## Réglages communs MP + Solauw
 
-`communs.json` : **un seul réglage** pour les deux outils (demande de Julien, 09/12/2026) : délais au hasard comptés depuis le commentaire (réponse publique 20 s-2 min, DM 2-3 min) et `direct_link` (le lien part dans le 1er DM, sans autre échange). `build.mjs` le recopie dans les deux `flows.json` ; `delays` et `direct_link` sont refusés dans un `_reglages.json`.
+`communs.json` : **un seul réglage** pour les deux outils (demande de Julien, 09/12/2026) : délais au hasard comptés depuis le commentaire (réponse publique 20 s-2 min, DM 2-3 min) et `direct_link` = `"texte"` (le 1er DM contient le texte puis le lien écrit en clair, rien à cliquer avant). **Ne se modifie que depuis le projet Mode Parano** (consigne de Julien). `build.mjs` le recopie dans les deux `flows.json` ; `delays` et `direct_link` sont refusés dans un `_reglages.json`.
 
 ## Créer un nouveau flow (tâches du 2 du mois, ou à la main)
 
@@ -29,7 +29,7 @@ Depuis le 09/12/2026, **plus aucun flow dans Metricool** (décision de Julien). 
    - `id` (« NN », texte), `title` (titre du post, + « (Proton <produit>) » si affilié), `keyword` (MAJUSCULES, sans accent), `keywords` (variantes en minuscules : pluriel, accent, en deux mots).
    - `active` : `true` ; `active_since` : heure UTC de création (`AAAA-MM-JJTHH:MM:SSZ`), les commentaires plus anciens sont ignorés.
    - Lien au post : `jobs` = `["<job>_ig.json"]` si le post part par l'API Meta (`.github/meta/jobs/`) ; sinon `media_ids: []` et le flow se **relie tout seul** au premier post publié après `active_since` dont la légende contient « Commente MOT ».
-   - `dm1` (**640 caractères au plus**, sinon pas de vrai bouton) : « Salut ! 👋 Merci pour ton commentaire. » + l'essentiel en puces 1️⃣ 2️⃣ 3️⃣ (Proton : 3 questions courtes) + « Appuie sur « Recevoir le lien » juste en dessous 👇 ». Ni lien, ni prix, ni mention de partenariat ou d'affiliation.
+   - `dm1` (**640 caractères au plus**, sinon pas de vrai bouton) : « Salut ! 👋 Merci pour ton commentaire. » + l'essentiel en puces 1️⃣ 2️⃣ 3️⃣ (Proton : 3 questions courtes) + une dernière ligne qui annonce le lien, par ex. « Le guide complet est sur mon site 👇 » (le lien `url` est ajouté en clair dessous automatiquement). Ni lien, ni prix, ni mention de partenariat ou d'affiliation.
    - `dm2` (≤ 640) : « Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚 » (Proton : « Voilà le lien vers <produit>. Si tu as besoin d'aide, réponds ici, je lis tout 💚 »).
    - `link_button` (≤ 20) : « Ouvrir le guide », « Ouvrir la checklist » ou « Voir Proton <produit> ».
    - `url` : guide du même sujet `https://mode-parano.com/guides/<slug>/?utm_source=dmNN` (en ligne au plus tard le jour du post), à défaut la checklist `https://mode-parano.com/checklist/?utm_source=dmNN` ; Proton : `https://go.getproton.me/aff_c?offer_id=<Mail 7|VPN 26|Pass 38|Drive 43|Lumo 68>&aff_id=20541&source=dmNN`.

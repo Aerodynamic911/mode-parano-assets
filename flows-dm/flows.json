@@ -27,7 +27,7 @@
         15
       ]
     },
-    "direct_link": true
+    "direct_link": "texte"
   },
   "flows": [
     {
@@ -38,7 +38,7 @@
       "media_ids": [
         "18120764270604501"
       ],
-      "dm1": "Salut 👋 Ceci est un test de l'outil maison de Mode Parano. Appuie sur le bouton « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut 👋 Ceci est un test de l'outil maison de Mode Parano. Le lien est juste en dessous 👇",
       "dm2": "Voici la checklist gratuite : 5 réglages en 10 minutes pour protéger tes comptes 🔒",
       "link_button": "Ouvrir la checklist",
       "url": "https://mode-parano.com/checklist/?utm_source=dmtest",
@@ -55,7 +55,7 @@
       "media_ids": [
         "17869080483639759"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta checklist sécurité Instagram (10 min) :\n\n1️⃣ Un mot de passe unique, rien qu'à Insta (Bitwarden le crée et le retient).\n\n2️⃣ Double authentification par appli (2FAS), pas par SMS : Réglages > Sécurité.\n\n3️⃣ Activité de connexion : déconnecte tout appareil inconnu.\n\n4️⃣ Applis et sites web : retire ce que tu n'utilises plus.\n\n5️⃣ Email et téléphone de récupération à jour.\n\n⚠️ Meta ne t'enverra jamais un mail qui menace de supprimer ton compte avec un lien à cliquer.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta checklist sécurité Instagram (10 min) :\n\n1️⃣ Un mot de passe unique, rien qu'à Insta (Bitwarden le crée et le retient).\n\n2️⃣ Double authentification par appli (2FAS), pas par SMS : Réglages > Sécurité.\n\n3️⃣ Activité de connexion : déconnecte tout appareil inconnu.\n\n4️⃣ Applis et sites web : retire ce que tu n'utilises plus.\n\n5️⃣ Email et téléphone de récupération à jour.\n\n⚠️ Meta ne t'enverra jamais un mail qui menace de supprimer ton compte avec un lien à cliquer.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-instagram/?utm_source=dm23",
@@ -90,7 +90,7 @@
       "media_ids": [
         "17907418473498050"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 3 règles d'or, à partager à tes proches :\n\n1️⃣ Personne n'appelle pour un virus. Microsoft, Apple, ta banque, ton opérateur : jamais.\n\n2️⃣ Jamais de prise en main à distance (AnyDesk, TeamViewer…) pour un inconnu.\n\n3️⃣ Popup alarmante = on ferme le navigateur. L'ordi va bien, la popup EST l'arnaque.\n\n🚨 Si un proche s'est fait avoir : couper internet, faire opposition à la banque, changer les mots de passe depuis un autre appareil, porter plainte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 3 règles d'or, à partager à tes proches :\n\n1️⃣ Personne n'appelle pour un virus. Microsoft, Apple, ta banque, ton opérateur : jamais.\n\n2️⃣ Jamais de prise en main à distance (AnyDesk, TeamViewer…) pour un inconnu.\n\n3️⃣ Popup alarmante = on ferme le navigateur. L'ordi va bien, la popup EST l'arnaque.\n\n🚨 Si un proche s'est fait avoir : couper internet, faire opposition à la banque, changer les mots de passe depuis un autre appareil, porter plainte.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm24",
@@ -122,7 +122,7 @@
       "media_ids": [
         "18405139660089740"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le check-up de ta box en 10 minutes :\n\n1️⃣ Ouvre l'interface : 192.168.1.1 dans ton navigateur (ou l'adresse au dos de la box).\n\n2️⃣ Change le mot de passe admin, c'est le plus important.\n\n3️⃣ Chiffrement : WPA2 minimum, WPA3 si possible.\n\n4️⃣ Désactive le WPS, une faille connue.\n\n5️⃣ Active le réseau invité pour tes visiteurs.\n\n🔍 Bonus : regarde les appareils connectés. Un inconnu ? Change le mot de passe Wi-Fi.\n\nUne question sur ta box (Orange, Free, SFR, Bouygues) ? Réponds ici avec ton opérateur.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le check-up de ta box en 10 minutes :\n\n1️⃣ Ouvre l'interface : 192.168.1.1 dans ton navigateur (ou l'adresse au dos de la box).\n\n2️⃣ Change le mot de passe admin, c'est le plus important.\n\n3️⃣ Chiffrement : WPA2 minimum, WPA3 si possible.\n\n4️⃣ Désactive le WPS, une faille connue.\n\n5️⃣ Active le réseau invité pour tes visiteurs.\n\n🔍 Bonus : regarde les appareils connectés. Un inconnu ? Change le mot de passe Wi-Fi.\n\nUne question sur ta box (Orange, Free, SFR, Bouygues) ? Réponds ici avec ton opérateur.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-box/?utm_source=dm25",
@@ -157,7 +157,7 @@
       "media_ids": [
         "18432524674182683"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. La checklist maison connectée :\n\n🔊 Enceintes : bouton mute quand tu ne t'en sers pas, historique vocal effacé souvent.\n\n📺 TV : désactive « ACR », « données d'usage » et « pubs personnalisées ».\n\n📷 Caméras : change le mot de passe d'usine, active la double authentification, coupe l'accès à distance inutile.\n\n🤖 Aspirateur robot : refuse le partage de données et la carte dans le cloud.\n\n✅ Règle d'or : chaque objet a un mot de passe d'usine. Change-les TOUS.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. La checklist maison connectée :\n\n🔊 Enceintes : bouton mute quand tu ne t'en sers pas, historique vocal effacé souvent.\n\n📺 TV : désactive « ACR », « données d'usage » et « pubs personnalisées ».\n\n📷 Caméras : change le mot de passe d'usine, active la double authentification, coupe l'accès à distance inutile.\n\n🤖 Aspirateur robot : refuse le partage de données et la carte dans le cloud.\n\n✅ Règle d'or : chaque objet a un mot de passe d'usine. Change-les TOUS.\n\nLa checklist complète est sur mon site 👇",
       "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir la checklist",
       "url": "https://mode-parano.com/checklist/?utm_source=dm26",
@@ -189,7 +189,7 @@
       "media_ids": [
         "18244244593312909"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le pare-feu familial en 3 règles :\n\n1️⃣ Un mot de code secret, connu de ta famille seulement. Demande d'argent urgente au téléphone ? On demande le code. Un clone de voix ne le connaît pas.\n\n2️⃣ Raccroche et rappelle ton proche sur SON numéro habituel.\n\n3️⃣ Urgence + argent = alarme. C'est LA signature de l'arnaque.\n\n👵 Parles-en à tes parents et grands-parents AVANT qu'ils reçoivent ce genre d'appel. Transfère-leur ce message.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le pare-feu familial en 3 règles :\n\n1️⃣ Un mot de code secret, connu de ta famille seulement. Demande d'argent urgente au téléphone ? On demande le code. Un clone de voix ne le connaît pas.\n\n2️⃣ Raccroche et rappelle ton proche sur SON numéro habituel.\n\n3️⃣ Urgence + argent = alarme. C'est LA signature de l'arnaque.\n\n👵 Parles-en à tes parents et grands-parents AVANT qu'ils reçoivent ce genre d'appel. Transfère-leur ce message.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm27",
@@ -224,7 +224,7 @@
       "media_ids": [
         "18109091144177447"
       ],
-      "dm1": "Salut ! 👋 Voici le plan d'urgence, garde ce message.\n\nLes 60 premières minutes :\n1️⃣ Change le mot de passe DEPUIS UN AUTRE APPAREIL sain.\n2️⃣ Vérifie l'email et le téléphone de récupération, le pirate a pu les changer.\n3️⃣ « Déconnecter tous les appareils ».\n4️⃣ Change les mots de passe réutilisés, en commençant par ton email principal.\n5️⃣ Préviens tes contacts : le pirate peut les arnaquer en ton nom.\n\nAprès la crise : double authentification partout, un gestionnaire de mots de passe, et plainte en cas de vol d'argent (utile pour la banque).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Voici le plan d'urgence, garde ce message.\n\nLes 60 premières minutes :\n1️⃣ Change le mot de passe DEPUIS UN AUTRE APPAREIL sain.\n2️⃣ Vérifie l'email et le téléphone de récupération, le pirate a pu les changer.\n3️⃣ « Déconnecter tous les appareils ».\n4️⃣ Change les mots de passe réutilisés, en commençant par ton email principal.\n5️⃣ Préviens tes contacts : le pirate peut les arnaquer en ton nom.\n\nAprès la crise : double authentification partout, un gestionnaire de mots de passe, et plainte en cas de vol d'argent (utile pour la banque).\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/compte-pirate/?utm_source=dm28",
@@ -259,7 +259,7 @@
       "media_ids": [
         "18340265980283261"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Partager tes photos sans te dévoiler :\n\n1️⃣ Coupe la localisation de l'appareil photo.\niPhone : Réglages > Confidentialité > Service de localisation > Appareil photo > Jamais.\nAndroid : appli photo > Paramètres > Localisation.\n\n2️⃣ Instagram et Facebook effacent les données GPS. Le mail, le Drive et les « fichiers originaux » en messagerie, non.\n\n3️⃣ Regarde l'arrière-plan : courrier, écrans, fenêtres, reflets.\n\n4️⃣ Les photos de vacances ? Au retour.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Partager tes photos sans te dévoiler :\n\n1️⃣ Coupe la localisation de l'appareil photo.\niPhone : Réglages > Confidentialité > Service de localisation > Appareil photo > Jamais.\nAndroid : appli photo > Paramètres > Localisation.\n\n2️⃣ Instagram et Facebook effacent les données GPS. Le mail, le Drive et les « fichiers originaux » en messagerie, non.\n\n3️⃣ Regarde l'arrière-plan : courrier, écrans, fenêtres, reflets.\n\n4️⃣ Les photos de vacances ? Au retour.\n\nLa checklist complète est sur mon site 👇",
       "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir la checklist",
       "url": "https://mode-parano.com/checklist/?utm_source=dm29",
@@ -296,7 +296,7 @@
       "media_ids": [
         "17911885767494136"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. VPN gratuits : comment faire le tri.\n\n✅ Gratuit acceptable : le freemium transparent. Les abonnés payants financent la version gratuite, sans revente de données (c'est le cas de Proton VPN). Moins de serveurs, mais une vraie protection.\n\n❌ Gratuit dangereux : appli inconnue 100 % gratuite, bourrée de pubs, « illimité à vie ». Là, ce sont tes données qui paient.\n\n🔍 Le bon réflexe : un service audité, qui publie ses audits.\n\nTu hésites ? Réponds ici avec ton usage, je t'aide.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. VPN gratuits : comment faire le tri.\n\n✅ Gratuit acceptable : le freemium transparent. Les abonnés payants financent la version gratuite, sans revente de données (c'est le cas de Proton VPN). Moins de serveurs, mais une vraie protection.\n\n❌ Gratuit dangereux : appli inconnue 100 % gratuite, bourrée de pubs, « illimité à vie ». Là, ce sont tes données qui paient.\n\n🔍 Le bon réflexe : un service audité, qui publie ses audits.\n\nTu hésites ? Réponds ici avec ton usage, je t'aide.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/faut-il-un-vpn/?utm_source=dm30",
@@ -331,7 +331,7 @@
       "media_ids": [
         "17918375634243395"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le grand nettoyage trimestriel (1 heure) :\n\n1️⃣ Comptes morts : justdeleteme.xyz donne les liens de suppression. Fouille tes vieux mails « Bienvenue chez… ».\n2️⃣ Applis pas ouvertes depuis 3 mois : supprimées.\n3️⃣ Extensions du navigateur : garde les 5 ou 6 utiles.\n4️⃣ Historiques : suppression auto à 3 mois sur myactivity.google.com.\n5️⃣ Accès tiers (Google, Facebook, Instagram) : retire ce que tu n'utilises plus.\n\n📅 Mets un rappel tous les 3 mois.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le grand nettoyage trimestriel (1 heure) :\n\n1️⃣ Comptes morts : justdeleteme.xyz donne les liens de suppression. Fouille tes vieux mails « Bienvenue chez… ».\n2️⃣ Applis pas ouvertes depuis 3 mois : supprimées.\n3️⃣ Extensions du navigateur : garde les 5 ou 6 utiles.\n4️⃣ Historiques : suppression auto à 3 mois sur myactivity.google.com.\n5️⃣ Accès tiers (Google, Facebook, Instagram) : retire ce que tu n'utilises plus.\n\n📅 Mets un rappel tous les 3 mois.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-google/?utm_source=dm31",
@@ -366,7 +366,7 @@
       "media_ids": [
         "17952803325258839"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Avant de répondre à une offre d'emploi suspecte :\n\n1️⃣ Vérifie l'entreprise : site officiel, avis, SIRET sur un annuaire officiel.\n\n2️⃣ Exige un entretien en visio. Un refus systématique = on fuit.\n\n3️⃣ Ne paie jamais pour un emploi : matériel, formation, frais… même « remboursé plus tard ».\n\n4️⃣ Ni RIB ni pièce d'identité avant un vrai contrat signé.\n\n🚨 Signaux d'alarme : salaire trop beau, embauche en 48 h, entretien uniquement par chat.\n\nUn doute sur une offre ? Réponds ici, on vérifie ensemble.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Avant de répondre à une offre d'emploi suspecte :\n\n1️⃣ Vérifie l'entreprise : site officiel, avis, SIRET sur un annuaire officiel.\n\n2️⃣ Exige un entretien en visio. Un refus systématique = on fuit.\n\n3️⃣ Ne paie jamais pour un emploi : matériel, formation, frais… même « remboursé plus tard ».\n\n4️⃣ Ni RIB ni pièce d'identité avant un vrai contrat signé.\n\n🚨 Signaux d'alarme : salaire trop beau, embauche en 48 h, entretien uniquement par chat.\n\nUn doute sur une offre ? Réponds ici, on vérifie ensemble.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm32",
@@ -401,7 +401,7 @@
       "media_ids": [
         "18116709812519827"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Si toi ou un proche êtes victime de sextorsion :\n\n1️⃣ Ne paie JAMAIS : ça ne s'arrête pas après, ça recommence.\n\n2️⃣ Garde les preuves (captures de toute la conversation), puis bloque.\n\n3️⃣ Signale sur signal.gouv.fr et porte plainte. C'est un délit : tu es la victime.\n\n4️⃣ Tu connais quelqu'un dans ce cas ? Le silence est ce que l'arnaqueur espère. Un soutien sans jugement change tout.\n\nTu peux me répondre ici en toute discrétion si tu as besoin d'aide.\n\nLa suite est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Si toi ou un proche êtes victime de sextorsion :\n\n1️⃣ Ne paie JAMAIS : ça ne s'arrête pas après, ça recommence.\n\n2️⃣ Garde les preuves (captures de toute la conversation), puis bloque.\n\n3️⃣ Signale sur signal.gouv.fr et porte plainte. C'est un délit : tu es la victime.\n\n4️⃣ Tu connais quelqu'un dans ce cas ? Le silence est ce que l'arnaqueur espère. Un soutien sans jugement change tout.\n\nTu peux me répondre ici en toute discrétion si tu as besoin d'aide.\n\nLa suite est sur mon site 👇",
       "dm2": "Voilà ma page sur les arnaques courantes et les bons réflexes. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Voir les arnaques",
       "url": "https://mode-parano.com/arnaques/?utm_source=dm33",
@@ -436,7 +436,7 @@
       "media_ids": [
         "18110598932611821"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Avant de sortir la carte sur un site inconnu :\n\n1️⃣ L'âge du site : tape son nom sur whois.com. Moins de 6 mois = prudence maximale.\n\n2️⃣ Les vrais avis : Google, Trustpilot. Jamais seulement ceux affichés sur le site.\n\n3️⃣ Le nom de domaine : marque-outlet-france.shop, .top, .xyz… les vraies marques n'en utilisent pas.\n\n4️⃣ Paie par carte, jamais par virement : la carte offre un recours, le virement aucun.\n\n🚨 Prix trop bas + urgence = presque toujours une arnaque.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Avant de sortir la carte sur un site inconnu :\n\n1️⃣ L'âge du site : tape son nom sur whois.com. Moins de 6 mois = prudence maximale.\n\n2️⃣ Les vrais avis : Google, Trustpilot. Jamais seulement ceux affichés sur le site.\n\n3️⃣ Le nom de domaine : marque-outlet-france.shop, .top, .xyz… les vraies marques n'en utilisent pas.\n\n4️⃣ Paie par carte, jamais par virement : la carte offre un recours, le virement aucun.\n\n🚨 Prix trop bas + urgence = presque toujours une arnaque.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm34",
@@ -471,7 +471,7 @@
       "media_ids": [
         "18107779457228215"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Se protéger et réagir face aux deepfakes :\n\n1️⃣ Limite les photos très exploitables en public : visage de face, haute résolution. Pas besoin de tout supprimer, juste de choisir ce qui reste public.\n\n2️⃣ De temps en temps, fais une recherche d'image inversée sur ton visage pour repérer un usage frauduleux.\n\n3️⃣ Victime ? Garde des preuves (captures, liens, dates), signale sur la plateforme et sur signal.gouv.fr. Le droit à l'image s'applique aussi aux deepfakes.\n\nLa suite est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Se protéger et réagir face aux deepfakes :\n\n1️⃣ Limite les photos très exploitables en public : visage de face, haute résolution. Pas besoin de tout supprimer, juste de choisir ce qui reste public.\n\n2️⃣ De temps en temps, fais une recherche d'image inversée sur ton visage pour repérer un usage frauduleux.\n\n3️⃣ Victime ? Garde des preuves (captures, liens, dates), signale sur la plateforme et sur signal.gouv.fr. Le droit à l'image s'applique aussi aux deepfakes.\n\nLa suite est sur mon site 👇",
       "dm2": "Voilà ma page sur les arnaques courantes et les bons réflexes. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Voir les arnaques",
       "url": "https://mode-parano.com/arnaques/?utm_source=dm35",
@@ -506,7 +506,7 @@
       "media_ids": [
         "18125129188788842"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le réflexe qui bloque l'arnaque au faux conseiller :\n\n🚫 Ta banque ne te demande JAMAIS de lire un code reçu par SMS. Aucune exception.\n\n📞 « Ta banque » t'appelle ?\n1️⃣ Raccroche, même si on te parle d'urgence.\n2️⃣ Rappelle le numéro au dos de ta carte, jamais celui qu'on te donne.\n\n📲 On te demande d'installer AnyDesk ou TeamViewer ? Refuse, toujours.\n\n🚨 Code déjà donné ? Appelle tout de suite ta banque au numéro officiel pour faire opposition, puis porte plainte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le réflexe qui bloque l'arnaque au faux conseiller :\n\n🚫 Ta banque ne te demande JAMAIS de lire un code reçu par SMS. Aucune exception.\n\n📞 « Ta banque » t'appelle ?\n1️⃣ Raccroche, même si on te parle d'urgence.\n2️⃣ Rappelle le numéro au dos de ta carte, jamais celui qu'on te donne.\n\n📲 On te demande d'installer AnyDesk ou TeamViewer ? Refuse, toujours.\n\n🚨 Code déjà donné ? Appelle tout de suite ta banque au numéro officiel pour faire opposition, puis porte plainte.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm36",
@@ -541,7 +541,7 @@
       "media_ids": [
         "18017060510762972"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Compartimenter sa vie numérique :\n\n1️⃣ 2 ou 3 adresses email distinctes :\n🏦 « Sérieuse » : banque, impôts, santé. Jamais pour s'inscrire ailleurs.\n📱 « Quotidienne » : réseaux, streaming, applis.\n🗑️ « Jetable » : essais gratuits, forums.\n\n2️⃣ Des alias (SimpleLogin, par exemple) : une adresse par inscription risquée. Un spam ? Tu sais qui a revendu ton adresse.\n\n3️⃣ Migre petit à petit : l'adresse « sérieuse » d'abord, avec banque, impôts et santé.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Compartimenter sa vie numérique :\n\n1️⃣ 2 ou 3 adresses email distinctes :\n🏦 « Sérieuse » : banque, impôts, santé. Jamais pour s'inscrire ailleurs.\n📱 « Quotidienne » : réseaux, streaming, applis.\n🗑️ « Jetable » : essais gratuits, forums.\n\n2️⃣ Des alias (SimpleLogin, par exemple) : une adresse par inscription risquée. Un spam ? Tu sais qui a revendu ton adresse.\n\n3️⃣ Migre petit à petit : l'adresse « sérieuse » d'abord, avec banque, impôts et santé.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas.\n\nPour ton adresse « sérieuse », je te conseille Proton Mail, gratuit pour commencer : https://mode-parano.com/mail/dm37\n\nUne question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/alias-email-masquer-adresse/?utm_source=dm37",
@@ -580,7 +580,7 @@
       "media_ids": [
         "18088135343695503"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. La règle 3-2-1 des pros :\n\n3️⃣ copies de tes fichiers : l'original + 2 sauvegardes.\n\n2️⃣ supports différents : un disque dur externe + un cloud (Proton Drive a une offre gratuite, par exemple).\n\n1️⃣ copie déconnectée : le disque externe se débranche après chaque sauvegarde, sinon il se fait chiffrer aussi.\n\n📅 Une sauvegarde par mois, avec un rappel.\n\n🚨 Déjà touché ? Ne paie pas, coupe internet, et cherche un outil de déchiffrement gratuit sur No More Ransom.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. La règle 3-2-1 des pros :\n\n3️⃣ copies de tes fichiers : l'original + 2 sauvegardes.\n\n2️⃣ supports différents : un disque dur externe + un cloud (Proton Drive a une offre gratuite, par exemple).\n\n1️⃣ copie déconnectée : le disque externe se débranche après chaque sauvegarde, sinon il se fait chiffrer aussi.\n\n📅 Une sauvegarde par mois, avec un rappel.\n\n🚨 Déjà touché ? Ne paie pas, coupe internet, et cherche un outil de déchiffrement gratuit sur No More Ransom.\n\nLa checklist complète est sur mon site 👇",
       "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir la checklist",
       "url": "https://mode-parano.com/checklist/?utm_source=dm38",
@@ -615,7 +615,7 @@
       "media_ids": [
         "18593627875068035"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Dater sans tout exposer :\n\n1️⃣ Limite la précision de ta distance dans les réglages de vie privée de l'appli.\n\n2️⃣ Recherche d'image inversée (Google Lens) sur sa photo de profil avant de t'investir.\n\n3️⃣ Nom complet, employeur, adresse : pas dans les 10 premiers messages.\n\n4️⃣ Argent demandé = fin de la conversation. Même « juste cette fois ».\n\n5️⃣ Premier rendez-vous : lieu public, quelqu'un prévenu, ton propre transport.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Dater sans tout exposer :\n\n1️⃣ Limite la précision de ta distance dans les réglages de vie privée de l'appli.\n\n2️⃣ Recherche d'image inversée (Google Lens) sur sa photo de profil avant de t'investir.\n\n3️⃣ Nom complet, employeur, adresse : pas dans les 10 premiers messages.\n\n4️⃣ Argent demandé = fin de la conversation. Même « juste cette fois ».\n\n5️⃣ Premier rendez-vous : lieu public, quelqu'un prévenu, ton propre transport.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm39",
@@ -650,7 +650,7 @@
       "media_ids": [
         "17897330250419388"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les réglages qui comptent vraiment :\n\n1️⃣ Contrôle parental intégré, gratuit, 10 min.\nAndroid : Family Link. iPhone : Réglages > Temps d'écran.\n\n2️⃣ Comptes réseaux sociaux en privé dès la création, abonnés validés un par un.\n\n3️⃣ Une règle répétée souvent : « un inconnu en ligne reste un inconnu, même sympa, même dans un jeu ».\n\n4️⃣ Explique ce que tu règles et pourquoi : un enfant qui comprend se protège mieux.\n\n📞 Harcèlement ou contact suspect : le 3018, gratuit.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les réglages qui comptent vraiment :\n\n1️⃣ Contrôle parental intégré, gratuit, 10 min.\nAndroid : Family Link. iPhone : Réglages > Temps d'écran.\n\n2️⃣ Comptes réseaux sociaux en privé dès la création, abonnés validés un par un.\n\n3️⃣ Une règle répétée souvent : « un inconnu en ligne reste un inconnu, même sympa, même dans un jeu ».\n\n4️⃣ Explique ce que tu règles et pourquoi : un enfant qui comprend se protège mieux.\n\n📞 Harcèlement ou contact suspect : le 3018, gratuit.\n\nLa checklist complète est sur mon site 👇",
       "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir la checklist",
       "url": "https://mode-parano.com/checklist/?utm_source=dm40",
@@ -685,7 +685,7 @@
       "media_ids": [
         "18138330175736003"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Si tu ne retiens que 3 choses :\n\n1️⃣ Un gestionnaire de mots de passe + la double authentification (Bitwarden et 2FAS sont gratuits). Ça bloque la grande majorité des attaques.\n\n2️⃣ Un VPN de confiance, audité, sans revente de données. Indispensable sur le Wi-Fi public.\n\n3️⃣ Le réflexe de la pause : 5 minutes avant toute action demandée en urgence. L'urgence est leur arme n°1.\n\nMerci de suivre le compte 💚 Une question sur un post ? Réponds ici.\n\nTous mes guides sont sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Si tu ne retiens que 3 choses :\n\n1️⃣ Un gestionnaire de mots de passe + la double authentification (Bitwarden et 2FAS sont gratuits). Ça bloque la grande majorité des attaques.\n\n2️⃣ Un VPN de confiance, audité, sans revente de données. Indispensable sur le Wi-Fi public.\n\n3️⃣ Le réflexe de la pause : 5 minutes avant toute action demandée en urgence. L'urgence est leur arme n°1.\n\nMerci de suivre le compte 💚 Une question sur un post ? Réponds ici.\n\nTous mes guides sont sur mon site 👇",
       "dm2": "Voilà tous mes guides, gratuits et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Voir tous les guides",
       "url": "https://mode-parano.com/guides/?utm_source=dm41",
@@ -722,7 +722,7 @@
       "media_ids": [
         "17910954894551967"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Pour faire effacer tes données chez les courtiers :\n\n1️⃣ Cherche ton nom, ton email et ton numéro sur les sites de courtiers.\n\n2️⃣ Envoie une demande d'effacement (RGPD, article 17) à chaque entreprise trouvée.\n\n3️⃣ Garde une trace et relance après un mois sans réponse.\n\n4️⃣ Recommence régulièrement : les données réapparaissent.\n\nTu peux tout faire toi-même, gratuitement, mais c'est long. Des services comme Incogni le font à ta place (plus efficaces aux États-Unis qu'en Europe, résultats en quelques semaines).\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Pour faire effacer tes données chez les courtiers :\n\n1️⃣ Cherche ton nom, ton email et ton numéro sur les sites de courtiers.\n\n2️⃣ Envoie une demande d'effacement (RGPD, article 17) à chaque entreprise trouvée.\n\n3️⃣ Garde une trace et relance après un mois sans réponse.\n\n4️⃣ Recommence régulièrement : les données réapparaissent.\n\nTu peux tout faire toi-même, gratuitement, mais c'est long. Des services comme Incogni le font à ta place (plus efficaces aux États-Unis qu'en Europe, résultats en quelques semaines).\n\nLe lien est juste en dessous 👇",
       "dm2": "Voilà le lien. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
       "link_button": "Voir Incogni",
       "url": "https://deal.incogni.io/aff_c?offer_id=2&aff_id=2996&source=dm43",
@@ -757,7 +757,7 @@
       "media_ids": [
         "18147013621579456"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Passer aux passkeys (clés d'accès) :\n\n1️⃣ Commence par ton compte Google ou Apple : sécurité, puis « Clés d'accès ».\n\n2️⃣ Valide avec ton empreinte, ton visage ou le code du téléphone.\n\n3️⃣ Garde la double authentification et tes codes de récupération en secours.\n\n4️⃣ Ton gestionnaire de mots de passe gère les passkeys ? Enregistre-les dedans.\n\n5️⃣ Puis tes autres comptes, un par un.\n\n🚫 Ne tape jamais ton mot de passe sur un lien reçu par message.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Passer aux passkeys (clés d'accès) :\n\n1️⃣ Commence par ton compte Google ou Apple : sécurité, puis « Clés d'accès ».\n\n2️⃣ Valide avec ton empreinte, ton visage ou le code du téléphone.\n\n3️⃣ Garde la double authentification et tes codes de récupération en secours.\n\n4️⃣ Ton gestionnaire de mots de passe gère les passkeys ? Enregistre-les dedans.\n\n5️⃣ Puis tes autres comptes, un par un.\n\n🚫 Ne tape jamais ton mot de passe sur un lien reçu par message.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/gestionnaire-mots-de-passe/?utm_source=dm44",
@@ -792,7 +792,7 @@
       "media_ids": [
         "18039924311656390"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta routine mises à jour en 5 minutes :\n\n1️⃣ Mises à jour automatiques sur ton téléphone et ton ordinateur.\n\n2️⃣ Navigateur et extensions à jour.\n\n3️⃣ Box et objets connectés : vérifie dans l'appli du fabricant.\n\n4️⃣ Redémarre quand l'appareil te le demande.\n\n5️⃣ Un appareil qui ne reçoit plus de correctifs ? Remplace-le ou isole-le de ton réseau.\n\n📅 À refaire une fois par mois.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta routine mises à jour en 5 minutes :\n\n1️⃣ Mises à jour automatiques sur ton téléphone et ton ordinateur.\n\n2️⃣ Navigateur et extensions à jour.\n\n3️⃣ Box et objets connectés : vérifie dans l'appli du fabricant.\n\n4️⃣ Redémarre quand l'appareil te le demande.\n\n5️⃣ Un appareil qui ne reçoit plus de correctifs ? Remplace-le ou isole-le de ton réseau.\n\n📅 À refaire une fois par mois.\n\nLa checklist complète est sur mon site 👇",
       "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir la checklist",
       "url": "https://mode-parano.com/checklist/?utm_source=dm46",
@@ -827,7 +827,7 @@
       "media_ids": [
         "18155357464539690"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta checklist avant de partir :\n\n1️⃣ Téléphone et applis à jour.\n2️⃣ Photos et documents sauvegardés.\n3️⃣ Localisation de l'appareil et verrouillage à distance activés.\n4️⃣ Double authentification sur tes comptes importants.\n5️⃣ Batterie externe et chargeur.\n6️⃣ Un VPN prêt pour les réseaux publics.\n\n✈️ Sur place : demande le nom exact du Wi-Fi, évite les connexions sensibles sur un réseau ouvert, et publie tes photos au retour.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta checklist avant de partir :\n\n1️⃣ Téléphone et applis à jour.\n2️⃣ Photos et documents sauvegardés.\n3️⃣ Localisation de l'appareil et verrouillage à distance activés.\n4️⃣ Double authentification sur tes comptes importants.\n5️⃣ Batterie externe et chargeur.\n6️⃣ Un VPN prêt pour les réseaux publics.\n\n✈️ Sur place : demande le nom exact du Wi-Fi, évite les connexions sensibles sur un réseau ouvert, et publie tes photos au retour.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/faut-il-un-vpn/?utm_source=dm47",
@@ -862,7 +862,7 @@
       "media_ids": [
         "17963797899080598"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le ménage dans tes comptes :\n\n1️⃣ Cherche dans ta boîte mail : « bienvenue », « confirmez votre inscription ».\n\n2️⃣ Liste ceux que tu n'utilises plus (ton gestionnaire de mots de passe aide).\n\n3️⃣ Supprime-les, ou demande l'effacement de tes données (RGPD).\n\n4️⃣ Mot de passe réutilisé sur un compte gardé ? Change-le.\n\n5️⃣ Vérifie sur haveibeenpwned.com si ton email a fuité.\n\n👉 Commence par les comptes liés à un paiement, une adresse ou des photos.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le ménage dans tes comptes :\n\n1️⃣ Cherche dans ta boîte mail : « bienvenue », « confirmez votre inscription ».\n\n2️⃣ Liste ceux que tu n'utilises plus (ton gestionnaire de mots de passe aide).\n\n3️⃣ Supprime-les, ou demande l'effacement de tes données (RGPD).\n\n4️⃣ Mot de passe réutilisé sur un compte gardé ? Change-le.\n\n5️⃣ Vérifie sur haveibeenpwned.com si ton email a fuité.\n\n👉 Commence par les comptes liés à un paiement, une adresse ou des photos.\n\nLa checklist complète est sur mon site 👇",
       "dm2": "Voilà ma checklist gratuite, pas à pas.\n\nPour tes prochaines inscriptions, une adresse à part évite que tout fuite au même endroit. J'utilise Proton Mail, gratuit pour commencer : https://mode-parano.com/mail/dm48\n\nUne question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir la checklist",
       "url": "https://mode-parano.com/checklist/?utm_source=dm48",
@@ -894,7 +894,7 @@
       "media_ids": [
         "18063334877801797"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Si on t'appelle ou t'écrit pour ton CPF :\n\n1️⃣ Ne donne ni code reçu par SMS ni identifiants.\n\n2️⃣ Raccroche et ne rappelle pas le numéro affiché.\n\n3️⃣ Connecte-toi toi-même sur moncompteformation.gouv.fr, tapé dans ton navigateur.\n\n4️⃣ Signale sur cybermalveillance.gouv.fr, et les SMS au 33700.\n\n5️⃣ Préviens tes proches.\n\n🚨 Déjà donné des infos ? Change tes mots de passe, préviens l'organisme officiel et surveille ton compte.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Si on t'appelle ou t'écrit pour ton CPF :\n\n1️⃣ Ne donne ni code reçu par SMS ni identifiants.\n\n2️⃣ Raccroche et ne rappelle pas le numéro affiché.\n\n3️⃣ Connecte-toi toi-même sur moncompteformation.gouv.fr, tapé dans ton navigateur.\n\n4️⃣ Signale sur cybermalveillance.gouv.fr, et les SMS au 33700.\n\n5️⃣ Préviens tes proches.\n\n🚨 Déjà donné des infos ? Change tes mots de passe, préviens l'organisme officiel et surveille ton compte.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm49",
@@ -929,7 +929,7 @@
       "media_ids": [
         "18291158692288448"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta liste avant de revendre ou donner un appareil :\n\n1️⃣ Sauvegarde photos, contacts et messages, et vérifie la copie.\n2️⃣ Déconnecte ton compte Apple ou Google.\n3️⃣ Désactive la localisation de l'appareil (Localiser).\n4️⃣ Réinitialisation d'usine.\n5️⃣ Retire la carte SIM et la carte mémoire.\n6️⃣ Vérifie qu'il redémarre comme neuf, sans ton compte.\n\n💻 Ordinateur : sauvegarde, déconnexion des comptes, puis réinitialisation complète.\n\nLa checklist complète est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Ta liste avant de revendre ou donner un appareil :\n\n1️⃣ Sauvegarde photos, contacts et messages, et vérifie la copie.\n2️⃣ Déconnecte ton compte Apple ou Google.\n3️⃣ Désactive la localisation de l'appareil (Localiser).\n4️⃣ Réinitialisation d'usine.\n5️⃣ Retire la carte SIM et la carte mémoire.\n6️⃣ Vérifie qu'il redémarre comme neuf, sans ton compte.\n\n💻 Ordinateur : sauvegarde, déconnexion des comptes, puis réinitialisation complète.\n\nLa checklist complète est sur mon site 👇",
       "dm2": "Voilà ma checklist gratuite, pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir la checklist",
       "url": "https://mode-parano.com/checklist/?utm_source=dm50",
@@ -964,7 +964,7 @@
       "media_ids": [
         "18379417741301319"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les arnaques de fin d'année et les bons réflexes :\n\n🎁 Cartes cadeaux : ne donne jamais les codes à quelqu'un qui te les demande par message.\n\n📦 Faux colis : vérifie sur le site officiel du transporteur, jamais via le lien du SMS.\n\n📞 Proche en détresse : rappelle-le sur son numéro habituel.\n\n🏆 Gain surprise : tu n'as rien demandé ni joué ? C'est une arnaque.\n\n💳 Paie avec un moyen sécurisé.\n\nSignale les SMS au 33700 et les arnaques sur cybermalveillance.gouv.fr.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les arnaques de fin d'année et les bons réflexes :\n\n🎁 Cartes cadeaux : ne donne jamais les codes à quelqu'un qui te les demande par message.\n\n📦 Faux colis : vérifie sur le site officiel du transporteur, jamais via le lien du SMS.\n\n📞 Proche en détresse : rappelle-le sur son numéro habituel.\n\n🏆 Gain surprise : tu n'as rien demandé ni joué ? C'est une arnaque.\n\n💳 Paie avec un moyen sécurisé.\n\nSignale les SMS au 33700 et les arnaques sur cybermalveillance.gouv.fr.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm52",
@@ -999,7 +999,7 @@
       "media_ids": [
         "18124920898977487"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt. Appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt 👇",
       "dm2": "Choisir un VPN en 4 critères :\n\n1️⃣ Politique sans journaux vérifiée par un audit indépendant.\n2️⃣ Entreprise identifiable, juridiction claire.\n3️⃣ Kill switch : si le VPN tombe, ta connexion se coupe.\n4️⃣ Modèle économique clair, méfiance face au « 100 % gratuit ».\n\nSurfshark coche ces cases sur le papier (audit annoncé en 2023, société aux Pays-Bas, kill switch, satisfait ou remboursé 30 jours). Le rapport complet n'est pas public : vérifie les conditions du moment.\n\nUne question ? Réponds ici, je lis tout 💚",
       "link_button": "Voir l'offre",
       "url": "https://get.surfshark.net/aff_c?offer_id=2065&aff_id=50400&source=dm54",
@@ -1034,7 +1034,7 @@
       "media_ids": [
         "18115785254114400"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt. Appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt 👇",
       "dm2": "Faux SMS (colis, amende, banque) :\n\n1️⃣ Ne clique pas sur le lien.\n2️⃣ Va sur le site ou l'appli officielle en tapant toi-même l'adresse.\n3️⃣ Signale le SMS en le transférant au 33700.\n4️⃣ Active « Filtrer les expéditeurs inconnus » (iPhone) ou l'antispam de Messages (Android).\n\nEn plus : l'option Antiscam de Surfshark analyse les SMS reçus. Aucun filtre n'attrape tout et les conditions (formule, pays, téléphone) varient : vérifie avant de t'abonner.\n\nUne question ? Réponds ici 💚",
       "link_button": "Voir l'offre",
       "url": "https://get.surfshark.net/aff_c?offer_id=2069&aff_id=50400&source=dm55",
@@ -1070,7 +1070,7 @@
       "media_ids": [
         "17918428545259925"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages WhatsApp à faire ce soir :\n\n1️⃣ Vérification en deux étapes : Paramètres > Compte.\n\n2️⃣ Groupes : Confidentialité > Groupes > « Mes contacts ».\n\n3️⃣ Photo, infos, dernière connexion : « Mes contacts ».\n\n4️⃣ Confidentialité > Avancé : « Protéger l'adresse IP pendant les appels ».\n\n5️⃣ Verrouillage de l'appli par empreinte ou Face ID.\n\n🚫 Ne donne jamais le code reçu par SMS, même à un proche. (Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages WhatsApp à faire ce soir :\n\n1️⃣ Vérification en deux étapes : Paramètres > Compte.\n\n2️⃣ Groupes : Confidentialité > Groupes > « Mes contacts ».\n\n3️⃣ Photo, infos, dernière connexion : « Mes contacts ».\n\n4️⃣ Confidentialité > Avancé : « Protéger l'adresse IP pendant les appels ».\n\n5️⃣ Verrouillage de l'appli par empreinte ou Face ID.\n\n🚫 Ne donne jamais le code reçu par SMS, même à un proche. (Les menus varient selon ta version.)\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-whatsapp/?utm_source=dm57",
@@ -1105,7 +1105,7 @@
       "media_ids": [
         "18130079663482053"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages Google à faire :\n\n1️⃣ Contrôle de sécurité (myaccount.google.com > Sécurité) : appareils, applis tierces, récupération.\n\n2️⃣ Validation en deux étapes, ou mieux, une clé d'accès (passkey).\n\n3️⃣ Suppression automatique de l'activité : 3, 18 ou 36 mois.\n\n4️⃣ Historique des positions : vérifie et supprime ce que tu ne veux pas garder.\n\n5️⃣ Pubs personnalisées : désactive-les.\n\n(Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages Google à faire :\n\n1️⃣ Contrôle de sécurité (myaccount.google.com > Sécurité) : appareils, applis tierces, récupération.\n\n2️⃣ Validation en deux étapes, ou mieux, une clé d'accès (passkey).\n\n3️⃣ Suppression automatique de l'activité : 3, 18 ou 36 mois.\n\n4️⃣ Historique des positions : vérifie et supprime ce que tu ne veux pas garder.\n\n5️⃣ Pubs personnalisées : désactive-les.\n\n(Les menus varient selon ta version.)\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-google/?utm_source=dm58",
@@ -1142,7 +1142,7 @@
       "media_ids": [
         "18642418942065017"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages Instagram à faire :\n\n1️⃣ Double authentification : Centre de comptes > Mot de passe et sécurité. Une appli plutôt que le SMS.\n\n2️⃣ Où tu es connecté·e : déconnecte les appareils inconnus.\n\n3️⃣ Compte perso ? Passe-le en privé.\n\n4️⃣ Messages et réponses aux stories : filtre les inconnus.\n\n5️⃣ Statut d'activité : désactive-le.\n\n(Les menus varient selon ta version.)\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réglages Instagram à faire :\n\n1️⃣ Double authentification : Centre de comptes > Mot de passe et sécurité. Une appli plutôt que le SMS.\n\n2️⃣ Où tu es connecté·e : déconnecte les appareils inconnus.\n\n3️⃣ Compte perso ? Passe-le en privé.\n\n4️⃣ Messages et réponses aux stories : filtre les inconnus.\n\n5️⃣ Statut d'activité : désactive-le.\n\n(Les menus varient selon ta version.)\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-instagram/?utm_source=dm59",
@@ -1174,7 +1174,7 @@
       "media_ids": [
         "17985769944084618"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt. Appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire, ton guide est prêt 👇",
       "dm2": "Voilà, comme promis ! 🔐\n\nNordPass range tes mots de passe dans un coffre chiffré : tu n'en retiens qu'un seul. Il existe une version gratuite (un appareil à la fois) et une payante pour tous tes appareils.\n\nÀ savoir avant de t'abonner :\n• les meilleurs prix demandent souvent un engagement de 2 ans ;\n• son audit indépendant date de 2020 ;\n• Bitwarden et KeePass existent en gratuit.\n\nVérifie le prix du moment sur la page. Et active la double authentification sur tes comptes importants 🙂",
       "link_button": "Voir l'offre",
       "url": "https://go.nordpass.io/aff_c?offer_id=754&aff_id=34741&url_id=23176&source=dm60",
@@ -1206,7 +1206,7 @@
       "media_ids": [
         "18130462943308759"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire.\n\nAvant de choisir un VPN, regarde 3 choses :\n1️⃣ Sa politique de non-conservation des journaux.\n2️⃣ Son pays d'origine.\n3️⃣ S'il publie des audits indépendants.\n\nTon lien Proton VPN est prêt : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire.\n\nAvant de choisir un VPN, regarde 3 choses :\n1️⃣ Sa politique de non-conservation des journaux.\n2️⃣ Son pays d'origine.\n3️⃣ S'il publie des audits indépendants.\n\nTon lien Proton VPN est prêt 👇",
       "dm2": "Voilà le lien vers Proton VPN. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
       "link_button": "Voir Proton VPN",
       "url": "https://go.getproton.me/aff_c?offer_id=26&aff_id=20541&source=dm61",
@@ -1238,7 +1238,7 @@
       "media_ids": [
         "18065459168630886"
       ],
-      "dm1": "Merci pour ton commentaire 💚\n\nPetite astuce : un alias email est une adresse qui redirige vers ta vraie boîte. Tu en crées une par site. Si l'une fuit, tu la supprimes, sans toucher à ta vraie adresse.\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Merci pour ton commentaire 💚\n\nPetite astuce : un alias email est une adresse qui redirige vers ta vraie boîte. Tu en crées une par site. Si l'une fuit, tu la supprimes, sans toucher à ta vraie adresse.\n\nLe lien est juste en dessous 👇",
       "dm2": "Voilà le lien vers Proton Pass. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
       "link_button": "Voir Proton Pass",
       "url": "https://go.getproton.me/aff_c?offer_id=38&aff_id=20541&source=dm62",
@@ -1270,7 +1270,7 @@
       "media_ids": [
         "18025708568948808"
       ],
-      "dm1": "Merci pour ton commentaire 💚 Tes photos et tes fichiers, chiffrés, chez une société suisse.\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Merci pour ton commentaire 💚 Tes photos et tes fichiers, chiffrés, chez une société suisse.\n\nLe lien est juste en dessous 👇",
       "dm2": "Voilà le lien vers Proton Drive. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
       "link_button": "Voir Proton Drive",
       "url": "https://go.getproton.me/aff_c?offer_id=43&aff_id=20541&source=dm63",
@@ -1305,7 +1305,7 @@
       "media_ids": [
         "18124385405052322"
       ],
-      "dm1": "Voilà ta checklist gratuite : 5 réglages à faire ce soir, 10 minutes, rien à installer ✅\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Voilà ta checklist gratuite : 5 réglages à faire ce soir, 10 minutes, rien à installer ✅\n\nLe lien est juste en dessous 👇",
       "dm2": "Voilà le lien : tu peux la recevoir par email ou la télécharger en PDF. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir la checklist",
       "url": "https://mode-parano.com/checklist/?utm_source=dm66",
@@ -1338,7 +1338,7 @@
         "18117425972140272",
         "18109088986990213"
       ],
-      "dm1": "Merci pour ton commentaire 💚\n\nVoici l'offre Proton Unlimited : Mail, Pass (avec les alias email), VPN et Drive réunis dans un seul abonnement, par une société suisse.\n\nIl y a souvent une réduction en cours : le prix du moment s'affiche sur la page. Et c'est remboursé sous 30 jours si ça ne te plaît pas.\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Merci pour ton commentaire 💚\n\nVoici l'offre Proton Unlimited : Mail, Pass (avec les alias email), VPN et Drive réunis dans un seul abonnement, par une société suisse.\n\nIl y a souvent une réduction en cours : le prix du moment s'affiche sur la page. Et c'est remboursé sous 30 jours si ça ne te plaît pas.\n\nLe lien est juste en dessous 👇",
       "dm2": "Voilà ton lien vers Proton Unlimited 👇 Le prix du moment s'affiche sur la page, avec la réduction quand il y en a une. Si tu veux juste une messagerie, regarde aussi Mail Plus.",
       "link_button": "Voir l'offre",
       "url": "https://go.getproton.me/aff_c?offer_id=76&aff_id=20541&source=dm69",
@@ -1370,7 +1370,7 @@
       "media_ids": [
         "18121174418325764"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à faire avant qu'on te vole ton iPhone :\n\n1️⃣ Mises à jour.\n2️⃣ Code de déverrouillage.\n3️⃣ Compte Apple.\n4️⃣ Localisation (Localiser).\n5️⃣ Contrôle de sécurité.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à faire avant qu'on te vole ton iPhone :\n\n1️⃣ Mises à jour.\n2️⃣ Code de déverrouillage.\n3️⃣ Compte Apple.\n4️⃣ Localisation (Localiser).\n5️⃣ Contrôle de sécurité.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-iphone/?utm_source=dm70",
@@ -1402,7 +1402,7 @@
       "media_ids": [
         "18113024312362903"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur Facebook :\n\n1️⃣ Contrôle de confidentialité.\n2️⃣ Double authentification.\n3️⃣ Alertes de connexion.\n4️⃣ Qui voit tes publications.\n5️⃣ Applications à retirer.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur Facebook :\n\n1️⃣ Contrôle de confidentialité.\n2️⃣ Double authentification.\n3️⃣ Alertes de connexion.\n4️⃣ Qui voit tes publications.\n5️⃣ Applications à retirer.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-facebook/?utm_source=dm71",
@@ -1435,7 +1435,7 @@
       ],
       "active": true,
       "media_ids": [],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 arnaques de Noël, 5 parades :\n\n1️⃣ Faux enfant (« j'ai changé de numéro ») : appelle ton enfant sur son numéro habituel.\n2️⃣ Faux banquier : une banque ne demande jamais tes codes.\n3️⃣ Faux colis : aucun lien, site officiel du transporteur, SMS transféré au 33700.\n4️⃣ Faux support « virus » : n'appelle pas, éteins et rallume.\n5️⃣ On te presse ? Raccroche et appelle un proche.\n\n📞 Déjà arrivé : ta banque tout de suite, puis Info Escroqueries 0 805 805 817 (gratuit).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 arnaques de Noël, 5 parades :\n\n1️⃣ Faux enfant (« j'ai changé de numéro ») : appelle ton enfant sur son numéro habituel.\n2️⃣ Faux banquier : une banque ne demande jamais tes codes.\n3️⃣ Faux colis : aucun lien, site officiel du transporteur, SMS transféré au 33700.\n4️⃣ Faux support « virus » : n'appelle pas, éteins et rallume.\n5️⃣ On te presse ? Raccroche et appelle un proche.\n\n📞 Déjà arrivé : ta banque tout de suite, puis Info Escroqueries 0 805 805 817 (gratuit).\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/arnaque-faux-proche-message/?utm_source=dm72",
@@ -1467,7 +1467,7 @@
       "media_ids": [
         "17928715494444375"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur ton compte Amazon :\n\n1️⃣ Clé d'accès (passkey).\n2️⃣ Vérification en deux étapes.\n3️⃣ Moyens de paiement.\n4️⃣ Historique.\n5️⃣ Confidentialité d'Alexa.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur ton compte Amazon :\n\n1️⃣ Clé d'accès (passkey).\n2️⃣ Vérification en deux étapes.\n3️⃣ Moyens de paiement.\n4️⃣ Historique.\n5️⃣ Confidentialité d'Alexa.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-amazon/?utm_source=dm72",
@@ -1499,7 +1499,7 @@
       "media_ids": [
         "18017160563764166"
       ],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur ChatGPT :\n\n1️⃣ Entraînement sur tes conversations.\n2️⃣ Conversation temporaire.\n3️⃣ Mémoire.\n4️⃣ Liens partagés.\n5️⃣ Historique.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur ChatGPT :\n\n1️⃣ Entraînement sur tes conversations.\n2️⃣ Conversation temporaire.\n3️⃣ Mémoire.\n4️⃣ Liens partagés.\n5️⃣ Historique.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-chatgpt/?utm_source=dm73",
@@ -1529,7 +1529,7 @@
       "keyword": "BOX",
       "active": true,
       "media_ids": [],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur ta box internet :\n\n1️⃣ Mot de passe d'administration.\n2️⃣ Wi-Fi.\n3️⃣ WPS.\n4️⃣ Réseau invité.\n5️⃣ Mises à jour.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages à changer sur ta box internet :\n\n1️⃣ Mot de passe d'administration.\n2️⃣ Wi-Fi.\n3️⃣ WPS.\n4️⃣ Réseau invité.\n5️⃣ Mises à jour.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-box/?utm_source=dm74",
@@ -1565,7 +1565,7 @@
       ],
       "active": true,
       "media_ids": [],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réflexes anti faux colis :\n\n1️⃣ Le SMS tombe pile quand tu attends un colis : c'est voulu.\n2️⃣ Ne clique sur aucun lien. Aucune société sérieuse ne demande tes données par SMS.\n3️⃣ Ouvre toi-même l'appli ou le site du transporteur.\n4️⃣ Vérifie l'adresse exacte, et n'installe aucune appli hors des magasins officiels.\n5️⃣ Transfère le SMS au 33700 (gratuit).\n\n🚨 Tu as cliqué ? Opposition sur ta carte et nouveaux mots de passe.\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réflexes anti faux colis :\n\n1️⃣ Le SMS tombe pile quand tu attends un colis : c'est voulu.\n2️⃣ Ne clique sur aucun lien. Aucune société sérieuse ne demande tes données par SMS.\n3️⃣ Ouvre toi-même l'appli ou le site du transporteur.\n4️⃣ Vérifie l'adresse exacte, et n'installe aucune appli hors des magasins officiels.\n5️⃣ Transfère le SMS au 33700 (gratuit).\n\n🚨 Tu as cliqué ? Opposition sur ta carte et nouveaux mots de passe.\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/faux-sms-livraison-colis/?utm_source=dm75",
@@ -1595,7 +1595,7 @@
       "keyword": "WHATSAPP",
       "active": true,
       "media_ids": [],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages de sécurité sur WhatsApp :\n\n1️⃣ Vérification en deux étapes.\n2️⃣ Groupes.\n3️⃣ Photo et infos.\n4️⃣ Adresse IP pendant les appels.\n5️⃣ Verrouillage.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages de sécurité sur WhatsApp :\n\n1️⃣ Vérification en deux étapes.\n2️⃣ Groupes.\n3️⃣ Photo et infos.\n4️⃣ Adresse IP pendant les appels.\n5️⃣ Verrouillage.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-whatsapp/?utm_source=dm75",
@@ -1625,7 +1625,7 @@
       "keyword": "GOOGLE",
       "active": true,
       "media_ids": [],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages pour ton compte Google :\n\n1️⃣ Contrôle de sécurité.\n2️⃣ Validation en deux étapes.\n3️⃣ Suppression de l'activité.\n4️⃣ Position.\n5️⃣ Publicités.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages pour ton compte Google :\n\n1️⃣ Contrôle de sécurité.\n2️⃣ Validation en deux étapes.\n3️⃣ Suppression de l'activité.\n4️⃣ Position.\n5️⃣ Publicités.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-google/?utm_source=dm76",
@@ -1655,7 +1655,7 @@
       "keyword": "INSTAGRAM",
       "active": true,
       "media_ids": [],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages de sécurité sur Instagram :\n\n1️⃣ Double authentification.\n2️⃣ Appareils connectés.\n3️⃣ Compte privé.\n4️⃣ Messages.\n5️⃣ Statut d'activité.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Les 5 réglages de sécurité sur Instagram :\n\n1️⃣ Double authentification.\n2️⃣ Appareils connectés.\n3️⃣ Compte privé.\n4️⃣ Messages.\n5️⃣ Statut d'activité.\n\n⏱️ Quelques minutes, rien à installer.\n\nLe guide pas à pas est sur mon site 👇",
       "dm2": "Voilà le guide, gratuit et pas à pas. Fais les 5 réglages ce soir. Si un menu est différent chez toi, écris-moi, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reglages-instagram/?utm_source=dm77",
@@ -1689,7 +1689,7 @@
       ],
       "active": true,
       "media_ids": [],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réflexes anti faux banquier :\n\n1️⃣ « On bloque une fraude » : ta banque n'a besoin d'aucune action de ta part pour ça.\n2️⃣ Ni code, ni mot de passe, ni identifiant. Une banque ne les demande jamais.\n3️⃣ Ne valide dans l'appli aucune opération que tu n'as pas lancée, même « pour l'annuler ».\n4️⃣ Raccroche et rappelle toi-même via l'appli ou le numéro de ta carte.\n5️⃣ Trop tard ? Opposition, preuves, plainte. Info Escroqueries : 0 805 805 817 (gratuit).\n\nLe guide complet est sur mon site : appuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 5 réflexes anti faux banquier :\n\n1️⃣ « On bloque une fraude » : ta banque n'a besoin d'aucune action de ta part pour ça.\n2️⃣ Ni code, ni mot de passe, ni identifiant. Une banque ne les demande jamais.\n3️⃣ Ne valide dans l'appli aucune opération que tu n'as pas lancée, même « pour l'annuler ».\n4️⃣ Raccroche et rappelle toi-même via l'appli ou le numéro de ta carte.\n5️⃣ Trop tard ? Opposition, preuves, plainte. Info Escroqueries : 0 805 805 817 (gratuit).\n\nLe guide complet est sur mon site 👇",
       "dm2": "Voilà le guide complet sur mon site, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir le guide",
       "url": "https://mode-parano.com/guides/reconnaitre-une-arnaque/?utm_source=dm81",
@@ -1722,7 +1722,7 @@
       ],
       "active": true,
       "media_ids": [],
-      "dm1": "Salut ! 👋 Merci pour ton commentaire.\n\n3 questions rapides sur ton VPN :\n1️⃣ Sais-tu quelles données ton VPN actuel garde ?\n2️⃣ L'utilises-tu sur le Wi-Fi public ?\n3️⃣ As-tu déjà lu sa politique de confidentialité ?\n\nAppuie sur « Recevoir le lien » juste en dessous 👇",
+      "dm1": "Salut ! 👋 Merci pour ton commentaire.\n\n3 questions rapides sur ton VPN :\n1️⃣ Sais-tu quelles données ton VPN actuel garde ?\n2️⃣ L'utilises-tu sur le Wi-Fi public ?\n3️⃣ As-tu déjà lu sa politique de confidentialité ?\n\nLe lien est juste en dessous 👇",
       "dm2": "Voilà le lien vers Proton VPN. Si tu as besoin d'aide, réponds ici, je lis tout 💚",
       "link_button": "Voir Proton VPN",
       "url": "https://go.getproton.me/aff_c?offer_id=26&aff_id=20541&source=dm83",
