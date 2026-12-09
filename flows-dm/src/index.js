@@ -147,7 +147,11 @@ async function pollComments(env) {
     await log(env, { type: "auto_link", flow_id: flowId, media_id: mediaId });
   }
   const minute = new Date().getUTCMinutes();
-  const toRead = [...routed.keys()].filter((id) => id in counts ? counts[id] !== prev[id] : minute % 5 === 0);
+  // Post relié depuis le dernier relevé (media_ids ajouté à la main) : relu une fois en entier,
+  // même si son compteur n'a pas bougé (commentaires laissés avant le reliage).
+  const wasRouted = new Set(prev._routed || []); // commentaires déjà vus : table seen, pas de doublon
+  const toRead = [...routed.keys()].filter((id) => !wasRouted.has(id) || (id in counts ? counts[id] !== prev[id] : minute % 5 === 0));
+  counts._routed = [...routed.keys()];
   const since = Date.now() - 7 * 86400_000;
   const state = { at: now(), posts_relies: routed.size, lus: toRead.length, comments: 0, sans_auteur: 0 };
   for (const id of toRead) {
