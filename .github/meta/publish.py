@@ -188,7 +188,25 @@ def ig_wait(token, cid):
     raise GraphError("instagram container not ready after 15 min")
 
 
+def ig_already(token, ig_id, job):
+    """Guard against double posts: same caption already on the account in the last 12 h."""
+    cap = (job.get("caption") or "").strip()
+    if not cap:
+        return None
+    since = NOW() - dt.timedelta(hours=12)
+    for m in call("GET", f"{ig_id}/media", token, fields="id,caption,timestamp,permalink", limit=15).get("data", []):
+        when_m = dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        if when_m >= since and (m.get("caption") or "").strip() == cap:
+            return {"ig_media_id": m["id"], "state": "ALREADY_PUBLISHED", "url": m.get("permalink"),
+                    "published": when_m.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "note": "same caption already on Instagram: not published again"}
+    return None
+
+
 def ig_publish(token, ig_id, job, at):
+    found = ig_already(token, ig_id, job)
+    if found:
+        return found
     t = job["type"]
     if t == "reel":
         p = {"media_type": "REELS", "video_url": job["media_url"], "caption": job.get("caption", ""),
@@ -213,6 +231,9 @@ def ig_publish(token, ig_id, job, at):
         if delay > 0:
             print(f"  waiting {int(delay)} s until {at.isoformat()}", flush=True)
             time.sleep(delay)
+    found = ig_already(token, ig_id, job)  # another run may have published it while we waited
+    if found:
+        return found
     mid = call("POST", f"{ig_id}/media_publish", token, creation_id=cid)["id"]
     out = {"ig_media_id": mid, "state": "PUBLISHED",
            "published": NOW().strftime("%Y-%m-%dT%H:%M:%SZ")}
