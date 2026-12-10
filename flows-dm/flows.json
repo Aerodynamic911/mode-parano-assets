@@ -1302,10 +1302,11 @@
         "check-list"
       ],
       "active": true,
+      "auto_link": "all",
       "media_ids": [
         "18124385405052322"
       ],
-      "dm1": "Voilà ta checklist gratuite : 5 réglages à faire ce soir, 10 minutes, rien à installer ✅\n\nLe lien est juste en dessous 👇",
+      "dm1": "Voilà ta checklist gratuite : 5 réglages à faire ce soir, 10 minutes, rien à installer ✅\n\nLaisse ton e-mail sur la page : tu la reçois tout de suite, et je t'envoie de temps en temps l'arnaque du moment pour que tu la reconnaisses avant qu'elle te tombe dessus.\n\nLe lien est juste en dessous 👇",
       "dm2": "Voilà le lien : tu peux la recevoir par email ou la télécharger en PDF. Une question ? Réponds ici, je lis tout 💚",
       "link_button": "Ouvrir la checklist",
       "url": "https://mode-parano.com/checklist/?utm_source=dm66",
