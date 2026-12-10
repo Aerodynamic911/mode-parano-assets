@@ -32,8 +32,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 100
     steps:
+      # ref: main = the latest main when this run starts, not the commit that triggered it:
+      # a run queued behind another one must see the results that run pushed (double post on 10/12).
       - uses: actions/checkout@v4
         with:
+          ref: main
           sparse-checkout: |
             .github
             meta-api
