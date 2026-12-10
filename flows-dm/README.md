@@ -24,6 +24,7 @@ il reçoit, 2 à 3 minutes après, un DM avec le texte et le lien écrit en clai
 
 Depuis le 09/12/2026, **plus aucun flow dans Metricool** (décision de Julien). Un nouveau post « Commente MOT » = un fichier ici.
 
+0. **Post sans flow à lui** (Reel ou carrousel sans guide dédié) : finir la légende par « Commente CHECKLIST et je t'envoie la checklist gratuite en DM… ». Pas de nouveau fichier : le flow 66 CHECKLIST a `auto_link: "all"` et se relie tout seul à chaque post publié dont la légende dit « Commente CHECKLIST » (décision du 10/12/2026 pour convertir les abonnés en inscrits). Un post ne sert qu'à UN flow : jamais CHECKLIST sous un post qui a déjà son mot-clé.
 1. **Mot-clé** : nouveau, absent de tous les `keyword` et `keywords` de `flows/*.json` (`grep -ri '"MOT"' flows-dm/flows/`), pas un mot court contenu dans d'autres mots.
 2. **Fichier** `flows/NN-sujet.json` (NN = numéro du post, sujet en minuscules avec tirets). Modèles : `57-reglages-whatsapp.json` (guide du site), `66-checklist.json` (checklist), `83-proton-vpn-tunnel.json` (Proton). Champs :
    - `id` (« NN », texte), `title` (titre du post, + « (Proton <produit>) » si affilié), `keyword` (MAJUSCULES, sans accent), `keywords` (variantes en minuscules : pluriel, accent, en deux mots).
