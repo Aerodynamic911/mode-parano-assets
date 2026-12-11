@@ -3,6 +3,7 @@
 Envoi par l'API Meta (Graph API), appli « Channel Publisher » (commune aux 5 marques), sans Metricool.
 TikTok et Pinterest restent sur Metricool. YouTube : voir `.github/publish/`.
 
+- ARRÊT FACEBOOK (Julien, 11/12/2026) : plus aucun nouveau job `_fb.json` ; les FB non programmés sont dans `staging/`. Le job `staging/2026-12-11_fb-cancel-programmes.json` (type `fb_cancel`) supprime les posts déjà programmés chez Facebook, à déplacer dans `jobs/` seulement avec l'accord de Julien.
 - `jobs/*.json` : un fichier par post. Format : en tête de `publish.py`. Workflow : `.github/workflows/meta-publish.yml` (branche `main`).
 - `results/*.json` : écrit par le workflow (id du post, lien, état, ou l'erreur). Un job qui a un résultat n'est jamais renvoyé : nouveau nom pour réessayer.
 - `staging/*.json` : jobs prêts mais NON envoyés ; en déplacer un dans `jobs/` pour l'envoyer.
