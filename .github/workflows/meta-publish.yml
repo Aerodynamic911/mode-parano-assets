@@ -14,6 +14,7 @@ on:
   schedule:
     - cron: "55 10 * * *"   # 12:30 Paris slot
     - cron: "17 17 * * *"   # 18:52 (Reels) and 18:57 (carousels) Paris slots
+    - cron: "25 0 * * *"    # 01:00Z = 02:00 Paris = 20:00 New York (winter): US prime time, English account (@modeparano.en)
   push:
     branches: [main]
     paths:
