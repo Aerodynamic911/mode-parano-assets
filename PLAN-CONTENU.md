@@ -27,3 +27,7 @@ Les 8 nouveaux flows (86 à 93) sont dans `flows-dm/flows/`.
 - **Lun 14/12 18h57** : teaser nouvelle DA sur Instagram, mot **DOSSIER** (page « Le Dossier Parano »). Post en plus du rythme (la semaine du 14/12 a donc 4 posts IG). Nouvelle DA en ligne le **16/12**.
 - **Dimanche 20/12 18h15** : gros dossier YouTube « faux conseiller bancaire » (long format) + 3 Shorts teasers + carrousel IG mot **RACCROCHE** + guide du site. Les jobs n'existent pas encore (au 11/12 soir).
 - Proposition de placement, sans doublon avec le plan : carrousel RACCROCHE le **sam 19/12 18h57** à la place du carrousel PARENTS (son job part alors en `staging/`, le flow 72 reste) ; Shorts teasers aux créneaux Short du 16/12 (remplace « e-mail dans une fuite », qui glisse au 13/01 en réserve privée), 18/12 (remplace « nouveau numéro ») et le sam 19/12 ; le guide faux conseiller bancaire du site (12/12) sert de page cible.
+
+### Créneaux « réservés gros dossier » (accord de Julien, 11/12/2026)
+Libérés pour le thread « Préparer le gros dossier YouTube », qui y crée les jobs teasers et RACCROCHE : Shorts du **mer 16/12**, **ven 18/12** et **sam 19/12** (18h15) ; carrousel IG du **sam 19/12 18h57**.
+Mis en réserve : Shorts « e-mail dans une fuite » (id vxXC9-6z1GU) et « nouveau numéro » (id I0hIvK_6QpY) remis en privé, à reprogrammer plus tard ; job IG PARENTS dans `staging/` (flow 72 inchangé, sans job). Le Reel FUITE du jeu 17/12 reste programmé.
