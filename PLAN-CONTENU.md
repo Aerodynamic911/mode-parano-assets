@@ -19,7 +19,7 @@ Un post = un flow = un mot à commenter, jamais deux flows sur un post, pas de C
 | | Mer 06 QR code piégé | Jeu 07 Reel QR | QR | guide QR code piégé (guide-phare de janvier, 06/01) |
 | | Ven 08 YouTube historique (**Short à créer**) | Sam 09 carrousel YouTube | HISTORIQUE | guide réglages YouTube (09/01) |
 
-Avant le plan (inchangés) : 11/12 carrousel WHATSAPP, 12/12 Reel FAIT (mises à jour auto, nouveau flow vers la checklist), 13/12 Short Vinted.
+Avant le plan (inchangés) : 11/12 carrousel WHATSAPP, 12/12 Reel FAIT (mises à jour auto, nouveau flow vers la checklist), 13/12 Short Vinted, **dimanche 13/12 18h57 : carrousel teaser nouvelle DA « Il se passe quelque chose » (mot DOSSIER, flow 94, page `/dossier/` du site, choix de Julien du 11/12 : dimanche soir)**. La nouvelle identité visuelle (logo, site) s'active le mercredi 16/12 (`THEME_B_DATE` dans le build du site) ; bannières YouTube/Instagram à remplacer à la main ce jour-là.
 En réserve : les anciens jobs Instagram sont dans `.github/meta/staging/` (rien n'est supprimé), les Shorts non gardés sont à dates plus lointaines ou privés.
 Les 8 nouveaux flows (86 à 93) sont dans `flows-dm/flows/`.
 
