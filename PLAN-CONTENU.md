@@ -31,3 +31,14 @@ Les 8 nouveaux flows (86 à 93) sont dans `flows-dm/flows/`.
 ### Créneaux « réservés gros dossier » (accord de Julien, 11/12/2026)
 Libérés pour le thread « Préparer le gros dossier YouTube », qui y crée les jobs teasers et RACCROCHE : Shorts du **mer 16/12**, **ven 18/12** et **sam 19/12** (18h15) ; carrousel IG du **sam 19/12 18h57**.
 Mis en réserve : Shorts « e-mail dans une fuite » (id vxXC9-6z1GU) et « nouveau numéro » (id I0hIvK_6QpY) remis en privé, à reprogrammer plus tard ; job IG PARENTS dans `staging/` (flow 72 inchangé, sans job). Le Reel FUITE du jeu 17/12 reste programmé.
+
+## Gabarit des PROCHAINS guides du site (décision de Julien, 11/12/2026)
+
+Les 31 guides existants ne sont **pas** retravaillés (seule l'identité visuelle change le 16/12). Les nouveaux guides doivent être mieux écrits, dans le ton « Dossier confidentiel » (enquête, preuves, réflexe), sans perdre l'exactitude :
+
+1. **Accroche forte** : titre SEO clair avec le mot-clé (« Faux conseiller bancaire : l'arnaque au téléphone, comment réagir »), puis une intro de 2-3 phrases qui pose la scène vécue (« Un conseiller t'appelle : … ») et la promesse (« Ce guide se lit en 5 minutes »).
+2. **Plan clair, toujours le même** : *Comment ça se passe* (le scénario en 4 à 5 puces) → *Les signes qui doivent t'alerter* → *Le bon réflexe* (gestes numérotés, courts) → *Si tu es déjà tombé dedans* → FAQ → sources.
+3. **Un seul appel à l'action** par guide (la checklist gratuite, OU le mot à commenter du post, OU l'outil Proton quand c'est le dernier réflexe), jamais trois à la fois. Les liens Proton restent en dernier réflexe et signalés.
+4. **Ton Dossier** : phrases courtes, verbes d'action, « pièces au dossier », « le réflexe qui déjoue le scénario ». Pas de jargon, pas d'emoji. Vouvoiement interdit : on tutoie.
+5. **Faits et sources** : chaque chiffre, numéro ou procédure vient d'une source officielle citée (Cybermalveillance, service-public, aide Proton…). Aucun prix inventé. Titre ≤ 60 caractères si possible, description 150-160 caractères.
+6. **Engagement** : le guide est relié au Short YouTube et au post Instagram du même sujet (même mot-clé, même vocabulaire), et finit par la question qu'on pose en commentaire.
