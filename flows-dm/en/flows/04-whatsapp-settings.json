@@ -1,0 +1,15 @@
+{
+  "id": "en04",
+  "title": "WhatsApp settings",
+  "keyword": "WHATSAPP",
+  "keywords": [
+    "whatsapp settings"
+  ],
+  "active": true,
+  "auto_link": "all",
+  "active_since": "2026-12-12T00:00:00Z",
+  "dm1": "Hey! 👋 Thanks for the comment.\n\nMy WhatsApp guide walks you through the privacy settings that matter: who sees you, who adds you to groups, and two-step verification 🔒\n\nIt takes a few minutes. The link is just below 👇",
+  "dm2": "Here's the guide, step by step and free. Questions? Reply here, I read everything 💚",
+  "link_button": "Open the guide",
+  "url": "https://mode-parano.com/en/guides/whatsapp-settings/?utm_source=dmen04"
+}

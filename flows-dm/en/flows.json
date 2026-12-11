@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "about": "Flows DM Instagram du compte ANGLAIS de mode.parano (Worker mpen-flows-dm, même code que mp-flows-dm), créé le 11/12/2026. Fichier GÉNÉRÉ par node flows-dm/build.mjs en à partir de flows/*.json. Textes en anglais, mot à commenter en anglais (« Comment WORD »). auto_link \"all\" : chaque post dont la légende dit « Comment MOT » après active_since est relié au flow. Délais et lien direct : réglage COMMUN dans flows-dm/communs.json (inchangé). Pas de jobs ici : media_ids ou auto_link.",
+  "test_users": [
+    "quizzle.app"
+  ],
+  "defaults": {
+    "button_title": "Get the link 🔗",
+    "link_button": "Open the guide",
+    "public_replies": [
+      "{username} sent to your DMs 📩",
+      "Check your messages 📩",
+      "It's in your inbox 📩",
+      "{username} check your DMs 👀",
+      "Sent! Look in your messages 🔒",
+      "{username} link sent 💚",
+      "On its way to your inbox 📲",
+      "{username} you've got mail 📬",
+      "Done, it's in your DMs ✅",
+      "Check your DMs, it's there ✨"
+    ],
+    "delays": {
+      "public": [
+        20,
+        120
+      ],
+      "dm1": [
+        120,
+        180
+      ],
+      "dm2": [
+        4,
+        15
+      ]
+    },
+    "direct_link": "texte"
+  },
+  "flows": [
+    {
+      "id": "en01",
+      "title": "Free checklist",
+      "keyword": "CHECKLIST",
+      "keywords": [
+        "check-list"
+      ],
+      "active": true,
+      "auto_link": "all",
+      "active_since": "2026-12-12T00:00:00Z",
+      "dm1": "Hey! 👋 Thanks for the comment.\n\nHere's your free checklist: 5 settings to change tonight, 10 minutes, nothing to install ✅\n\nLeave your email on the page and you get it right away, plus the scam of the moment now and then so you can spot it before it reaches you.\n\nThe link is just below 👇",
+      "dm2": "Here's the link: get the checklist by email or download the PDF. Questions? Reply here, I read everything 💚",
+      "link_button": "Open the checklist",
+      "url": "https://mode-parano.com/en/checklist/?utm_source=dmen01",
+      "fichier": "01-checklist.json"
+    },
+    {
+      "id": "en02",
+      "title": "The Parano File (all guides)",
+      "keyword": "FILE",
+      "keywords": [
+        "parano file",
+        "the file"
+      ],
+      "active": true,
+      "auto_link": "all",
+      "active_since": "2026-12-12T00:00:00Z",
+      "dm1": "Hey! 👋 Thanks for the comment.\n\nThe Parano File is every free guide in one place: the scams to recognize, the settings to change tonight and the tools worth trusting 🗂️\n\nNo account, nothing to install. The link is just below 👇",
+      "dm2": "Here's the file. Pick one guide, do one step tonight. Questions? Reply here, I read everything 💚",
+      "link_button": "Open the file",
+      "url": "https://mode-parano.com/en/dossier/?utm_source=dmen02",
+      "fichier": "02-parano-file.json"
+    },
+    {
+      "id": "en03",
+      "title": "How to spot a scam",
+      "keyword": "SCAM",
+      "keywords": [
+        "scams"
+      ],
+      "active": true,
+      "auto_link": "all",
+      "active_since": "2026-12-12T00:00:00Z",
+      "dm1": "Hey! 👋 Thanks for the comment.\n\nScams change their face, not their mechanism: urgency, fear or greed. My guide shows the signs, what to do if you already clicked, and where to report it 🚨\n\nThe link is just below 👇",
+      "dm2": "Here's the guide. If you think you've already been caught, act fast and reply here, I read everything 💚",
+      "link_button": "Open the guide",
+      "url": "https://mode-parano.com/en/guides/spot-a-scam/?utm_source=dmen03",
+      "fichier": "03-spot-a-scam.json"
+    },
+    {
+      "id": "en04",
+      "title": "WhatsApp settings",
+      "keyword": "WHATSAPP",
+      "keywords": [
+        "whatsapp settings"
+      ],
+      "active": true,
+      "auto_link": "all",
+      "active_since": "2026-12-12T00:00:00Z",
+      "dm1": "Hey! 👋 Thanks for the comment.\n\nMy WhatsApp guide walks you through the privacy settings that matter: who sees you, who adds you to groups, and two-step verification 🔒\n\nIt takes a few minutes. The link is just below 👇",
+      "dm2": "Here's the guide, step by step and free. Questions? Reply here, I read everything 💚",
+      "link_button": "Open the guide",
+      "url": "https://mode-parano.com/en/guides/whatsapp-settings/?utm_source=dmen04",
+      "fichier": "04-whatsapp-settings.json"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 // Assemble flows.json à partir de flows/_reglages.json + flows/NN-sujet.json (un fichier par flow).
 // node flows-dm/build.mjs          -> écrit flows.json
 // node flows-dm/build.mjs --check  -> échoue si flows.json n'est pas à jour
-// node flows-dm/build.mjs solauw   -> même chose pour flows-dm/solauw/ (Worker ss-flows-dm)
+// node flows-dm/build.mjs solauw   -> même chose pour flows-dm/solauw/ (Worker ss-flows-dm) ; « en » = compte Instagram anglais (flows-dm/en/)
 import fs from "node:fs";
 const sub = process.argv.slice(2).find((a) => !a.startsWith("--"));
 const root = new URL(sub ? `./${sub}/` : "./", import.meta.url);
