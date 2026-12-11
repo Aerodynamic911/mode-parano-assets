@@ -22,3 +22,8 @@ Un post = un flow = un mot à commenter, jamais deux flows sur un post, pas de C
 Avant le plan (inchangés) : 11/12 carrousel WHATSAPP, 12/12 Reel FAIT (mises à jour auto, nouveau flow vers la checklist), 13/12 Short Vinted.
 En réserve : les anciens jobs Instagram sont dans `.github/meta/staging/` (rien n'est supprimé), les Shorts non gardés sont à dates plus lointaines ou privés.
 Les 8 nouveaux flows (86 à 93) sont dans `flows-dm/flows/`.
+
+## Contraintes fixées ensuite (Julien, 11/12/2026, autre thread) — à ne pas dupliquer
+- **Lun 14/12 18h57** : teaser nouvelle DA sur Instagram, mot **DOSSIER** (page « Le Dossier Parano »). Post en plus du rythme (la semaine du 14/12 a donc 4 posts IG). Nouvelle DA en ligne le **16/12**.
+- **Dimanche 20/12 18h15** : gros dossier YouTube « faux conseiller bancaire » (long format) + 3 Shorts teasers + carrousel IG mot **RACCROCHE** + guide du site. Les jobs n'existent pas encore (au 11/12 soir).
+- Proposition de placement, sans doublon avec le plan : carrousel RACCROCHE le **sam 19/12 18h57** à la place du carrousel PARENTS (son job part alors en `staging/`, le flow 72 reste) ; Shorts teasers aux créneaux Short du 16/12 (remplace « e-mail dans une fuite », qui glisse au 13/01 en réserve privée), 18/12 (remplace « nouveau numéro ») et le sam 19/12 ; le guide faux conseiller bancaire du site (12/12) sert de page cible.
