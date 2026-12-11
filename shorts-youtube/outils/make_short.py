@@ -17,11 +17,15 @@ Format du spec.json :
   Clé facultative « musique » du spec.json : "Eclipse" (un des 6 titres : Liftoff, Overload, Eclipse, Friction, Apogee, Flow) ou false pour une vidéo sans musique.
   Si la clé manque, le titre est choisi automatiquement (même vidéo = même titre). Fondu d'entrée 0,3 s, fondu de sortie 1,3 s, niveau -18 LUFS.
   Le clin d'œil à l'artiste (« ♪ Solauw Sound · Titre ») est dessiné en bas de l'image. Pour une vidéo déjà faite : outils/ajoute_musique.py.
-Identité mode.parano : fond #070D0A, texte #F5F7F6, vert #00C46A, Poppins Bold + Inter Regular.
+Identité mode.parano : depuis le 11/12/2026 thème « Dossier confidentiel » (papier #F1E9D8, encre #16140F, rouge #E5392B ; Space Grotesk Bold, Courier Prime Bold, Inter ; voir dossier_theme.py).
+  « *mot* » = mot en rouge. Clé facultative « theme » du spec.json : "dossier" (défaut) ou "ancien" (fond #070D0A, vert #00C46A, Poppins : seulement pour refaire un Short déjà publié avec l'ancienne identité).
+  Clé facultative « dossier_no » (ex. "014") : numéro affiché en haut à gauche (« DOSSIER N° 014 »).
 Zones de sécurité Shorts : texte entre y=330 et y=1380, marges de 90 px (l'interface YouTube couvre le bas et la droite).
 """
 import json, re, subprocess, sys, pathlib, zlib
 from PIL import Image, ImageDraw, ImageFont
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import dossier_theme as DT
 
 MUSIQUE_DIR = pathlib.Path(__file__).resolve().parent.parent.parent / "musique"
 FONDU_ENTREE, FONDU_SORTIE = 0.3, 1.3
@@ -39,12 +43,25 @@ def choisir_morceau(spec):
     return m
 
 W, H, FPS = 1080, 1920, 30
-BG = (7, 13, 10); WH = (245, 247, 246); GR = (0, 196, 106); GY = (130, 140, 135)
-B = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
-R = "/usr/share/fonts/opentype/inter/Inter-Regular.otf"
-F_MAIN = ImageFont.truetype(B, 88); F_KICK = ImageFont.truetype(B, 38)
-F_SUB = ImageFont.truetype(R, 52); F_NUM = ImageFont.truetype(B, 64); F_BRAND = ImageFont.truetype(R, 36)
-F_CREDIT = ImageFont.truetype(R, 30); GR_DISCRET = (70, 150, 110)
+THEME = "dossier"; DOSSIER_NO = "000"
+
+def regle_theme(theme, dossier_no="000"):
+    """Choisit les couleurs et polices (globales) : 'dossier' (nouvelle identité) ou 'ancien'."""
+    global THEME, DOSSIER_NO, BG, WH, GR, GY, B, R, BK, F_MAIN, F_KICK, F_SUB, F_NUM, F_BRAND, F_CREDIT, GR_DISCRET, SUB_COL, MAIN_COL
+    THEME, DOSSIER_NO = theme, dossier_no
+    if theme == "ancien":
+        BG = (7, 13, 10); WH = (245, 247, 246); GR = (0, 196, 106); GY = (130, 140, 135)
+        B = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"; BK = B
+        R = "/usr/share/fonts/opentype/inter/Inter-Regular.otf"; GR_DISCRET = (70, 150, 110); SUB_COL = (225, 230, 228)
+    else:
+        BG = DT.PAPIER; WH = DT.ENCRE; GR = DT.ROUGE; GY = DT.GRIS    # GR = couleur d'accent (rouge), WH = couleur du texte (encre)
+        B = DT.police("titre"); BK = DT.police("etiquette"); R = DT.police("texte"); GR_DISCRET = DT.GRIS; SUB_COL = DT.ENCRE
+    MAIN_COL = WH
+    F_MAIN = ImageFont.truetype(B, 88); F_KICK = ImageFont.truetype(BK, 40)
+    F_SUB = ImageFont.truetype(R, 52); F_NUM = ImageFont.truetype(BK, 64); F_BRAND = ImageFont.truetype(R, 36)
+    F_CREDIT = ImageFont.truetype(R, 30)
+
+regle_theme("dossier")
 
 def parse(line):
     """'texte *vert* texte' -> [(texte, couleur)]"""
@@ -92,7 +109,7 @@ def beat_layer(b):
     if sous:
         y += 40
         for s in sous:
-            draw_segs(d, [(s, (225, 230, 228))], F_SUB, y); y += 72
+            draw_segs(d, [(s, SUB_COL)], F_SUB, y); y += 72
     return layer
 
 def credit_texte(morceau):
@@ -109,6 +126,10 @@ def dessine_note(d, x, y, h, couleur):
 
 def base_frame(morceau=None):
     im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
+    if THEME == "dossier":                           # bandeau « DOSSIER N° … / CONFIDENTIEL » (zone haute, hors zone de sécurité du texte)
+        d.text((90, 175), f"DOSSIER N° {DOSSIER_NO}", font=ImageFont.truetype(BK, 34), fill=WH)
+        fc = ImageFont.truetype(BK, 34); wc = d.textlength("CONFIDENTIEL", font=fc)
+        d.text((W - 90 - wc, 175), "CONFIDENTIEL", font=fc, fill=GR)
     w = d.textlength("@mode.parano", font=F_BRAND)
     d.text(((W - w) / 2, 1450), "@mode.parano", font=F_BRAND, fill=GY)
     if morceau:                                      # clin d'œil à l'artiste, discret, au-dessus du nom du compte
@@ -121,6 +142,7 @@ def base_frame(morceau=None):
 def main(dossier, sortie="short.mp4"):
     dossier = pathlib.Path(dossier)
     spec = json.loads((dossier / "spec.json").read_text(encoding="utf-8"))
+    regle_theme(spec.get("theme", "dossier"), spec.get("dossier_no", "000"))
     beats = spec["beats"]
     total = sum(b["duree"] for b in beats)
     layers = [beat_layer(b) for b in beats]
