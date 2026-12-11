@@ -2010,6 +2010,38 @@
       ],
       "active_since": "2026-12-11T20:30:00Z",
       "fichier": "93-youtube-historique.json"
+    },
+    {
+      "id": "94",
+      "title": "Le Dossier Parano (teaser nouvelle DA)",
+      "keyword": "DOSSIER",
+      "keywords": [
+        "dossiers",
+        "le dossier"
+      ],
+      "active": true,
+      "jobs": [
+        "2026-12-14_1857_il-se-passe-quelque-chose_ig.json"
+      ],
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Voilà Le Dossier Parano 🗂️\n\nTout ce que je te recommande, au même endroit, gratuit :\n\n1️⃣ Les arnaques à reconnaître (faux banquier, faux SMS, QR code piégé…).\n\n2️⃣ Les réglages à faire ce soir.\n\n3️⃣ Les outils de confiance, dont un e-mail plus sûr.\n\n4️⃣ La checklist gratuite en bas de page.\n\nLe dossier est sur mon site 👇",
+      "dm2": "Voilà Le Dossier Parano, gratuit et pas à pas. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le dossier",
+      "url": "https://mode-parano.com/dossier/?utm_source=dm94",
+      "public_replies": [
+        "{username} le dossier est dans tes DM 🗂️",
+        "C'est parti en DM 📩",
+        "{username} regarde tes messages privés 👀",
+        "Envoyé ! Le dossier est dans tes messages 🔗",
+        "{username} je t'ai écrit en privé ✅",
+        "Hop, dans ta boîte de réception 📲",
+        "{username} c'est dans tes DM 💚",
+        "Dossier envoyé en message privé 📩",
+        "{username} envoyé, bonne lecture 👀",
+        "Reçu ! Va voir tes DM 🗂️"
+      ],
+      "active_since": "2026-12-14T17:50:00Z",
+      "fichier": "94-dossier-parano.json"
     }
   ]
 }
