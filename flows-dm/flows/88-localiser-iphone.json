@@ -1,0 +1,30 @@
+{
+  "id": "88",
+  "title": "Localiser mon iPhone",
+  "keyword": "LOCALISER",
+  "keywords": [
+    "localiser"
+  ],
+  "active": true,
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Bien joué 📱 Localiser permet de retrouver ton téléphone ou de l'effacer à distance. Pour aller plus loin sur ton iPhone :\n\n1️⃣ Mises à jour automatiques.\n\n2️⃣ Un code solide + Face ID.\n\n3️⃣ Protège ton compte Apple.\n\n4️⃣ Contrôle la localisation et le suivi.\n\n5️⃣ Lance le Contrôle de sécurité.\n\nLe guide complet est sur mon site 👇",
+  "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-iphone/?utm_source=dm88",
+  "public_replies": [
+    "{username} c'est envoyé en DM 📩",
+    "{username} regarde tes messages privés 👀",
+    "{username} je t'ai écrit en privé ✅",
+    "{username} c'est dans tes DM 💚",
+    "Envoyé ! Le lien est dans tes messages 🔗",
+    "C'est parti en DM 📩",
+    "Je t'ai envoyé ça en message privé 📩",
+    "Regarde tes messages 📩",
+    "Envoyé ! Va voir tes DM 👀",
+    "Hop, dans ta boîte de réception 📲"
+  ],
+  "jobs": [
+    "2026-12-24_1852_iphone-perdu-vole-active-localiser_ig.json"
+  ],
+  "active_since": "2026-12-11T20:30:00Z"
+}

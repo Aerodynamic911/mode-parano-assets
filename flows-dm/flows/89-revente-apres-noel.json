@@ -1,0 +1,30 @@
+{
+  "id": "89",
+  "title": "Revendre après Noël sans te faire avoir",
+  "keyword": "VENDRE",
+  "keywords": [
+    "vendre"
+  ],
+  "active": true,
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Tu revends un cadeau ? Voilà les bases pour éviter les faux acheteurs :\n\n1️⃣ Reste dans l'appli : un acheteur qui veut continuer la discussion ou le paiement ailleurs, c'est un signal d'alerte.\n\n2️⃣ N'ouvre pas les liens qu'on t'envoie « pour être payé ».\n\n3️⃣ Signale le message dans l'appli.\n\nLe guide complet est sur mon site 👇",
+  "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/arnaques-petites-annonces-vinted-leboncoin/?utm_source=dm89",
+  "public_replies": [
+    "{username} c'est envoyé en DM 📩",
+    "{username} regarde tes messages privés 👀",
+    "{username} je t'ai écrit en privé ✅",
+    "{username} c'est dans tes DM 💚",
+    "Envoyé ! Le lien est dans tes messages 🔗",
+    "C'est parti en DM 📩",
+    "Je t'ai envoyé ça en message privé 📩",
+    "Regarde tes messages 📩",
+    "Envoyé ! Va voir tes DM 👀",
+    "Hop, dans ta boîte de réception 📲"
+  ],
+  "jobs": [
+    "2026-12-29_1857_apres-noel-mets-vente-pull_ig.json"
+  ],
+  "active_since": "2026-12-11T20:30:00Z"
+}
