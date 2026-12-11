@@ -6,7 +6,7 @@ on:
     paths: ["flows-dm/**", ".github/workflows/flows-dm.yml"]
   push:
     branches: [main]
-    paths: ["flows-dm/src/**", "flows-dm/wrangler.jsonc", "flows-dm/wrangler.solauw.jsonc", "flows-dm/schema.sql", ".github/workflows/flows-dm.yml"]
+    paths: ["flows-dm/src/**", "flows-dm/wrangler.jsonc", "flows-dm/wrangler.solauw.jsonc", "flows-dm/wrangler.en.jsonc", "flows-dm/schema.sql", ".github/workflows/flows-dm.yml"]
   workflow_dispatch:
 concurrency: { group: flows-dm-deploy, cancel-in-progress: false }
 jobs:
@@ -55,3 +55,11 @@ jobs:
           npx --yes wrangler@4 d1 execute ss-flows-dm --remote --file schema.sql --yes -c wrangler.solauw.jsonc
       - name: Déploiement Solauw (ss-flows-dm)
         run: npx --yes wrangler@4 deploy -c wrangler.solauw.jsonc
+      - name: Base D1 compte EN (créée si absente)
+        run: |
+          ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="mpen-flows-dm") | .uuid')
+          if [ -z "$ID" ]; then npx --yes wrangler@4 d1 create mpen-flows-dm >/dev/null; ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="mpen-flows-dm") | .uuid'); fi
+          sed -i "s/REMPLI_AU_DEPLOIEMENT/$ID/" wrangler.en.jsonc
+          npx --yes wrangler@4 d1 execute mpen-flows-dm --remote --file schema.sql --yes -c wrangler.en.jsonc
+      - name: Déploiement compte EN (mpen-flows-dm)
+        run: npx --yes wrangler@4 deploy -c wrangler.en.jsonc

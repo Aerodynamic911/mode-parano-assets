@@ -1,6 +1,5 @@
 // Worker des flows DM Instagram du compte ANGLAIS de mode.parano : même code que mp-flows-dm, réglages flows-dm/en/flows.json.
-// PAS ENCORE DÉPLOYÉ (11/12/2026) : IG_USER_ID et PAGE_ID sont à remplir quand la Page du compte EN est accordée à l'appli
-// (job « check » account en dans .github/meta/jobs/), puis ajouter le déploiement dans .github/workflows/flows-dm.yml.
+// Déployé par .github/workflows/flows-dm.yml (identifiants du compte EN : job « check » account en, 11/12/2026).
 // Secrets (rangés par Julien dans Cloudflare, jamais ici) : META_TOKEN (même jeton utilisateur que MP, avec la Page EN accordée), APP_SECRET (même valeur que mp-flows-dm).
 // Pas de PUBLIC_WEBHOOK : l'appli Meta n'a qu'une adresse de webhook (mp-flows-dm), qui renvoie ici les événements du compte EN (FORWARD2_*).
 {

@@ -15,7 +15,10 @@
     "PUBLIC_WEBHOOK": "https://mp-flows-dm.benichoujulien.workers.dev/webhook",
     "FORWARD_URL": "https://ss-flows-dm.benichoujulien.workers.dev/webhook",
     "FORWARD_IDS": "17841476218128465",
-    "TICK_URL": "https://ss-flows-dm.benichoujulien.workers.dev/tick"
+    "TICK_URL": "https://ss-flows-dm.benichoujulien.workers.dev/tick",
+    "FORWARD2_URL": "https://mpen-flows-dm.benichoujulien.workers.dev/webhook",
+    "FORWARD2_IDS": "17841452517854984",
+    "TICK_URL2": "https://mpen-flows-dm.benichoujulien.workers.dev/tick"
   },
   "d1_databases": [
     { "binding": "DB", "database_name": "mp-flows-dm", "database_id": "REMPLI_AU_DEPLOIEMENT" }
