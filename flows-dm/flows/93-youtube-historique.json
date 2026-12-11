@@ -1,0 +1,30 @@
+{
+  "id": "93",
+  "title": "YouTube : ton historique",
+  "keyword": "HISTORIQUE",
+  "keywords": [
+    "historique"
+  ],
+  "active": true,
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Reprends la main sur YouTube 📺 Les 5 réglages :\n\n1️⃣ Garde tes abonnements privés.\n\n2️⃣ Vérifie tes « j'aime » et tes playlists enregistrées.\n\n3️⃣ Passe tes playlists en privé.\n\n4️⃣ Sache ce que « non répertoriée » veut dire.\n\n5️⃣ Méfie-toi des chats réservés aux abonnés.\n\nLe guide complet est sur mon site 👇",
+  "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/reglages-youtube/?utm_source=dm93",
+  "public_replies": [
+    "{username} c'est envoyé en DM 📩",
+    "{username} regarde tes messages privés 👀",
+    "{username} je t'ai écrit en privé ✅",
+    "{username} c'est dans tes DM 💚",
+    "Envoyé ! Le lien est dans tes messages 🔗",
+    "C'est parti en DM 📩",
+    "Je t'ai envoyé ça en message privé 📩",
+    "Regarde tes messages 📩",
+    "Envoyé ! Va voir tes DM 👀",
+    "Hop, dans ta boîte de réception 📲"
+  ],
+  "jobs": [
+    "2027-01-09_1857_youtube-sait-que-regardes-que_ig.json"
+  ],
+  "active_since": "2026-12-11T20:30:00Z"
+}

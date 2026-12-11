@@ -1,0 +1,31 @@
+{
+  "id": "87",
+  "title": "Mises à jour automatiques (c'est fait)",
+  "keyword": "FAIT",
+  "keywords": [
+    "fait",
+    "activé"
+  ],
+  "active": true,
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Bravo, c'est un réflexe qui compte ✅ Il reste 4 réglages dans ma checklist gratuite :\n\n1️⃣ Verrouille ton e-mail avec la double authentification.\n\n2️⃣ Un mot de passe long et unique par compte important.\n\n3️⃣ Vérifie les appareils connectés à tes comptes.\n\n4️⃣ Masque les aperçus de messages sur l'écran verrouillé.\n\nLa checklist gratuite est juste en dessous 👇",
+  "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir la checklist",
+  "url": "https://mode-parano.com/checklist/?utm_source=dm87",
+  "public_replies": [
+    "{username} c'est envoyé en DM 📩",
+    "{username} regarde tes messages privés 👀",
+    "{username} je t'ai écrit en privé ✅",
+    "{username} c'est dans tes DM 💚",
+    "Envoyé ! Le lien est dans tes messages 🔗",
+    "C'est parti en DM 📩",
+    "Je t'ai envoyé ça en message privé 📩",
+    "Regarde tes messages 📩",
+    "Envoyé ! Va voir tes DM 👀",
+    "Hop, dans ta boîte de réception 📲"
+  ],
+  "jobs": [
+    "2026-12-12_1230_reglage-secondes-les-mises-jour_ig.json"
+  ],
+  "active_since": "2026-12-11T20:30:00Z"
+}

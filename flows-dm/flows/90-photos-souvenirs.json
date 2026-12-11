@@ -1,0 +1,30 @@
+{
+  "id": "90",
+  "title": "Photos de famille dans le cloud",
+  "keyword": "SOUVENIRS",
+  "keywords": [
+    "souvenirs"
+  ],
+  "active": true,
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Tes souvenirs méritent mieux qu'un seul endroit 📸 Les 3 réflexes :\n\n1️⃣ Protège le compte avec la double authentification : qui a le compte a les photos.\n\n2️⃣ Garde toujours une copie ailleurs, un disque externe par exemple.\n\n3️⃣ Choisis un stockage qui chiffre tes fichiers : mon guide compare les options.\n\nLe guide est sur mon site 👇",
+  "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/alternative-google-drive/?utm_source=dm90",
+  "public_replies": [
+    "{username} c'est envoyé en DM 📩",
+    "{username} regarde tes messages privés 👀",
+    "{username} je t'ai écrit en privé ✅",
+    "{username} c'est dans tes DM 💚",
+    "Envoyé ! Le lien est dans tes messages 🔗",
+    "C'est parti en DM 📩",
+    "Je t'ai envoyé ça en message privé 📩",
+    "Regarde tes messages 📩",
+    "Envoyé ! Va voir tes DM 👀",
+    "Hop, dans ta boîte de réception 📲"
+  ],
+  "jobs": [
+    "2026-12-31_1852_tes-photos-famille-sont-dans_ig.json"
+  ],
+  "active_since": "2026-12-11T20:30:00Z"
+}

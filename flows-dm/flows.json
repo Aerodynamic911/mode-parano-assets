@@ -1458,6 +1458,9 @@
         "caption": "Commente PARENTS — carrousel du 19/12"
       },
       "active_since": "2026-12-09T13:11:34Z",
+      "jobs": [
+        "2026-12-19_1857_soir-cest-repas-famille-mere_ig.json"
+      ],
       "fichier": "72-noel-previens-tes-parents.json"
     },
     {
@@ -1588,6 +1591,9 @@
         "caption": "Commente LIVRAISON — carrousel du 28/12"
       },
       "active_since": "2026-12-09T13:11:34Z",
+      "jobs": [
+        "2026-12-26_1857_est-recois-sms-votre-colis_ig.json"
+      ],
       "fichier": "75-faux-livreur-noel.json"
     },
     {
@@ -1648,6 +1654,9 @@
         "caption": "Ton compte Google regroupe tes e-mails, tes photos, ta position…"
       },
       "active_since": "2026-12-09T13:11:34Z",
+      "jobs": [
+        "2026-12-15_1857_ton-compte-google-regroupe-tes_ig.json"
+      ],
       "fichier": "76-reglages-google-2.json"
     },
     {
@@ -1678,6 +1687,9 @@
         "caption": "Qui te voit, qui t'écrit, qui est connecté à ton compte Instagram ?…"
       },
       "active_since": "2026-12-09T13:11:34Z",
+      "jobs": [
+        "2027-01-05_1857_qui-voit-qui-ecrit-qui_ig.json"
+      ],
       "fichier": "77-reglages-instagram-2.json"
     },
     {
@@ -1745,7 +1757,259 @@
         "caption": "Commente TUNNEL — carrousel outil du mercredi 23/12"
       },
       "active_since": "2026-12-09T13:11:34Z",
+      "jobs": [
+        "2026-12-22_1857_vpn-protege-quoi-exactement-aujourd_ig.json"
+      ],
       "fichier": "83-proton-vpn-tunnel.json"
+    },
+    {
+      "id": "86",
+      "title": "Ton e-mail est dans une fuite",
+      "keyword": "FUITE",
+      "keywords": [
+        "fuite"
+      ],
+      "active": true,
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Si ton e-mail est dans une fuite, voilà les 3 réflexes :\n\n1️⃣ Change le mot de passe du compte touché, et partout où tu l'as réutilisé.\n\n2️⃣ Active la double authentification.\n\n3️⃣ Donne une adresse différente à chaque site (un alias), pour limiter les dégâts la prochaine fois.\n\nLe guide pas à pas est sur mon site 👇",
+      "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/alias-email-masquer-adresse/?utm_source=dm86",
+      "public_replies": [
+        "{username} c'est envoyé en DM 📩",
+        "{username} regarde tes messages privés 👀",
+        "{username} je t'ai écrit en privé ✅",
+        "{username} c'est dans tes DM 💚",
+        "Envoyé ! Le lien est dans tes messages 🔗",
+        "C'est parti en DM 📩",
+        "Je t'ai envoyé ça en message privé 📩",
+        "Regarde tes messages 📩",
+        "Envoyé ! Va voir tes DM 👀",
+        "Hop, dans ta boîte de réception 📲"
+      ],
+      "jobs": [
+        "2026-12-17_1852_ton-mail-est-dans-une_ig.json"
+      ],
+      "active_since": "2026-12-11T20:30:00Z",
+      "fichier": "86-fuite-email.json"
+    },
+    {
+      "id": "87",
+      "title": "Mises à jour automatiques (c'est fait)",
+      "keyword": "FAIT",
+      "keywords": [
+        "fait",
+        "activé"
+      ],
+      "active": true,
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Bravo, c'est un réflexe qui compte ✅ Il reste 4 réglages dans ma checklist gratuite :\n\n1️⃣ Verrouille ton e-mail avec la double authentification.\n\n2️⃣ Un mot de passe long et unique par compte important.\n\n3️⃣ Vérifie les appareils connectés à tes comptes.\n\n4️⃣ Masque les aperçus de messages sur l'écran verrouillé.\n\nLa checklist gratuite est juste en dessous 👇",
+      "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir la checklist",
+      "url": "https://mode-parano.com/checklist/?utm_source=dm87",
+      "public_replies": [
+        "{username} c'est envoyé en DM 📩",
+        "{username} regarde tes messages privés 👀",
+        "{username} je t'ai écrit en privé ✅",
+        "{username} c'est dans tes DM 💚",
+        "Envoyé ! Le lien est dans tes messages 🔗",
+        "C'est parti en DM 📩",
+        "Je t'ai envoyé ça en message privé 📩",
+        "Regarde tes messages 📩",
+        "Envoyé ! Va voir tes DM 👀",
+        "Hop, dans ta boîte de réception 📲"
+      ],
+      "jobs": [
+        "2026-12-12_1230_reglage-secondes-les-mises-jour_ig.json"
+      ],
+      "active_since": "2026-12-11T20:30:00Z",
+      "fichier": "87-mises-a-jour-auto.json"
+    },
+    {
+      "id": "88",
+      "title": "Localiser mon iPhone",
+      "keyword": "LOCALISER",
+      "keywords": [
+        "localiser"
+      ],
+      "active": true,
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Bien joué 📱 Localiser permet de retrouver ton téléphone ou de l'effacer à distance. Pour aller plus loin sur ton iPhone :\n\n1️⃣ Mises à jour automatiques.\n\n2️⃣ Un code solide + Face ID.\n\n3️⃣ Protège ton compte Apple.\n\n4️⃣ Contrôle la localisation et le suivi.\n\n5️⃣ Lance le Contrôle de sécurité.\n\nLe guide complet est sur mon site 👇",
+      "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reglages-iphone/?utm_source=dm88",
+      "public_replies": [
+        "{username} c'est envoyé en DM 📩",
+        "{username} regarde tes messages privés 👀",
+        "{username} je t'ai écrit en privé ✅",
+        "{username} c'est dans tes DM 💚",
+        "Envoyé ! Le lien est dans tes messages 🔗",
+        "C'est parti en DM 📩",
+        "Je t'ai envoyé ça en message privé 📩",
+        "Regarde tes messages 📩",
+        "Envoyé ! Va voir tes DM 👀",
+        "Hop, dans ta boîte de réception 📲"
+      ],
+      "jobs": [
+        "2026-12-24_1852_iphone-perdu-vole-active-localiser_ig.json"
+      ],
+      "active_since": "2026-12-11T20:30:00Z",
+      "fichier": "88-localiser-iphone.json"
+    },
+    {
+      "id": "89",
+      "title": "Revendre après Noël sans te faire avoir",
+      "keyword": "VENDRE",
+      "keywords": [
+        "vendre"
+      ],
+      "active": true,
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Tu revends un cadeau ? Voilà les bases pour éviter les faux acheteurs :\n\n1️⃣ Reste dans l'appli : un acheteur qui veut continuer la discussion ou le paiement ailleurs, c'est un signal d'alerte.\n\n2️⃣ N'ouvre pas les liens qu'on t'envoie « pour être payé ».\n\n3️⃣ Signale le message dans l'appli.\n\nLe guide complet est sur mon site 👇",
+      "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/arnaques-petites-annonces-vinted-leboncoin/?utm_source=dm89",
+      "public_replies": [
+        "{username} c'est envoyé en DM 📩",
+        "{username} regarde tes messages privés 👀",
+        "{username} je t'ai écrit en privé ✅",
+        "{username} c'est dans tes DM 💚",
+        "Envoyé ! Le lien est dans tes messages 🔗",
+        "C'est parti en DM 📩",
+        "Je t'ai envoyé ça en message privé 📩",
+        "Regarde tes messages 📩",
+        "Envoyé ! Va voir tes DM 👀",
+        "Hop, dans ta boîte de réception 📲"
+      ],
+      "jobs": [
+        "2026-12-29_1857_apres-noel-mets-vente-pull_ig.json"
+      ],
+      "active_since": "2026-12-11T20:30:00Z",
+      "fichier": "89-revente-apres-noel.json"
+    },
+    {
+      "id": "90",
+      "title": "Photos de famille dans le cloud",
+      "keyword": "SOUVENIRS",
+      "keywords": [
+        "souvenirs"
+      ],
+      "active": true,
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Tes souvenirs méritent mieux qu'un seul endroit 📸 Les 3 réflexes :\n\n1️⃣ Protège le compte avec la double authentification : qui a le compte a les photos.\n\n2️⃣ Garde toujours une copie ailleurs, un disque externe par exemple.\n\n3️⃣ Choisis un stockage qui chiffre tes fichiers : mon guide compare les options.\n\nLe guide est sur mon site 👇",
+      "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/alternative-google-drive/?utm_source=dm90",
+      "public_replies": [
+        "{username} c'est envoyé en DM 📩",
+        "{username} regarde tes messages privés 👀",
+        "{username} je t'ai écrit en privé ✅",
+        "{username} c'est dans tes DM 💚",
+        "Envoyé ! Le lien est dans tes messages 🔗",
+        "C'est parti en DM 📩",
+        "Je t'ai envoyé ça en message privé 📩",
+        "Regarde tes messages 📩",
+        "Envoyé ! Va voir tes DM 👀",
+        "Hop, dans ta boîte de réception 📲"
+      ],
+      "jobs": [
+        "2026-12-31_1852_tes-photos-famille-sont-dans_ig.json"
+      ],
+      "active_since": "2026-12-11T20:30:00Z",
+      "fichier": "90-photos-souvenirs.json"
+    },
+    {
+      "id": "91",
+      "title": "Chiffrer ses fichiers avant le cloud",
+      "keyword": "COFFRE",
+      "keywords": [
+        "coffre"
+      ],
+      "active": true,
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Le principe du « coffre » 🔐 :\n\n1️⃣ Tu protèges un dossier avec un mot de passe, et tes fichiers sont chiffrés avant d'aller dans ton cloud.\n\n2️⃣ Quelqu'un qui regarde le dossier ne peut rien conclure sur tes données.\n\n3️⃣ Garde ton mot de passe en lieu sûr : aucune récupération n'est décrite.\n\nMon guide sur les alternatives à Google Drive est juste en dessous 👇",
+      "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/alternative-google-drive/?utm_source=dm91",
+      "public_replies": [
+        "{username} c'est envoyé en DM 📩",
+        "{username} regarde tes messages privés 👀",
+        "{username} je t'ai écrit en privé ✅",
+        "{username} c'est dans tes DM 💚",
+        "Envoyé ! Le lien est dans tes messages 🔗",
+        "C'est parti en DM 📩",
+        "Je t'ai envoyé ça en message privé 📩",
+        "Regarde tes messages 📩",
+        "Envoyé ! Va voir tes DM 👀",
+        "Hop, dans ta boîte de réception 📲"
+      ],
+      "jobs": [
+        "2027-01-02_1857_tes-fichiers-dans-cloud-les_ig.json"
+      ],
+      "active_since": "2026-12-11T20:30:00Z",
+      "fichier": "91-cloud-coffre.json"
+    },
+    {
+      "id": "92",
+      "title": "QR code piégé",
+      "keyword": "QR",
+      "keywords": [
+        "qr"
+      ],
+      "active": true,
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. 3 réflexes avant de scanner un QR code :\n\n1️⃣ Regarde s'il n'y a pas un autocollant collé par-dessus un autre QR code.\n\n2️⃣ Vérifie l'adresse affichée avant d'ouvrir : elle doit correspondre au site attendu.\n\n3️⃣ Faux avis de passage ? Ne scanne pas avant d'avoir vérifié le suivi de ton colis.\n\nLe guide complet sur le QR code piégé est sur mon site 👇",
+      "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/qr-code-piege-quishing/?utm_source=dm92",
+      "public_replies": [
+        "{username} c'est envoyé en DM 📩",
+        "{username} regarde tes messages privés 👀",
+        "{username} je t'ai écrit en privé ✅",
+        "{username} c'est dans tes DM 💚",
+        "Envoyé ! Le lien est dans tes messages 🔗",
+        "C'est parti en DM 📩",
+        "Je t'ai envoyé ça en message privé 📩",
+        "Regarde tes messages 📩",
+        "Envoyé ! Va voir tes DM 👀",
+        "Hop, dans ta boîte de réception 📲"
+      ],
+      "jobs": [
+        "2027-01-07_1852_code-est-fiable-reflexes-avant_ig.json"
+      ],
+      "active_since": "2026-12-11T20:30:00Z",
+      "fichier": "92-qr-code-piege.json"
+    },
+    {
+      "id": "93",
+      "title": "YouTube : ton historique",
+      "keyword": "HISTORIQUE",
+      "keywords": [
+        "historique"
+      ],
+      "active": true,
+      "media_ids": [],
+      "dm1": "Salut ! 👋 Merci pour ton commentaire. Reprends la main sur YouTube 📺 Les 5 réglages :\n\n1️⃣ Garde tes abonnements privés.\n\n2️⃣ Vérifie tes « j'aime » et tes playlists enregistrées.\n\n3️⃣ Passe tes playlists en privé.\n\n4️⃣ Sache ce que « non répertoriée » veut dire.\n\n5️⃣ Méfie-toi des chats réservés aux abonnés.\n\nLe guide complet est sur mon site 👇",
+      "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+      "link_button": "Ouvrir le guide",
+      "url": "https://mode-parano.com/guides/reglages-youtube/?utm_source=dm93",
+      "public_replies": [
+        "{username} c'est envoyé en DM 📩",
+        "{username} regarde tes messages privés 👀",
+        "{username} je t'ai écrit en privé ✅",
+        "{username} c'est dans tes DM 💚",
+        "Envoyé ! Le lien est dans tes messages 🔗",
+        "C'est parti en DM 📩",
+        "Je t'ai envoyé ça en message privé 📩",
+        "Regarde tes messages 📩",
+        "Envoyé ! Va voir tes DM 👀",
+        "Hop, dans ta boîte de réception 📲"
+      ],
+      "jobs": [
+        "2027-01-09_1857_youtube-sait-que-regardes-que_ig.json"
+      ],
+      "active_since": "2026-12-11T20:30:00Z",
+      "fichier": "93-youtube-historique.json"
     }
   ]
 }

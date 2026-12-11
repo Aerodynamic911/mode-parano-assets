@@ -1,0 +1,30 @@
+{
+  "id": "91",
+  "title": "Chiffrer ses fichiers avant le cloud",
+  "keyword": "COFFRE",
+  "keywords": [
+    "coffre"
+  ],
+  "active": true,
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. Le principe du « coffre » 🔐 :\n\n1️⃣ Tu protèges un dossier avec un mot de passe, et tes fichiers sont chiffrés avant d'aller dans ton cloud.\n\n2️⃣ Quelqu'un qui regarde le dossier ne peut rien conclure sur tes données.\n\n3️⃣ Garde ton mot de passe en lieu sûr : aucune récupération n'est décrite.\n\nMon guide sur les alternatives à Google Drive est juste en dessous 👇",
+  "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/alternative-google-drive/?utm_source=dm91",
+  "public_replies": [
+    "{username} c'est envoyé en DM 📩",
+    "{username} regarde tes messages privés 👀",
+    "{username} je t'ai écrit en privé ✅",
+    "{username} c'est dans tes DM 💚",
+    "Envoyé ! Le lien est dans tes messages 🔗",
+    "C'est parti en DM 📩",
+    "Je t'ai envoyé ça en message privé 📩",
+    "Regarde tes messages 📩",
+    "Envoyé ! Va voir tes DM 👀",
+    "Hop, dans ta boîte de réception 📲"
+  ],
+  "jobs": [
+    "2027-01-02_1857_tes-fichiers-dans-cloud-les_ig.json"
+  ],
+  "active_since": "2026-12-11T20:30:00Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "92",
+  "title": "QR code piégé",
+  "keyword": "QR",
+  "keywords": [
+    "qr"
+  ],
+  "active": true,
+  "media_ids": [],
+  "dm1": "Salut ! 👋 Merci pour ton commentaire. 3 réflexes avant de scanner un QR code :\n\n1️⃣ Regarde s'il n'y a pas un autocollant collé par-dessus un autre QR code.\n\n2️⃣ Vérifie l'adresse affichée avant d'ouvrir : elle doit correspondre au site attendu.\n\n3️⃣ Faux avis de passage ? Ne scanne pas avant d'avoir vérifié le suivi de ton colis.\n\nLe guide complet sur le QR code piégé est sur mon site 👇",
+  "dm2": "Voilà le lien. Une question ? Réponds ici, je lis tout 💚",
+  "link_button": "Ouvrir le guide",
+  "url": "https://mode-parano.com/guides/qr-code-piege-quishing/?utm_source=dm92",
+  "public_replies": [
+    "{username} c'est envoyé en DM 📩",
+    "{username} regarde tes messages privés 👀",
+    "{username} je t'ai écrit en privé ✅",
+    "{username} c'est dans tes DM 💚",
+    "Envoyé ! Le lien est dans tes messages 🔗",
+    "C'est parti en DM 📩",
+    "Je t'ai envoyé ça en message privé 📩",
+    "Regarde tes messages 📩",
+    "Envoyé ! Va voir tes DM 👀",
+    "Hop, dans ta boîte de réception 📲"
+  ],
+  "jobs": [
+    "2027-01-07_1852_code-est-fiable-reflexes-avant_ig.json"
+  ],
+  "active_since": "2026-12-11T20:30:00Z"
+}
