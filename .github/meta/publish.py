@@ -277,6 +277,18 @@ def run(job_path, token, ident, secret=None, kind=None):
             if kind == "user":
                 res["user_token"] = token_info(secret, secret)
             res["page_token"] = token_info(token, secret or token)
+        elif job["type"] == "fb_cancel":
+            # Facebook stop (11/12/2026): delete posts already scheduled at Facebook.
+            deleted, failed = [], []
+            for pid in job["post_ids"]:
+                try:
+                    call("DELETE", pid, token)
+                    deleted.append(pid)
+                except GraphError as e:
+                    failed.append({"id": pid, "error": str(e)[:200]})
+            res.update(deleted=deleted, failed=failed)
+            if failed:
+                raise GraphError(f"{len(failed)} deletion(s) failed")
         elif job["network"] == "facebook":
             if at and (at - NOW()).total_seconds() < FB_MIN:
                 at = None  # too close (or past): publish now
