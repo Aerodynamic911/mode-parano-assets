@@ -29,7 +29,8 @@ Job file (JSON):
   "cover_url": "https://...jpg",           IG reel only, optional
   "thumb_offset": 1500,                    IG reel only, optional (ms)
   "share_to_feed": true,                   IG reel only, default true
-  "first_comment": "..."                   IG only, optional comment posted right after
+  "first_comment": "...",                  IG only, optional comment posted right after
+  "account": "en"                          optional: second account (English Instagram); default = FR @mode.parano
 }
 """
 import json, os, sys, time, pathlib, datetime as dt
@@ -38,6 +39,13 @@ import requests
 GRAPH = "https://graph.facebook.com/v26.0"
 IG_USERNAME = "mode.parano"
 PAGE_ID = "1163345373534617"  # Facebook Page "Mode.parano"
+# Second account (English Instagram, created 11/12/2026): a job with "account": "en" uses it. The FR account is the default
+# and is never touched by "en" jobs. page_id / ig_username of "en" are filled in once the "check" job has found them
+# (until then the Page is searched in /me/accounts by an Instagram username containing "parano" that is not the FR one).
+ACCOUNTS = {
+    "fr": {"page_id": PAGE_ID, "ig_username": IG_USERNAME},
+    "en": {"page_id": None, "ig_username": None},
+}
 SECRETS = []  # every token value, masked in errors
 ROOT = pathlib.Path(os.environ.get("PUBLISH_DIR") or pathlib.Path(__file__).resolve().parent)
 JOBS, RESULTS = ROOT / "jobs", ROOT / "results"
@@ -79,33 +87,52 @@ def hide(value):
             print(f"::add-mask::{value}", flush=True)
 
 
-def page_token(secret):
+def _is_target(acc, prof):
+    ig = (acc.get("instagram_business_account") or {})
+    if prof["page_id"]:
+        return acc.get("id") == prof["page_id"]
+    uname = (ig.get("username") or "").lower()
+    if prof["ig_username"]:
+        return uname == prof["ig_username"].lower()
+    return "parano" in uname and uname != IG_USERNAME  # EN account not yet pinned
+
+
+def page_token(secret, account="fr"):
     """Return (page_token, kind). kind = "user" (Page found through /me/accounts) or "page"."""
+    prof = ACCOUNTS[account]
     try:
-        res = call("GET", "me/accounts", secret, fields="id,name,access_token,instagram_business_account", limit=100)
+        res = call("GET", "me/accounts", secret, fields="id,name,access_token,instagram_business_account{id,username}", limit=100)
     except GraphError:
+        if account != "fr":
+            raise
         return secret, "page"  # a Page token has no /me/accounts: keep it as is
+    seen = 0
     while True:
         for acc in res.get("data", []):
-            if acc.get("id") == PAGE_ID:
+            seen += 1
+            if _is_target(acc, prof):
                 if not acc.get("access_token"):
-                    raise GraphError(f"/me/accounts gives no access_token for Page {PAGE_ID} (permissions?)")
+                    raise GraphError(f"/me/accounts gives no access_token for the {account} Page (permissions?)")
                 hide(acc["access_token"])
                 return acc["access_token"], "user"
         nxt = (res.get("paging") or {}).get("next")
         if not nxt:
             break
         res = call("GET", nxt, secret)
-    raise GraphError(f"Page {PAGE_ID} not found in /me/accounts of the user token (Page not granted?)")
+    raise GraphError(f"{account} Page not found in /me/accounts of the user token ({seen} Pages seen; Page not granted to the app, or no Instagram account linked to it?)")
 
 
-def identity(token):
+def identity(token, account="fr"):
+    prof = ACCOUNTS[account]
     page = call("GET", "me", token, fields="id,name,instagram_business_account{id,username}")
-    if page.get("id") != PAGE_ID:
-        raise GraphError(f"token page {page.get('name')!r} ({page.get('id')}) is not the Mode Parano Page {PAGE_ID}")
     ig = page.get("instagram_business_account") or {}
-    if ig.get("username") != IG_USERNAME:
-        raise GraphError(f"token page {page.get('name')!r} is not linked to @{IG_USERNAME} (got {ig.get('username')!r})")
+    if prof["page_id"] and page.get("id") != prof["page_id"]:
+        raise GraphError(f"token page {page.get('name')!r} ({page.get('id')}) is not the expected {account} Page {prof['page_id']}")
+    if prof["ig_username"] and ig.get("username") != prof["ig_username"]:
+        raise GraphError(f"token page {page.get('name')!r} is not linked to @{prof['ig_username']} (got {ig.get('username')!r})")
+    if not ig.get("id"):
+        raise GraphError(f"Page {page.get('name')!r} has no Instagram professional account linked")
+    prof["found_ig_username"] = ig.get("username")
     return page["id"], page["name"], ig["id"]
 
 
@@ -269,7 +296,8 @@ def run(job_path, token, ident, secret=None, kind=None):
         if isinstance(ident, Exception):
             raise ident
         page_id, page_name, ig_id = ident
-        res["page"], res["instagram"] = page_name, "@" + IG_USERNAME
+        res["page"], res["instagram"] = page_name, "@" + (ACCOUNTS[job.get("account", "fr")].get("found_ig_username") or IG_USERNAME)
+        res["account"] = job.get("account", "fr")
         at = when(job)
         if job["type"] == "check":
             lim = call("GET", f"{ig_id}/content_publishing_limit", token, fields="quota_usage,config")
@@ -323,16 +351,26 @@ def main():
         print("nothing due"); return
     secret = os.environ["META_PUBLISH_TOKEN_MP"].strip()
     hide(secret)
-    token, kind = secret, None
-    try:
-        token, kind = page_token(secret)
-        print(f"token: {'user token -> Page token from /me/accounts' if kind == 'user' else 'Page token'}", flush=True)
-        ident = identity(token)
-    except Exception as e:  # noqa: BLE001
-        ident = e
+    ctx = {}  # one (token, ident, kind) per account, built on first use
+
+    def account_ctx(acct):
+        if acct not in ACCOUNTS:
+            return secret, ValueError(f"unknown account {acct!r}"), None
+        if acct not in ctx:
+            token, kind = secret, None
+            try:
+                token, kind = page_token(secret, acct)
+                print(f"[{acct}] token: {'user token -> Page token from /me/accounts' if kind == 'user' else 'Page token'}", flush=True)
+                ident = identity(token, acct)
+            except Exception as e:  # noqa: BLE001
+                ident = e
+            ctx[acct] = (token, ident, kind)
+        return ctx[acct]
+
     failed = False
     for *_, jp in sorted(todo):  # Facebook and checks first, then Instagram by time
         print(f"job {jp.name}", flush=True)
+        token, ident, kind = account_ctx(json.loads(jp.read_text()).get("account", "fr"))
         res = run(jp, token, ident, secret, kind)
         (RESULTS / jp.name).write_text(json.dumps(res, indent=2, ensure_ascii=False) + "\n")
         print(json.dumps({k: v for k, v in res.items() if k != "error"}, ensure_ascii=False), flush=True)
