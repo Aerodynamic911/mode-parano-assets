@@ -106,10 +106,12 @@ def page_token(secret, account="fr"):
         if account != "fr":
             raise
         return secret, "page"  # a Page token has no /me/accounts: keep it as is
-    seen = 0
+    seen, hints = 0, []
     while True:
         for acc in res.get("data", []):
             seen += 1
+            if "parano" in (acc.get("name") or "").lower():  # help to debug a missing account: only Mode Parano Pages
+                hints.append(f"{acc.get('name')} ({acc.get('id')}): IG={(acc.get('instagram_business_account') or {}).get('username')}")
             if _is_target(acc, prof):
                 if not acc.get("access_token"):
                     raise GraphError(f"/me/accounts gives no access_token for the {account} Page (permissions?)")
@@ -119,7 +121,7 @@ def page_token(secret, account="fr"):
         if not nxt:
             break
         res = call("GET", nxt, secret)
-    raise GraphError(f"{account} Page not found in /me/accounts of the user token ({seen} Pages seen; Page not granted to the app, or no Instagram account linked to it?)")
+    raise GraphError(f"{account} Page not found in /me/accounts of the user token ({seen} Pages seen; Page not granted to the app, or no Instagram account linked to it? Parano Pages: {hints})")
 
 
 def identity(token, account="fr"):
