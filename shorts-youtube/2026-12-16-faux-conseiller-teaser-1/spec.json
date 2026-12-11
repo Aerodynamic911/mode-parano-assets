@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-16-faux-conseiller-teaser-1",
+ "musique": "Apogee",
+ "beats": [
+  {
+   "duree": 3.2,
+   "kicker": "APPEL REÇU",
+   "lignes": [
+    "« Service *anti-fraude*,",
+    "paiement suspect. »"
+   ],
+   "taille": 100
+  },
+  {
+   "duree": 3.4,
+   "kicker": "ÉTAPE 1",
+   "lignes": [
+    "Il connaît ton *nom*"
+   ],
+   "sous": [
+    "Ces infos viennent souvent d'un faux",
+    "message ou d'une fuite de données."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "ÉTAPE 2",
+   "lignes": [
+    "Le numéro affiché",
+    "est celui de *ta banque*"
+   ],
+   "sous": [
+    "Il peut être usurpé.",
+    "Il ne prouve rien."
+   ],
+   "taille": 96
+  },
+  {
+   "duree": 3.6,
+   "kicker": "ÉTAPE 3",
+   "lignes": [
+    "Il te demande",
+    "un *code SMS*"
+   ],
+   "sous": [
+    "Ce code sert à valider",
+    "SES opérations, pas à t'aider."
+   ]
+  },
+  {
+   "duree": 4.2,
+   "lignes": [
+    "Un vrai conseiller",
+    "ne demande *jamais*",
+    "tes codes."
+   ],
+   "tampon": "ARNAQUE",
+   "taille": 104
+  },
+  {
+   "duree": 4.6,
+   "kicker": "DOSSIER N° 001",
+   "lignes": [
+    "La méthode complète",
+    "dimanche sur *YouTube*"
+   ],
+   "sous": [
+    "La checklist gratuite",
+    "est dans ma bio."
+   ],
+   "sceau": true,
+   "taille": 92
+  }
+ ]
+}

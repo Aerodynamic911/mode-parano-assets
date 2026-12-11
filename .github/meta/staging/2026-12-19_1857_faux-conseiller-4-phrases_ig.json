@@ -1,0 +1,19 @@
+{
+  "network": "instagram",
+  "type": "carousel",
+  "publish_at": "2026-12-19T17:57:00Z",
+  "paris": "19/12 18:57",
+  "caption": "Ton « conseiller bancaire » t'appelle et te demande un code reçu par SMS ? Raccroche.\n\nLes faux conseillers suivent presque toujours le même scénario : une peur, une aide, un code, un transfert. Voici les 4 phrases qu'un vrai conseiller ne dira jamais, et le réflexe qui te sauve.\n\nSwipe pour les 4 phrases.\n\nCommente RACCROCHE et je t'envoie le guide en DM.\n\nLe dossier complet (vidéo de 9 minutes) sort demain à 18h15 sur YouTube : Mode Parano.\n.\n#arnaque #fauxconseiller #banque #cybersécurité #vieprivée",
+  "image_urls": [
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-19_1857_faux-conseiller-4-phrases_ig/01.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-19_1857_faux-conseiller-4-phrases_ig/02.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-19_1857_faux-conseiller-4-phrases_ig/03.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-19_1857_faux-conseiller-4-phrases_ig/04.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-19_1857_faux-conseiller-4-phrases_ig/05.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-19_1857_faux-conseiller-4-phrases_ig/06.jpeg",
+    "https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/meta-api/2026-12-19_1857_faux-conseiller-4-phrases_ig/07.jpeg"
+  ],
+  "first_comment": "📌 Le dossier complet « faux conseiller bancaire » sort demain à 18h15 sur YouTube (chaîne Mode Parano, lien dans ma bio).\nEt toi, on t'a déjà appelé « de ta banque » ? Dis-le en commentaire.",
+  "flow_keyword": "RACCROCHE",
+  "note": "Gros dossier n°1. EN STAGING jusqu'à l'accord de Julien (remplace le carrousel PARENTS du 19/12, déjà en staging)."
+}
