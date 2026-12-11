@@ -21,6 +21,8 @@ jobs:
       - run: node flows-dm/check.mjs
       - run: node flows-dm/build.mjs solauw --check
       - run: node flows-dm/check.mjs solauw
+      - run: node flows-dm/build.mjs en --check
+      - run: node flows-dm/check.mjs en
   deploy:
     needs: check
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "about": "Flows DM Instagram du compte ANGLAIS de mode.parano (Worker mpen-flows-dm, même code que mp-flows-dm), créé le 11/12/2026. Fichier GÉNÉRÉ par node flows-dm/build.mjs en à partir de flows/*.json. Textes en anglais, mot à commenter en anglais (« Comment WORD »). auto_link \"all\" : chaque post dont la légende dit « Comment MOT » après active_since est relié au flow. Délais et lien direct : réglage COMMUN dans flows-dm/communs.json (inchangé). Pas de jobs ici : media_ids ou auto_link.",
+  "test_users": [
+    "quizzle.app"
+  ],
+  "defaults": {
+    "button_title": "Get the link 🔗",
+    "link_button": "Open the guide",
+    "public_replies": [
+      "{username} sent to your DMs 📩",
+      "Check your messages 📩",
+      "It's in your inbox 📩",
+      "{username} check your DMs 👀",
+      "Sent! Look in your messages 🔒",
+      "{username} link sent 💚",
+      "On its way to your inbox 📲",
+      "{username} you've got mail 📬",
+      "Done, it's in your DMs ✅",
+      "Check your DMs, it's there ✨"
+    ]
+  }
+}

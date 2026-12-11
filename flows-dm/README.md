@@ -44,3 +44,10 @@ Même code, deuxième Worker (`wrangler.solauw.jsonc`), réglages dans `flows-dm
 - L'appli Meta (Channel Publisher) n'a qu'UNE adresse de webhook : celle de `mp-flows-dm`. Il renvoie tels quels à `ss-flows-dm` les événements du compte Solauw (`FORWARD_URL`, `FORWARD_IDS`). `ss-flows-dm` n'inscrit jamais de webhook (pas de `PUBLIC_WEBHOOK`).
 - Flows des playlists : NEON (Neon Nights), XMAS (Synthwave Christmas), WINTER (Winter Deep House), avec `auto_link: "all"` : chaque post Instagram Solauw dont la légende dit « Comment NEON » (etc.) est relié tout seul.
 - Secrets Cloudflare de `ss-flows-dm` (Julien) : `META_TOKEN` (jeton avec les droits instagram_basic, instagram_manage_comments, instagram_manage_messages, pages_manage_metadata, page Solauw Sound), `APP_SECRET` (même valeur que pour mp-flows-dm). Contrôle : `https://ss-flows-dm.benichoujulien.workers.dev/health`.
+
+## Compte Instagram anglais de mode.parano : Worker `mpen-flows-dm` (en préparation, 11/12/2026)
+
+Même code, troisième Worker (`wrangler.en.jsonc`), réglages dans `flows-dm/en/flows/` (textes et mots à commenter en anglais : CHECKLIST, FILE, SCAM, WHATSAPP), `node flows-dm/build.mjs en` puis `node flows-dm/check.mjs en`. Réglage commun `communs.json` inchangé. Flows FR et Solauw non touchés.
+- Pas de jobs : posts reliés tout seuls (`auto_link: "all"`, légende « Comment MOT »).
+- `mp-flows-dm` renvoie les événements du compte EN à `mpen-flows-dm` (`FORWARD2_URL`, `FORWARD2_IDS`, `TICK_URL2`, à ajouter dans `wrangler.jsonc` une fois l'identifiant du compte connu).
+- À FAIRE quand la Page EN est accordée : remplir `IG_USER_ID` / `PAGE_ID` dans `wrangler.en.jsonc` (job « check » `account: en`), ajouter la base D1 et le déploiement au workflow, secrets Cloudflare `META_TOKEN` + `APP_SECRET` pour `mpen-flows-dm` (Julien).

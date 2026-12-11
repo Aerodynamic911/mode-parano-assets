@@ -26,6 +26,9 @@ export default {
     // Compte Cloudflare gratuit = 5 crons en tout : ce Worker donne aussi le top (TICK_URL) au Worker de Solauw.
     if (env.TICK_URL) ctx.waitUntil(fetch(`${env.TICK_URL}?cron=${encodeURIComponent(ev.cron)}`, { method: "POST", headers: { "x-tick": await tickSig(env, 0) } })
       .catch((e) => log(env, { type: "error", detail: "top Solauw : " + String(e).slice(0, 200) })));
+    // Deuxième Worker de la même appli (compte Instagram anglais, 11/12/2026).
+    if (env.TICK_URL2) ctx.waitUntil(fetch(`${env.TICK_URL2}?cron=${encodeURIComponent(ev.cron)}`, { method: "POST", headers: { "x-tick": await tickSig(env, 0) } })
+      .catch((e) => log(env, { type: "error", detail: "top compte EN : " + String(e).slice(0, 200) })));
     return runCron(ev.cron, env, ctx);
   },
 };
@@ -93,6 +96,13 @@ async function receive(req, env, ctx) {
     ctx.waitUntil(fetch(env.FORWARD_URL, { method: "POST", body: raw,
       headers: { "Content-Type": "application/json", "x-hub-signature-256": req.headers.get("x-hub-signature-256") } })
       .catch((e) => log(env, { type: "error", detail: "renvoi : " + String(e).slice(0, 200) })));
+  }
+  // Deuxième renvoi (FORWARD2_*, compte Instagram anglais de mode.parano, Worker mpen-flows-dm).
+  const fwd2 = (env.FORWARD2_IDS || "").split(",").map((x) => x.trim()).filter(Boolean);
+  if (env.FORWARD2_URL && fwd2.length && (body.entry || []).some((e) => fwd2.includes(String(e.id)))) {
+    ctx.waitUntil(fetch(env.FORWARD2_URL, { method: "POST", body: raw,
+      headers: { "Content-Type": "application/json", "x-hub-signature-256": req.headers.get("x-hub-signature-256") } })
+      .catch((e) => log(env, { type: "error", detail: "renvoi EN : " + String(e).slice(0, 200) })));
   }
   ctx.waitUntil(handle(body, env).catch((e) => log(env, { type: "error", detail: String(e).slice(0, 300) })));
   return new Response("EVENT_RECEIVED"); // Meta veut une réponse rapide
