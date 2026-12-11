@@ -19,13 +19,13 @@ const css=font(400,'400Regular/Poppins_400Regular')+font(700,'700Bold/Poppins_70
 .n{font:700 150px/1 Poppins;color:#00C46A;margin-bottom:20px}.st h1{font-size:62px}
 .b{white-space:nowrap;margin-top:60px;color:#00C46A;font:700 40px/1.3 Poppins;border-top:3px solid #1d3a2a;padding-top:36px;max-width:820px}
 .sw{margin-top:70px;border:3px solid #00C46A;color:#00C46A;font:700 32px Poppins;padding:14px 40px;border-radius:999px}
-.g{color:#00C46A}.cover-h h1{}.cta h1{color:#00C46A;font-size:92px}`;
+.g{color:#00C46A}.tag{position:absolute;bottom:130px;left:0;right:0;text-align:center;font:700 32px Poppins;color:#00C46A}.tag span{color:#F5F7F6;font-weight:400}.cover-h h1{}.cta h1{color:#00C46A;font-size:92px}`;
 (async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome'});const pg=await b.newPage({viewport:{width:1080,height:1350}});
 const slides=[{t:'cover',...S.cover},...S.steps.map((x,i)=>({t:'step',n:'0'+(i+1),h:x[0],p:x[1]})),{t:'cta',h:S.cta[0],p:S.cta[1],b:S.cta[2]}];
 const dots=i=>slides.map((_,j)=>`<i class="${j==i?'on':''}"></i>`).join('');
 for(let i=0;i<slides.length;i++){const x=slides[i];
 const body=`${x.t!='step'?'<div class="br">mode.parano</div>':''}<div class="c ${x.t=='step'?'st':'ctr'} ${x.t=='cta'?'cta':''}">`+
-(x.t=='cover'?`<div class="k">${x.k}</div><h1>${x.h}</h1><p>${x.p}</p><div class="sw">SWIPE  ›</div>`:x.t=='step'?`<div class="n">${x.n}</div><h1>${x.h}</h1><p>${x.p}</p>`:`<h1>${x.h}</h1><p>${x.p}</p><div class="b">${x.b}</div>`)+`</div><div class="dots">${dots(i)}</div>`;
+(x.t=='cover'?`<div class="k">${x.k}</div><h1>${x.h}</h1><p>${x.p}</p><div class="sw">SWIPE  ›</div><div class="tag">Comment CHECKLIST <span>for my free checklist</span></div>`:x.t=='step'?`<div class="n">${x.n}</div><h1>${x.h}</h1><p>${x.p}</p>`:`<h1>${x.h}</h1><p>${x.p}</p><div class="b">${x.b}</div>`)+`</div><div class="dots">${dots(i)}</div>`;
 await pg.setContent(`<html><body><style>${css}</style>${body}</body></html>`);await pg.waitForTimeout(400);
 await pg.screenshot({path:`${out}/0${i+1}.jpg`,type:'jpeg',quality:92});}
 await b.close()})();
