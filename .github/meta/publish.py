@@ -44,7 +44,7 @@ PAGE_ID = "1163345373534617"  # Facebook Page "Mode.parano"
 # (until then the Page is searched in /me/accounts by an Instagram username containing "parano" that is not the FR one).
 ACCOUNTS = {
     "fr": {"page_id": PAGE_ID, "ig_username": IG_USERNAME},
-    "en": {"page_id": None, "ig_username": None},
+    "en": {"page_id": None, "ig_username": "modeparano.en"},
 }
 SECRETS = []  # every token value, masked in errors
 ROOT = pathlib.Path(os.environ.get("PUBLISH_DIR") or pathlib.Path(__file__).resolve().parent)
