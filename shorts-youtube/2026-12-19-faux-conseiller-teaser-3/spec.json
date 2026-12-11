@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-19-faux-conseiller-teaser-3",
+ "musique": "Liftoff",
+ "beats": [
+  {
+   "duree": 3.0,
+   "kicker": "DEMAIN, 18H15",
+   "lignes": [
+    "Le *dossier* complet",
+    "est sur YouTube"
+   ],
+   "taille": 104
+  },
+  {
+   "duree": 3.4,
+   "kicker": "LE RÉFLEXE",
+   "lignes": [
+    "On t'appelle",
+    "de ta banque ?"
+   ],
+   "taille": 112
+  },
+  {
+   "duree": 3.2,
+   "kicker": "1",
+   "lignes": [
+    "*Raccroche.*"
+   ],
+   "sous": [
+    "Sans discuter."
+   ],
+   "taille": 130
+  },
+  {
+   "duree": 3.6,
+   "kicker": "2",
+   "lignes": [
+    "Ne valide *rien*",
+    "dans ton appli"
+   ],
+   "sous": [
+    "Pas pendant l'appel."
+   ],
+   "taille": 104
+  },
+  {
+   "duree": 3.8,
+   "kicker": "3",
+   "lignes": [
+    "*Rappelle* toi-même"
+   ],
+   "sous": [
+    "Avec le numéro au dos",
+    "de ta carte."
+   ],
+   "taille": 104
+  },
+  {
+   "duree": 4.6,
+   "kicker": "DOSSIER N° 001",
+   "lignes": [
+    "Demain, 18h15",
+    "sur *YouTube*"
+   ],
+   "sous": [
+    "La checklist gratuite",
+    "est dans ma bio."
+   ],
+   "sceau": true,
+   "taille": 104
+  }
+ ]
+}

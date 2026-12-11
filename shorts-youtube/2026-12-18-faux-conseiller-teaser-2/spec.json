@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-18-faux-conseiller-teaser-2",
+ "musique": "Eclipse",
+ "beats": [
+  {
+   "duree": 3.2,
+   "kicker": "À SAVOIR",
+   "lignes": [
+    "4 phrases qu'un",
+    "vrai conseiller",
+    "ne dira *jamais*"
+   ],
+   "taille": 100
+  },
+  {
+   "duree": 3.4,
+   "kicker": "PHRASE 1",
+   "lignes": [
+    "« Donne-moi le *code*",
+    "reçu par SMS. »"
+   ],
+   "taille": 96
+  },
+  {
+   "duree": 3.4,
+   "kicker": "PHRASE 2",
+   "lignes": [
+    "« *Valide* cette opération",
+    "pour l'annuler. »"
+   ],
+   "taille": 96
+  },
+  {
+   "duree": 3.4,
+   "kicker": "PHRASE 3",
+   "lignes": [
+    "« Vire ton argent",
+    "sur un compte *sécurisé*. »"
+   ],
+   "taille": 92
+  },
+  {
+   "duree": 3.4,
+   "kicker": "PHRASE 4",
+   "lignes": [
+    "« *Installe* ce logiciel",
+    "pour que je t'aide. »"
+   ],
+   "taille": 96
+  },
+  {
+   "duree": 3.8,
+   "lignes": [
+    "Tu l'entends ?",
+    "*Raccroche.*"
+   ],
+   "tampon": "FAUX CONSEILLER",
+   "taille": 120
+  },
+  {
+   "duree": 4.4,
+   "kicker": "DOSSIER N° 001",
+   "lignes": [
+    "Dimanche 20/12",
+    "sur *YouTube*"
+   ],
+   "sous": [
+    "La checklist gratuite",
+    "est dans ma bio."
+   ],
+   "sceau": true,
+   "taille": 104
+  }
+ ]
+}
