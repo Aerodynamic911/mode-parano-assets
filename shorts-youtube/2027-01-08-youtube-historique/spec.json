@@ -1,0 +1,11 @@
+{
+ "slug": "youtube-historique",
+ "musique": "Apogee",
+ "beats": [
+  {"duree": 3.0, "kicker": "REGLAGE 30 S", "lignes": ["YouTube garde", "tout ce que tu *regardes*"]},
+  {"duree": 3.5, "num": 1, "lignes": ["Mets l'*historique*", "en pause"], "sous": ["myactivity.google.com/product/youtube", "puis Commandes, Désactiver."]},
+  {"duree": 3.5, "num": 2, "lignes": ["Garde tes *abonnements*", "privés"], "sous": ["Photo de profil, Paramètres,", "Confidentialité."]},
+  {"duree": 3.5, "num": 3, "lignes": ["Règle tes *playlists*"], "sous": ["« Non répertoriée » : toute personne", "avec le lien peut la voir."]},
+  {"duree": 4.5, "lignes": ["Tu l'avais *déjà* fait ?"], "sous": ["Dis-le en commentaire ↓", "La checklist gratuite est dans ma bio"]}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "slug": "revente-apres-noel",
+ "musique": "Overload",
+ "beats": [
+  {"duree": 3.0, "kicker": "ARNAQUE", "lignes": ["Tu revends un cadeau", "de *Noël* ?"]},
+  {"duree": 3.5, "num": 1, "lignes": ["Reste dans la", "*messagerie* de l'appli"], "sous": ["Passer sur WhatsApp ou par e-mail :", "signal d'alerte."]},
+  {"duree": 3.5, "num": 2, "lignes": ["Ne clique *pas* sur", "son lien de paiement"], "sous": ["Vérifie les paiements", "depuis ton appli."]},
+  {"duree": 3.5, "num": 3, "lignes": ["Ne donne *jamais*", "un code reçu par SMS"], "sous": ["Il ne se communique", "à personne."]},
+  {"duree": 4.5, "lignes": ["Déjà croisé un", "*faux acheteur* ?"], "sous": ["Raconte en commentaire ↓", "La checklist gratuite est dans ma bio"]}
+ ]
+}
