@@ -6,7 +6,7 @@
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
-  "triggers": { "crons": ["* * * * *"] },
+  // Pas de cron ici : le compte Cloudflare gratuit est limité à 5 crons. Le top à la minute vient de mp-flows-dm (TICK_URL3 -> POST /tick).
   "d1_databases": [
     { "binding": "DB", "database_name": "mp-publisher", "database_id": "REMPLI_AU_DEPLOIEMENT" }
   ],
