@@ -20,7 +20,10 @@ async function setState(env, job, phase, data) {
 }
 async function finish(env, name, base, res, error) {
   const out = { job: name, ...base, ...res, status: error ? "error" : "ok", ...(error ? { error: clean(env, error) } : {}), finished: nowIso() };
-  await env.DB.prepare("INSERT OR REPLACE INTO results (job, status, body, finished) VALUES (?, ?, ?, ?)").bind(name, out.status, JSON.stringify(out), out.finished).run();
+  await env.DB.batch([
+    env.DB.prepare("INSERT OR REPLACE INTO results (job, status, body, finished) VALUES (?, ?, ?, ?)").bind(name, out.status, JSON.stringify(out), out.finished),
+    env.DB.prepare("UPDATE state SET phase = 'done', updated = ? WHERE job = ?").bind(out.finished, name),
+  ]);
   return out;
 }
 

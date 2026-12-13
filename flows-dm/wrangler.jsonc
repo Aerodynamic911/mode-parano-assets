@@ -7,6 +7,7 @@
   "workers_dev": true,
   "triggers": { "crons": ["*/10 * * * *", "* * * * *"] },
   "vars": {
+    "RESULTS_URL": "https://mp-publisher.benichoujulien.workers.dev/results",
     "IG_USER_ID": "17841448188647170",
     "PAGE_ID": "1163345373534617",
     "APP_ID": "1485833153193181",
