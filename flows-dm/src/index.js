@@ -29,6 +29,9 @@ export default {
     // Deuxième Worker de la même appli (compte Instagram anglais, 11/12/2026).
     if (env.TICK_URL2) ctx.waitUntil(fetch(`${env.TICK_URL2}?cron=${encodeURIComponent(ev.cron)}`, { method: "POST", headers: { "x-tick": await tickSig(env, 0) } })
       .catch((e) => log(env, { type: "error", detail: "top compte EN : " + String(e).slice(0, 200) })));
+    // Troisième top : le Worker de publication mp-publisher (publisher/), sans cron à lui (limite de 5 crons du compte gratuit).
+    if (env.TICK_URL3 && ev.cron === "* * * * *") ctx.waitUntil(fetch(env.TICK_URL3, { method: "POST" })
+      .catch((e) => log(env, { type: "error", detail: "top publisher : " + String(e).slice(0, 200) })));
     return runCron(ev.cron, env, ctx);
   },
 };

@@ -105,8 +105,15 @@ export async function tick(env) {
 
 export default {
   async scheduled(ev, env, ctx) { ctx.waitUntil(tick(env)); },
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const u = new URL(req.url);
+    if (u.pathname === "/tick" && req.method === "POST") {   // top à la minute envoyé par mp-flows-dm ; sans danger si appelé par un autre (au plus 1 passage / 20 s, claims en D1)
+      const row = await env.DB.prepare("SELECT v FROM kv WHERE k = 'last_tick'").first();
+      if (row && Date.now() - Number(row.v) < 20_000) return new Response("trop tôt", { status: 429 });
+      await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v) VALUES ('last_tick', ?)").bind(String(Date.now())).run();
+      ctx.waitUntil(tick(env));
+      return new Response("ok");
+    }
     const m = u.pathname.match(/^\/results\/(.+)$/);
     if (m) {
       const name = decodeURIComponent(m[1]);
