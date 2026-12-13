@@ -51,6 +51,7 @@ async function handleMeta(env, entry, st) {
   const data = st ? JSON.parse(st.data || "{}") : {};
   if (!data.since) data.since = Date.now();
   const account = job.account || "fr";
+  let publishing = false;
   try {
     const { token } = await meta.pageToken(env, account);
     const id = await meta.identity(token, account);
@@ -63,11 +64,18 @@ async function handleMeta(env, entry, st) {
     if (!data.ready || (at && Date.now() < at)) return;       // on attend l'heure exacte (minuteur suivant)
     const r = await env.DB.prepare("UPDATE state SET phase = 'publishing', updated = ? WHERE job = ? AND phase = 'prepared'").bind(nowIso(), name).run();
     if (r.meta.changes !== 1) return;
+    publishing = true;
     const late = at ? Math.floor((Date.now() - at) / 1000) : 0;
     const out = await meta.igPublish(token, id.ig_id, job, data);
     if (late > 60) out.late_by_s = late;
     await finish(env, name, base, out);
   } catch (e) {
+    // Erreur pendant la préparation (avant l'appel qui publie) : jusqu'à 3 nouveaux essais, minute après minute (13/12 : erreur Meta 2207032 isolée).
+    if (!publishing && (data.attempts || 0) < 3) {
+      const keep = { since: data.since, attempts: (data.attempts || 0) + 1, last_error: clean(env, e.message).slice(0, 300) };
+      await setState(env, name, "preparing", keep);
+      return;
+    }
     await finish(env, name, base, {}, e.message);
   }
 }

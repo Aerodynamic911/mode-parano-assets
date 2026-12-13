@@ -147,7 +147,11 @@ export async function igPrepare(token, igId, job, data) {
     return s.status_code === "FINISHED";
   };
   if (!data.cid && t === "carousel") {
-    if (!data.kids) data.kids = await Promise.all(job.image_urls.map((u) => call("POST", `${igId}/media`, token, { image_url: u, is_carousel_item: "true" }).then((r) => r.id)));
+    if (!data.kids) {   // une par une, comme l'ancien outil (13/12 : l'envoi en parallèle a eu l'erreur Meta 2207032)
+      const kids = [];
+      for (const u of job.image_urls) kids.push((await call("POST", `${igId}/media`, token, { image_url: u, is_carousel_item: "true" })).id);
+      data.kids = kids;
+    }
     const done = await Promise.all(data.kids.map(status));
     if (!done.every(Boolean)) return data;
     data.cid = (await call("POST", `${igId}/media`, token, { media_type: "CAROUSEL", children: data.kids.join(","), caption: job.caption || "" })).id;
