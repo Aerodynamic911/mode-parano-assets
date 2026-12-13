@@ -217,6 +217,8 @@ def main():
         rp = RESULTS / jp.name
         if rp.exists():
             continue
+        if json.loads(jp.read_text()).get("via") == "worker":
+            continue  # sent by the Cloudflare Worker mp-publisher (publisher/), never here
         print(f"job {jp.name}", flush=True)
         res = run(jp)
         rp.write_text(json.dumps(res, indent=2, ensure_ascii=False) + "\n")

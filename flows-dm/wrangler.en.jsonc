@@ -10,6 +10,7 @@
   "triggers": { "crons": [] }, // pas de cron (limite de 5 du compte gratuit) : mp-flows-dm envoie le top sur /tick
   "vars": {
     "NAME": "Mode Parano EN",
+    "RESULTS_URL": "https://mp-publisher.benichoujulien.workers.dev/results",
     "IG_USER_ID": "17841452517854984",
     "PAGE_ID": "1552622031263642",
     "APP_ID": "1485833153193181",
