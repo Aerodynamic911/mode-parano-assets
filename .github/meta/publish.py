@@ -345,6 +345,8 @@ def main():
         if (RESULTS / jp.name).exists():
             continue
         job = json.loads(jp.read_text())
+        if job.get("via") == "worker":
+            continue  # published by the Cloudflare Worker mp-publisher (publisher/), never here
         if due(job):
             todo.append(((job.get("network") == "instagram" and job.get("type") != "check"), when(job) or NOW(), jp.name, jp))
         else:

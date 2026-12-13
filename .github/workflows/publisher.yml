@@ -1,0 +1,56 @@
+name: Publisher Cloudflare (Mode Parano)
+# Déploie le Worker mp-publisher (publisher/) : il publie Instagram, Facebook et YouTube avec un minuteur à la minute.
+# Les jobs "via": "worker" (.github/meta/jobs et .github/publish/jobs) sont rangés dans le Worker à chaque déploiement.
+# Les jetons passent de GitHub à Cloudflare ICI, sans jamais être affichés (secrets du dépôt : META_PUBLISH_TOKEN_MP, YT_UPLOAD_*).
+# Secrets du dépôt (rangés par Julien) : CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID.
+on:
+  pull_request:
+    paths: ["publisher/**", ".github/meta/jobs/**", ".github/publish/jobs/**", ".github/workflows/publisher.yml"]
+  push:
+    branches: [main]
+    paths: ["publisher/**", ".github/meta/jobs/**", ".github/publish/jobs/**", ".github/workflows/publisher.yml"]
+  workflow_dispatch:
+concurrency: { group: publisher-deploy, cancel-in-progress: false }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node publisher/build.mjs --check
+      - run: node --test publisher/test/build.test.mjs
+  deploy:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: publisher } }
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      META_PUBLISH_TOKEN_MP: ${{ secrets.META_PUBLISH_TOKEN_MP }}
+      YT_UPLOAD_CLIENT_ID: ${{ secrets.YT_UPLOAD_CLIENT_ID }}
+      YT_UPLOAD_CLIENT_SECRET: ${{ secrets.YT_UPLOAD_CLIENT_SECRET }}
+      YT_UPLOAD_REFRESH_TOKEN: ${{ secrets.YT_UPLOAD_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Secrets Cloudflare présents ?
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::secret CLOUDFLARE_API_TOKEN manquant"; exit 1; }
+          test -n "$CLOUDFLARE_ACCOUNT_ID" || { echo "::error::secret CLOUDFLARE_ACCOUNT_ID manquant"; exit 1; }
+      - name: Base D1 (créée si absente)
+        run: |
+          ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="mp-publisher") | .uuid')
+          if [ -z "$ID" ]; then npx --yes wrangler@4 d1 create mp-publisher >/dev/null; ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="mp-publisher") | .uuid'); fi
+          sed -i "s/REMPLI_AU_DEPLOIEMENT/$ID/" wrangler.jsonc
+          npx --yes wrangler@4 d1 execute mp-publisher --remote --file schema.sql --yes
+      - name: Déploiement
+        run: npx --yes wrangler@4 deploy
+      - name: Jetons de GitHub vers Cloudflare (valeurs jamais affichées)
+        run: |
+          for n in META_PUBLISH_TOKEN_MP YT_UPLOAD_CLIENT_ID YT_UPLOAD_CLIENT_SECRET YT_UPLOAD_REFRESH_TOKEN; do
+            v="${!n}"
+            if [ -n "$v" ]; then printf %s "$v" | npx --yes wrangler@4 secret put "$n" >/dev/null && echo "secret $n rangé"; else echo "::warning::secret $n vide dans GitHub"; fi
+          done
