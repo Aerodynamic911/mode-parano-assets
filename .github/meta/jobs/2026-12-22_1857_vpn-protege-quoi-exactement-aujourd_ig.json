@@ -45,5 +45,6 @@
       "meta-api/2026-12-23_1230_vpn-protege-quoi-exactement-aujourd_ig/07.jpeg"
     ]
   ],
-  "flow_keyword": "TUNNEL"
+  "flow_keyword": "TUNNEL",
+  "via": "worker"
 }

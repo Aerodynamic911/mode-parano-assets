@@ -45,5 +45,6 @@
       "meta-api/2026-12-30_1230_tes-fichiers-dans-cloud-les_ig/07.jpeg"
     ]
   ],
-  "flow_keyword": "COFFRE"
+  "flow_keyword": "COFFRE",
+  "via": "worker"
 }
