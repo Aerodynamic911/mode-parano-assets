@@ -1,5 +1,7 @@
 name: Meta publish (Mode Parano)
 
+# SECOURS SEULEMENT depuis le 14/12/2026 : la publication normale est faite par le Worker Cloudflare mp-publisher (publisher/). Plus aucun cron ici.
+# Pour utiliser GitHub en secours : retirer "via": "worker" du job, puis Run workflow. La garde anti-doublon (même légende < 12 h) reste active.
 # Publishes the job files of .github/meta/jobs/ (branch main) that have no result
 # yet in .github/meta/results/: Facebook Page + Instagram @mode.parano, with the
 # Meta Graph API (app "Channel Publisher"). TikTok and Pinterest stay on Metricool.
@@ -11,10 +13,6 @@ name: Meta publish (Mode Parano)
 # A new Instagram slot needs a new cron line (35 min before, IG_LEAD_MIN = 45).
 # Pushes made by Claude do not start workflows: Claude starts it with "Run workflow" (dispatch).
 on:
-  schedule:
-    - cron: "55 10 * * *"   # 12:30 Paris slot
-    - cron: "17 17 * * *"   # 18:52 (Reels) and 18:57 (carousels) Paris slots
-    - cron: "25 0 * * *"    # 01:00Z = 02:00 Paris = 20:00 New York (winter): US prime time, English account (@modeparano.en)
   push:
     branches: [main]
     paths:

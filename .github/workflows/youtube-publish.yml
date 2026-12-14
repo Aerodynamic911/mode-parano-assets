@@ -1,13 +1,13 @@
 name: YouTube publish (Mode Parano)
 
+# SECOURS SEULEMENT depuis le 14/12/2026 : les envois normaux sont faits par le Worker Cloudflare mp-publisher (publisher/). Plus de cron.
+# Pour utiliser GitHub en secours : retirer "via": "worker" du job.
 # Sends every job of .github/publish/jobs/ (branch main) that has no result
 # yet in .github/publish/results/, then commits the result on main.
 # Pushes made by Claude do not start workflows, so this also runs every hour
 # (and can be started by hand with "Run workflow").
 # Only .github/ is checked out: the videos are downloaded by their raw URL.
 on:
-  schedule:
-    - cron: "13 * * * *"
   push:
     branches: [main]
     paths:
