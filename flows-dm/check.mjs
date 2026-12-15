@@ -1,7 +1,7 @@
 // Vérifie flows.json (lancé par le workflow à chaque changement).
 import fs from "node:fs";
 import { checkConfig } from "./src/logic.js";
-// node flows-dm/check.mjs [solauw]
+// node flows-dm/check.mjs [en]
 const sub = process.argv[2];
 const cfg = JSON.parse(fs.readFileSync(new URL(sub ? `./${sub}/flows.json` : "./flows.json", import.meta.url)));
 const errs = checkConfig(cfg);

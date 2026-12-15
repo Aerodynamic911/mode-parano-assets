@@ -16,7 +16,7 @@ il reçoit, 2 à 3 minutes après, un DM avec le texte et le lien écrit en clai
 - Adresse du webhook à donner à Meta : `https://mp-flows-dm.<compte>.workers.dev/webhook` (champs Instagram : `comments`, `messages`, `messaging_postbacks`).
 - Test local : `node --test test/logic.test.mjs` et `node check.mjs`.
 
-## Réglages communs MP + Solauw
+## Réglages communs MP (copiés en lecture seule chez Solauw)
 
 `communs.json` : **un seul réglage** pour les deux outils (demande de Julien, 09/12/2026) : délais au hasard comptés depuis le commentaire (réponse publique 20 s-2 min, DM 2-3 min) et `direct_link` = `"texte"` (le 1er DM contient le texte puis le lien écrit en clair, rien à cliquer avant). **Ne se modifie que depuis le projet Mode Parano** (consigne de Julien). `build.mjs` le recopie dans les deux `flows.json` ; `delays` et `direct_link` sont refusés dans un `_reglages.json`.
 
@@ -38,12 +38,9 @@ Depuis le 09/12/2026, **plus aucun flow dans Metricool** (décision de Julien). 
 3. `node flows-dm/build.mjs` puis `node flows-dm/build.mjs --check` et `node flows-dm/check.mjs` (doivent dire OK).
 4. Branche, commit (`flows/*.json` + `flows.json`), PR vers `main`, fusion une fois les vérifications au vert. Le Worker lit `flows.json` sur `main` (1 min de cache) : rien à déployer. Contrôle : `/health` (nombre de flows, erreurs).
 
-## Solauw Sound (@solauw_sound) : Worker `ss-flows-dm`
+## Solauw Sound (@solauw_sound)
 
-Même code, deuxième Worker (`wrangler.solauw.jsonc`), réglages dans `flows-dm/solauw/flows/` (textes en anglais), `node flows-dm/build.mjs solauw` puis `node flows-dm/check.mjs solauw`.
-- L'appli Meta (Channel Publisher) n'a qu'UNE adresse de webhook : celle de `mp-flows-dm`. Il renvoie tels quels à `ss-flows-dm` les événements du compte Solauw (`FORWARD_URL`, `FORWARD_IDS`). `ss-flows-dm` n'inscrit jamais de webhook (pas de `PUBLIC_WEBHOOK`).
-- Flows des playlists : NEON (Neon Nights), XMAS (Synthwave Christmas), WINTER (Winter Deep House), avec `auto_link: "all"` : chaque post Instagram Solauw dont la légende dit « Comment NEON » (etc.) est relié tout seul.
-- Secrets Cloudflare de `ss-flows-dm` (Julien) : `META_TOKEN` (jeton avec les droits instagram_basic, instagram_manage_comments, instagram_manage_messages, pages_manage_metadata, page Solauw Sound), `APP_SECRET` (même valeur que pour mp-flows-dm). Contrôle : `https://ss-flows-dm.benichoujulien.workers.dev/health`.
+Depuis le 15/12/2026, les flows et le Worker `ss-flows-dm` de Solauw vivent dans le dépôt `solauw-sound-stats` (`flows-dm/`), avec leur propre déploiement et leur propre minuteur. Rien de Solauw ici. `mp-flows-dm` renvoie encore à `ss-flows-dm` les événements du compte Solauw (`FORWARD_URL`, `FORWARD_IDS`) tant que Solauw n'a pas son propre webhook Meta.
 
 ## Compte Instagram anglais de mode.parano : Worker `mpen-flows-dm` (en préparation, 11/12/2026)
 
