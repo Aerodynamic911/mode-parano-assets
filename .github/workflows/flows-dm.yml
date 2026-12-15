@@ -1,12 +1,13 @@
-name: Flows DM Instagram (Mode Parano)
-# Vérifie flows.json et le code ; sur main, déploie le Worker mp-flows-dm sur Cloudflare.
+name: Flows DM Solauw (ss-flows-dm)
+# 15/12/2026 : les Workers mp-flows-dm et mpen-flows-dm (Mode Parano) sont déployés depuis mode-parano-stats (.github/workflows/flows-dm-mp.yml).
+# Ici reste SEULEMENT le Worker Solauw ss-flows-dm, en attendant que le projet Solauw Sound le reprenne dans solauw-sound-stats.
 # Secrets du dépôt (rangés par Julien) : CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID.
 on:
   pull_request:
     paths: ["flows-dm/**", ".github/workflows/flows-dm.yml"]
   push:
     branches: [main]
-    paths: ["flows-dm/src/**", "flows-dm/wrangler.jsonc", "flows-dm/wrangler.solauw.jsonc", "flows-dm/wrangler.en.jsonc", "flows-dm/schema.sql", ".github/workflows/flows-dm.yml"]
+    paths: ["flows-dm/src/**", "flows-dm/wrangler.solauw.jsonc", "flows-dm/schema.sql"]
   workflow_dispatch:
 concurrency: { group: flows-dm-deploy, cancel-in-progress: false }
 jobs:
@@ -39,14 +40,6 @@ jobs:
         run: |
           test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::secret CLOUDFLARE_API_TOKEN manquant"; exit 1; }
           test -n "$CLOUDFLARE_ACCOUNT_ID" || { echo "::error::secret CLOUDFLARE_ACCOUNT_ID manquant"; exit 1; }
-      - name: Base D1 (créée si absente)
-        run: |
-          ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="mp-flows-dm") | .uuid')
-          if [ -z "$ID" ]; then npx --yes wrangler@4 d1 create mp-flows-dm >/dev/null; ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="mp-flows-dm") | .uuid'); fi
-          sed -i "s/REMPLI_AU_DEPLOIEMENT/$ID/" wrangler.jsonc
-          npx --yes wrangler@4 d1 execute mp-flows-dm --remote --file schema.sql --yes
-      - name: Déploiement
-        run: npx --yes wrangler@4 deploy
       - name: Base D1 Solauw (créée si absente)
         run: |
           ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="ss-flows-dm") | .uuid')
@@ -55,11 +48,3 @@ jobs:
           npx --yes wrangler@4 d1 execute ss-flows-dm --remote --file schema.sql --yes -c wrangler.solauw.jsonc
       - name: Déploiement Solauw (ss-flows-dm)
         run: npx --yes wrangler@4 deploy -c wrangler.solauw.jsonc
-      - name: Base D1 compte EN (créée si absente)
-        run: |
-          ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="mpen-flows-dm") | .uuid')
-          if [ -z "$ID" ]; then npx --yes wrangler@4 d1 create mpen-flows-dm >/dev/null; ID=$(npx --yes wrangler@4 d1 list --json | jq -r '.[] | select(.name=="mpen-flows-dm") | .uuid'); fi
-          sed -i "s/REMPLI_AU_DEPLOIEMENT/$ID/" wrangler.en.jsonc
-          npx --yes wrangler@4 d1 execute mpen-flows-dm --remote --file schema.sql --yes -c wrangler.en.jsonc
-      - name: Déploiement compte EN (mpen-flows-dm)
-        run: npx --yes wrangler@4 deploy -c wrangler.en.jsonc
