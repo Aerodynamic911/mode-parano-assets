@@ -3,12 +3,9 @@ name: Publisher Cloudflare (Mode Parano)
 # Les jobs "via": "worker" (.github/meta/jobs et .github/publish/jobs) sont rangés dans le Worker à chaque déploiement.
 # Les jetons passent de GitHub à Cloudflare ICI, sans jamais être affichés (secrets du dépôt : META_PUBLISH_TOKEN_MP, YT_UPLOAD_*).
 # Secrets du dépôt (rangés par Julien) : CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID.
+# DÉPLOIEMENT TRANSFÉRÉ le 15/12/2026 à mode-parano-stats (publication/publisher/, workflow publisher-mp.yml). Ici, plus rien ne se déclenche seul :
+# ne PAS lancer ce workflow à la main, il redéploierait l'ancienne liste de jobs.
 on:
-  pull_request:
-    paths: ["publisher/**", ".github/meta/jobs/**", ".github/publish/jobs/**", ".github/workflows/publisher.yml"]
-  push:
-    branches: [main]
-    paths: ["publisher/**", ".github/meta/jobs/**", ".github/publish/jobs/**", ".github/workflows/publisher.yml"]
   workflow_dispatch:
 concurrency: { group: publisher-deploy, cancel-in-progress: false }
 jobs:
