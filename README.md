@@ -1,8 +1,8 @@
-# mode-parano-assets
+# mode-parano-media
 
 Bibliothèque de TOUS les contenus de mode.parano, rangés par réseau. Dépôt public : n'y mettre que du contenu
 déjà publié ou prêt à l'être. RÈGLE (Julien, 15/11/2026) : on ne supprime rien ; chaque contenu créé reste ici.
-Metricool lit les fichiers par leur adresse https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/<chemin>.
+Les publications (Instagram, YouTube) lisent les fichiers par leur adresse https://raw.githubusercontent.com/Aerodynamic911/mode-parano-assets/main/<chemin>.
 
 | Dossier | Contenu |
 |---|---|
@@ -16,3 +16,9 @@ Metricool lit les fichiers par leur adresse https://raw.githubusercontent.com/Ae
 
 Facebook n'a pas de dossier propre : il réutilise les carrousels Instagram.
 Les vidéos TikTok déjà publiées avant le 15/11/2026 n'ont pas été conservées ici (fichiers non récupérés).
+
+## Plus de code ici (16/12/2026)
+Ce dépôt ne contient plus que des médias publics. Le code de publication (Worker `mp-publisher`), les jobs et résultats, et les flows DM
+(Workers `mp-flows-dm` / `mpen-flows-dm`) vivent dans le dépôt privé `mode-parano-stats` (`publication/` et `flows-dm/`).
+Les dossiers `meta-api/` (images et vidéos des posts) restent ici : leurs adresses publiques sont utilisées par Instagram.
+Facebook, TikTok et Pinterest sont arrêtés (11/12/2026) ; leurs dossiers restent en archive.
