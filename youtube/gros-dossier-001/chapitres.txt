@@ -1,13 +1,13 @@
 0:00 L'appel
-0:48 Le scénario
-1:58 Pourquoi ça marche
-2:58 Un appel type
-3:56 Tes informations
-4:59 Les variantes
-5:39 Les phrases interdites
-6:13 Le réflexe
-7:00 Les erreurs
-7:48 Si tu as validé
-9:06 Les questions
-10:20 Tes proches
-10:46 La fin
+0:30 Le scénario
+1:23 Pourquoi ça marche
+2:09 Un appel type
+2:51 Tes informations
+3:36 Les variantes
+4:05 Les phrases interdites
+4:28 Le réflexe
+4:58 Les erreurs
+5:31 Si tu as validé
+6:32 Les questions
+7:23 Tes proches
+7:38 La fin
