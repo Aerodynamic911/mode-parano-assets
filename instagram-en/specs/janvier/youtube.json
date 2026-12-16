@@ -1,0 +1,76 @@
+{
+ "lang": "en",
+ "dossier_no": "010",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "5 SETTINGS, 5 MINUTES",
+   "titre": [
+    "What your YouTube",
+    "says about *you*."
+   ],
+   "sous": "What's visible on your account, and to whom.",
+   "tampon": "TONIGHT"
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 1",
+   "titre": [
+    "Keep your",
+    "*subscriptions* private"
+   ],
+   "corps": [
+    "On a computer: profile picture, Settings, Privacy, then check “Keep all my subscriptions private”."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 2",
+   "titre": [
+    "Check your *likes*",
+    "and saved playlists"
+   ],
+   "corps": [
+    "YouTube's help page “Hide or show likes & saved playlists” explains how to choose who sees them."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 3",
+   "titre": [
+    "Make playlists *private*"
+   ],
+   "corps": [
+    "A playlist can be Public, Unlisted or Private. Private is visible only to you."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 4",
+   "titre": [
+    "“Unlisted” is *not* private"
+   ],
+   "corps": [
+    "An unlisted playlist is still reachable by anyone who has the link."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 5",
+   "titre": [
+    "Careful with",
+    "*subscriber-only* chats"
+   ],
+   "corps": [
+    "If you comment there, other viewers can see that you subscribe to the channel."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *YOUTUBE*"
+   ],
+   "sous": "and I'll DM you the YouTube settings guide."
+  }
+ ]
+}

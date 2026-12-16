@@ -1,0 +1,73 @@
+{
+ "lang": "en",
+ "dossier_no": "016",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "5 SETTINGS, 5 MINUTES",
+   "titre": [
+    "Your Google account",
+    "knows *a lot*."
+   ],
+   "sous": "5 settings to take back control.",
+   "tampon": "TONIGHT"
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 1",
+   "titre": [
+    "Run the *Security Checkup*"
+   ],
+   "corps": [
+    "At myaccount.google.com, Security: signed-in devices, third-party apps and recovery options."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 2",
+   "titre": [
+    "Turn on *2-Step Verification*"
+   ],
+   "corps": [
+    "Even better: create a passkey so you can sign in with your fingerprint or face."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 3",
+   "titre": [
+    "*Auto-delete* your activity"
+   ],
+   "corps": [
+    "In Data & privacy, set auto-delete (3, 18 or 36 months) instead of keeping everything."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 4",
+   "titre": [
+    "Check your *location*"
+   ],
+   "corps": [
+    "See whether Location History (Timeline) is on, and delete what you don't want to keep."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 5",
+   "titre": [
+    "Reduce *ad personalization*"
+   ],
+   "corps": [
+    "In My Ad Center, turn off ad personalization."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *GOOGLE*"
+   ],
+   "sous": "and I'll DM you the Google account settings guide."
+  }
+ ]
+}

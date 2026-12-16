@@ -1,0 +1,76 @@
+{
+ "lang": "en",
+ "dossier_no": "014",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "MYTH",
+   "titre": [
+    "A VPN won't make",
+    "you *anonymous*."
+   ],
+   "sous": "What it hides, and what it doesn't.",
+   "tampon": "BUSTED"
+  },
+  {
+   "type": "piece",
+   "kicker": "IT HIDES",
+   "titre": [
+    "Your traffic on",
+    "*public Wi-Fi*"
+   ],
+   "corps": [
+    "Station, hotel, café: other users of the network can no longer read it."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "IT HIDES",
+   "titre": [
+    "The sites you visit,",
+    "from your *provider*"
+   ],
+   "corps": [
+    "Your internet provider no longer sees what you do."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "IT DOESN'T HIDE",
+   "titre": [
+    "Who you are when",
+    "you're *signed in*"
+   ],
+   "corps": [
+    "If you're signed in to Google, Instagram or Facebook, the platform still knows who you are."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "IT DOESN'T STOP",
+   "titre": [
+    "*Scams* and malware"
+   ],
+   "corps": [
+    "Phishing and malware you install yourself: vigilance and two-factor authentication work better."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "WATCH OUT",
+   "titre": [
+    "*Free* VPNs"
+   ],
+   "corps": [
+    "A free service has to pay for its servers. Sometimes it does so by selling your data."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *VPN*"
+   ],
+   "sous": "and I'll DM you the guide: when a VPN is worth it, and when it isn't."
+  }
+ ]
+}

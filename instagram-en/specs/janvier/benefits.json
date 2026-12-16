@@ -1,0 +1,70 @@
+{
+ "lang": "en",
+ "dossier_no": "013",
+ "episode": 3,
+ "kicker": "FAKE GOVERNMENT TEXT",
+ "titre": [
+  "This text is *fake.*",
+  "Find out why."
+ ],
+ "doc": {
+  "type": "sms",
+  "entete": [
+   [
+    "From",
+    "+1 555 0177"
+   ]
+  ],
+  "lignes": [
+   {
+    "t": "Your new health insurance card is ready.",
+    "indice": 1
+   },
+   {
+    "t": "Update your details before it expires:"
+   },
+   {
+    "t": "health-card-update.example/renew",
+    "indice": 2
+   },
+   {
+    "t": "Last reminder: you have 24 hours.",
+    "indice": 3
+   }
+  ]
+ },
+ "indices": [
+  {
+   "n": 1,
+   "titre": "A card you never asked for",
+   "texte": "Health insurance bodies don't update cards through a text link. Contact them yourself."
+  },
+  {
+   "n": 2,
+   "titre": "An almost-official address",
+   "texte": "It looks like the real site without being it. A fake page copies the real one."
+  },
+  {
+   "n": 3,
+   "titre": "A deadline",
+   "texte": "“Last reminder”, “24 hours”: pressure to act before you think."
+  }
+ ],
+ "reflexe": {
+  "titre": [
+   "The *reflex*"
+  ],
+  "etapes": [
+   "Don't open the link.",
+   "Go to the official site or app yourself.",
+   "Give no details, SMS code or ID number before checking."
+  ],
+  "tampon": "BUSTED"
+ },
+ "cta": {
+  "titre": [
+   "Comment *BENEFITS*"
+  ],
+  "sous": "and I'll DM you the fake-government-text guide."
+ }
+}

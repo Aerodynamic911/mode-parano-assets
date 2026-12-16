@@ -1,0 +1,73 @@
+{
+ "lang": "en",
+ "dossier_no": "019",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CLICKED?",
+   "titre": [
+    "You clicked.",
+    "*Now what?*"
+   ],
+   "sous": "Clicking isn't always enough to get trapped. What matters is what you typed next.",
+   "tampon": "STAY CALM"
+  },
+  {
+   "type": "piece",
+   "kicker": "FIRST",
+   "titre": [
+    "Close the *page*"
+   ],
+   "corps": [
+    "Don't enter anything and close it immediately. If you typed nothing, you're probably fine."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "IF YOU TYPED",
+   "titre": [
+    "A *password*"
+   ],
+   "corps": [
+    "Change it right away, and on every service where you used it. Turn on two-factor."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "IF YOU GAVE",
+   "titre": [
+    "*Card* details"
+   ],
+   "corps": [
+    "Block your card immediately with your bank."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "IF YOU TYPED",
+   "titre": [
+    "*Nothing*"
+   ],
+   "corps": [
+    "Watch your accounts and messages for a few days. Be wary of the calls that follow."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "THE TRAP AFTER",
+   "titre": [
+    "The fake *“advisor”* call"
+   ],
+   "corps": [
+    "Days later, a fake bank advisor may call, sometimes showing your bank's number. Hang up."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *CLICKED*"
+   ],
+   "sous": "and I'll DM you the guide with every step, in order."
+  }
+ ]
+}
