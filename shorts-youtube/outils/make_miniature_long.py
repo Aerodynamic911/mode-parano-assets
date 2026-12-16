@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Miniature (1280x720) et fond d'écran de fin (1920x1080) d'une vidéo YouTube LONGUE, identité « Dossier confidentiel ».
 Usage : python3 make_miniature_long.py <dossier-de-sortie> [spec.json]   -> miniature-a.jpg, miniature-b.jpg, ecran-de-fin.png
-Sans spec, utilise le « Dossier n° 001 : faux conseiller bancaire ». Aucun logo de vraie banque. Lisible en petit : 3 à 5 mots."""
+Sans spec, utilise le « Dossier n° 002 : faux conseiller bancaire ». Aucun logo de vraie banque. Lisible en petit : 3 à 5 mots."""
 import json, pathlib, re, sys
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import dossier_theme as DT
 P, E, R, G = DT.PAPIER, DT.ENCRE, DT.ROUGE, DT.GRIS
 T, K, I = DT.police("titre"), DT.police("etiquette"), DT.police("texte")
-DEF = {"no": "001", "a": {"kicker": "FAUX CONSEILLER BANCAIRE", "l": ["Ta banque", "t'appelle ?"], "tampon": "RACCROCHE"},
-       "b": {"kicker": "LA MÉTHODE COMPLÈTE", "l": ["Il connaît", "ton *nom*."], "tampon": "DÉJOUÉ"}, "fin": "Dossier n° 001 : faux conseiller bancaire"}
+DEF = {"no": "002", "a": {"kicker": "FAUX CONSEILLER BANCAIRE", "l": ["Ta banque", "t'appelle ?"], "tampon": "RACCROCHE"},
+       "b": {"kicker": "LA MÉTHODE COMPLÈTE", "l": ["Il connaît", "ton *nom*."], "tampon": "DÉJOUÉ"}, "fin": "Dossier n° 002 : faux conseiller bancaire"}
 def parts(s): return [(p.strip("*"), p.startswith("*")) for p in re.findall(r"\*[^*]+\*|[^*]+", s)]
 def fond(w, h, pas):
     im = Image.new("RGB", (w, h), P); d = ImageDraw.Draw(im)
