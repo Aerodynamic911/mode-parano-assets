@@ -1,0 +1,70 @@
+{
+ "lang": "en",
+ "dossier_no": "004",
+ "episode": 2,
+ "kicker": "FAKE BUYER",
+ "titre": [
+  "This “buyer” is",
+  "a *trap.*"
+ ],
+ "doc": {
+  "type": "chat",
+  "entete": [
+   [
+    "Chat",
+    "“Buyer” on a marketplace"
+   ]
+  ],
+  "lignes": [
+   {
+    "t": "Hi! I'll take it at your price, no questions.",
+    "indice": 1
+   },
+   {
+    "t": "Can we talk on WhatsApp instead? This chat is glitchy.",
+    "indice": 2
+   },
+   {
+    "t": "I paid. Just cover the 15 insurance fee and I'll refund you.",
+    "indice": 3
+   },
+   {
+    "t": "Here is my proof of payment (screenshot)."
+   }
+  ]
+ },
+ "indices": [
+  {
+   "n": 1,
+   "titre": "No questions, no haggling",
+   "texte": "A buyer in a hurry who accepts everything is a warning sign."
+  },
+  {
+   "n": 2,
+   "titre": "They want to leave the platform",
+   "texte": "Off the platform, you lose its protection and its record of the chat."
+  },
+  {
+   "n": 3,
+   "titre": "You advance fees",
+   "texte": "A buyer never has to make you pay anything to buy your item."
+  }
+ ],
+ "reflexe": {
+  "titre": [
+   "The *reflex*"
+  ],
+  "etapes": [
+   "Stay in the platform's messaging. Never advance fees.",
+   "A screenshot is not money: check your real balance.",
+   "Send nothing until the payment has reached your account."
+  ],
+  "tampon": "BUSTED"
+ },
+ "cta": {
+  "titre": [
+   "Comment *BUYER*"
+  ],
+  "sous": "and I'll send you the selling-without-getting-scammed guide in a DM."
+ }
+}

@@ -23,6 +23,10 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "shorts-
 import dossier_theme as DT
 
 W, H, M = 1080, 1350, 90
+
+LABELS = {"fr": {"conf": "CONFIDENTIEL", "dossier": "DOSSIER N° ", "piece": "PIÈCE", "swipe": "SWIPE", "handle": "@mode.parano", "pc": "PIÈCE À CONVICTION N° ", "indices": "INDICES", "reflexe": "RÉFLEXE", "fin": "FIN", "deja": "DÉJOUÉ", "caviarde": "CODE CAVIARDÉ"},
+          "en": {"conf": "CONFIDENTIAL", "dossier": "CASE FILE No. ", "piece": "EXHIBIT", "swipe": "SWIPE", "handle": "@modeparano.en", "pc": "EXHIBIT No. ", "indices": "CLUES", "reflexe": "REFLEX", "fin": "END", "deja": "BUSTED", "caviarde": "CODE REDACTED"}}
+L = LABELS["fr"]   # langue active : spec["lang"] = "en" pour le compte anglais (modeparano.en)
 PAPIER, ENCRE, ROUGE, GRIS = DT.PAPIER, DT.ENCRE, DT.ROUGE, DT.GRIS
 TITRE, ETIQ, TEXTE = DT.police("titre"), DT.police("etiquette"), DT.police("texte")
 
@@ -47,7 +51,7 @@ def fond():
     return im, d
 def entete(d, gauche):
     k = f(ETIQ, 28); d.text((M, 90), gauche, font=k, fill=ENCRE)
-    w = d.textlength("CONFIDENTIEL", font=k); d.text((W - M - w, 90), "CONFIDENTIEL", font=k, fill=ROUGE)
+    w = d.textlength(L["conf"], font=k); d.text((W - M - w, 90), L["conf"], font=k, fill=ROUGE)
 def tampon(im, texte, cx, cy, angle=-6):
     k = f(TITRE, 62); tmp = Image.new("RGBA", (700, 220), (0, 0, 0, 0)); td = ImageDraw.Draw(tmp)
     w = td.textlength(texte, font=k); bw = int(w + 90)
@@ -78,18 +82,20 @@ def puces(d, items, y, taille=40):
     return y
 
 def rendre(spec, out):
+    global L
+    L = LABELS[spec.get("lang", "fr")]
     out = pathlib.Path(out); out.mkdir(parents=True, exist_ok=True)
     slides, no = spec["slides"], spec.get("dossier_no", "000"); n = len(slides)
     for i, s in enumerate(slides, 1):
         im, d = fond(); t = s["type"]
-        entete(d, f"DOSSIER N° {no}" if t == "cover" else f"PIÈCE {i - 1} / {n - 1}")
+        entete(d, f"{L['dossier']}{no}" if t == "cover" else f"{L['piece']} {i - 1} / {n - 1}")
         if t == "cover":
             k = f(ETIQ, 36); d.text((M, 330), s.get("kicker", "").upper(), font=k, fill=ROUGE)
             y = titre_bloc(d, s["titre"], 400, 112)
             if s.get("sous"): corps_bloc(d, [s["sous"]], y + 40, 42)
             if s.get("tampon"): tampon(im, s["tampon"], 760, 1110)
         else:
-            if s.get("kicker") and t == "piece" and not s["kicker"].upper().startswith("PIÈCE"): d.text((M, 200), s["kicker"].upper(), font=f(ETIQ, 32), fill=ROUGE)
+            if s.get("kicker") and t == "piece" and not s["kicker"].upper().startswith(L["piece"]): d.text((M, 200), s["kicker"].upper(), font=f(ETIQ, 32), fill=ROUGE)
             y = titre_bloc(d, s["titre"], 260 if t != "cta" else 380, 88 if t != "cta" else 104)
             y += 40
             if s.get("corps"): y = corps_bloc(d, s["corps"], y)
@@ -100,10 +106,10 @@ def rendre(spec, out):
                     k = f(ETIQ, 32); w = d.textlength(s["mention"].upper(), font=k)
                     d.rectangle((M, 1130, M + w + 50, 1196), outline=ENCRE, width=4); d.text((M + 25, 1143), s["mention"].upper(), font=k, fill=ENCRE)
         if i < n:
-            d.text((M, 1240), "SWIPE", font=f(ETIQ, 32), fill=ENCRE)
-            ax = M + d.textlength("SWIPE", font=f(ETIQ, 32)) + 22; ay = 1257     # flèche dessinée (Courier Prime n'a pas le glyphe)
+            d.text((M, 1240), L["swipe"], font=f(ETIQ, 32), fill=ENCRE)
+            ax = M + d.textlength(L["swipe"], font=f(ETIQ, 32)) + 22; ay = 1257     # flèche dessinée (Courier Prime n'a pas le glyphe)
             d.line((ax, ay, ax + 44, ay), fill=ENCRE, width=4); d.line((ax + 30, ay - 12, ax + 44, ay), fill=ENCRE, width=4); d.line((ax + 30, ay + 12, ax + 44, ay), fill=ENCRE, width=4)
-        else: d.text((M, 1240), "@mode.parano", font=f(ETIQ, 32), fill=ENCRE)
+        else: d.text((M, 1240), L["handle"], font=f(ETIQ, 32), fill=ENCRE)
         im.save(out / f"{i:02d}.jpg", quality=92)
     print(f"OK {n} slides -> {out}")
 

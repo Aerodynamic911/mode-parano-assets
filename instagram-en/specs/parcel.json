@@ -1,0 +1,70 @@
+{
+ "lang": "en",
+ "dossier_no": "003",
+ "episode": 1,
+ "kicker": "FAKE DELIVERY TEXT",
+ "titre": [
+  "This text is *fake.*",
+  "Find out why."
+ ],
+ "doc": {
+  "type": "sms",
+  "entete": [
+   [
+    "From",
+    "+1 555 0142"
+   ]
+  ],
+  "lignes": [
+   {
+    "t": "Your parcel is too large for your mailbox.",
+    "indice": 1
+   },
+   {
+    "t": "Reschedule the delivery and pay a small fee of 1.99 to release it:",
+    "indice": 2
+   },
+   {
+    "t": "parcel-redelivery-fee.example/pay",
+    "indice": 3
+   },
+   {
+    "t": "Last reminder: the parcel is returned in 24 hours."
+   }
+  ]
+ },
+ "indices": [
+  {
+   "n": 1,
+   "titre": "An ordinary mobile number",
+   "texte": "Couriers don't send this kind of request from a regular number."
+  },
+  {
+   "n": 2,
+   "titre": "A small fee to pay",
+   "texte": "Asking for a card for a tiny fee is the whole point: they want your card details."
+  },
+  {
+   "n": 3,
+   "titre": "An almost-right web address",
+   "texte": "One letter changed, an extra hyphen. A fake page looks real."
+  }
+ ],
+ "reflexe": {
+  "titre": [
+   "The *reflex*"
+  ],
+  "etapes": [
+   "Don't click and don't call back.",
+   "Open the courier's site yourself and enter your tracking number.",
+   "If nothing is asked there, you owe nothing. Report as junk, delete."
+  ],
+  "tampon": "BUSTED"
+ },
+ "cta": {
+  "titre": [
+   "Comment *PARCEL*"
+  ],
+  "sous": "and I'll send you the fake-delivery-text guide in a DM."
+ }
+}

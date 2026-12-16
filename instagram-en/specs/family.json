@@ -1,0 +1,75 @@
+{
+ "lang": "en",
+ "dossier_no": "005",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "SCAM OF THE NIGHT",
+   "titre": [
+    "“Hi Mum, this is",
+    "my *new number*.”"
+   ],
+   "sous": "A very common text scam. Here is how it works.",
+   "tampon": "BUSTED"
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 1",
+   "titre": [
+    "It starts with a *“lost phone”*"
+   ],
+   "corps": [
+    "A message from a “relative” on a number you don't know: phone broken, lost or stolen."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 2",
+   "titre": [
+    "Then *urgency*"
+   ],
+   "corps": [
+    "A bill to pay right now, a blocked account, and a push to move to WhatsApp."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 3",
+   "titre": [
+    "Then the *request*"
+   ],
+   "corps": [
+    "A transfer, your bank details, or payment voucher codes. Often with: “don't call, my phone is broken.”"
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "THE REFLEX",
+   "titre": [
+    "The *reflex*"
+   ],
+   "items": [
+    "Don't reply to the message.",
+    "Call your relative on the number you already have.",
+    "Pay nothing and share no code until you've spoken to the real person."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "BONUS",
+   "titre": [
+    "A *family password*"
+   ],
+   "corps": [
+    "Agree on a word only your family knows. Voices can be imitated now, an agreed word is much harder to guess."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *FAMILY*"
+   ],
+   "sous": "and I'll send you the guide to share with your relatives."
+  }
+ ]
+}
