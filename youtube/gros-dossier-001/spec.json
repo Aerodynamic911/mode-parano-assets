@@ -15,7 +15,13 @@
     "« Des virements suspects sont en cours. »",
     "« Il faut agir tout de suite. »"
    ],
-   "fin": "Ce n'est pas ta banque."
+   "fin": "Ce n'est pas ta banque.",
+   "cues": [
+    "Bonjour, service anti-fraude",
+    "Des virements suspects",
+    "Il faut agir tout de suite",
+    "ce n'est pas ta banque"
+   ]
   },
   {
    "id": "c1",
@@ -41,6 +47,12 @@
      "La validation",
      "tu autorises SES opérations"
     ]
+   ],
+   "cues": [
+    "Étape 1",
+    "Étape 2",
+    "Étape 3",
+    "Étape 4"
    ]
   },
   {
@@ -63,6 +75,11 @@
      "NUMÉRO AFFICHÉ",
      "Il peut être usurpé : le nom affiché ne prouve rien."
     ]
+   ],
+   "cues": [
+    "Un: l'urgence",
+    "Deux: l'autorité",
+    "Trois: le numéro"
    ]
   },
   {
@@ -95,7 +112,15 @@
      "On passe vos économies sur un compte sécurisé."
     ]
    ],
-   "fin": "Une peur. Une aide. Un code. Un transfert."
+   "fin": "Une peur. Une aide. Un code. Un transfert.",
+   "cues": [
+    "Nous avons détecté",
+    "Tu réponds non",
+    "Je m'en doutais",
+    "Vous allez recevoir",
+    "nous allons les passer",
+    "Remarque la mécanique"
+   ]
   },
   {
    "id": "c4",
@@ -117,6 +142,11 @@
      "CE QUE ÇA CHANGE",
      "Un nom ou une adresse ne prouvent jamais une identité."
     ]
+   ],
+   "cues": [
+    "Ces informations viennent",
+    "Ou d'une fuite",
+    "Ce que ça change"
    ]
   },
   {
@@ -139,6 +169,11 @@
      "FAUX ANTIFRAUDE",
      "Compte « sécurisé », bénéficiaire ajouté, prise en main à distance."
     ]
+   ],
+   "cues": [
+    "Variante 1",
+    "Variante 2",
+    "Variante 3"
    ]
   },
   {
@@ -154,6 +189,13 @@
     "« Virez votre argent vers ce compte sécurisé. »",
     "« Installez ce logiciel pour que je vous aide. »",
     "« Ne dites rien à personne. »"
+   ],
+   "cues": [
+    "Donnez-moi le code",
+    "Validez cette",
+    "Virez votre",
+    "Installez ce",
+    "Ne dites rien"
    ]
   },
   {
@@ -165,6 +207,11 @@
     "Tu ne discutes pas.",
     "Tu ne valides rien pendant l'appel.",
     "Tu rappelles avec le numéro au dos de ta carte."
+   ],
+   "cues": [
+    "Tu ne discutes pas",
+    "Tu ne valides rien",
+    "Ensuite, tu rappelles"
    ]
   },
   {
@@ -179,6 +226,12 @@
     "Rappeler le numéro qui s'affiche.",
     "Valider « juste pour voir ».",
     "Ne rien dire par honte."
+   ],
+   "cues": [
+    "Première erreur",
+    "Deuxième erreur",
+    "Troisième erreur",
+    "Quatrième erreur"
    ]
   },
   {
@@ -195,6 +248,14 @@
     "Signale sur Perceval et internet-signalement.gouv.fr (SMS : 33700).",
     "Dépose plainte (ou pré-plainte en ligne).",
     "Demande par écrit le remboursement, copie de la plainte jointe."
+   ],
+   "cues": [
+    "1. Fais opposition",
+    "2. Change",
+    "3. Repère",
+    "4. Signale",
+    "5. Dépose",
+    "6. Demande"
    ]
   },
   {
@@ -217,6 +278,11 @@
      "J'AI DONNÉ UN CODE",
      "Opposition à ta carte tout de suite, puis les 6 gestes."
     ]
+   ],
+   "cues": [
+    "Première question",
+    "Deuxième question",
+    "Troisième question"
    ]
   },
   {
@@ -228,6 +294,11 @@
     "Appelle-les ce week-end.",
     "Une seule phrase : « Si on t'appelle de ta banque,",
     "tu raccroches et tu rappelles toi-même. »"
+   ],
+   "cues": [
+    "appelle-les",
+    "Si on t'appelle",
+    "tu raccroches et tu rappelles"
    ]
   },
   {
@@ -244,7 +315,13 @@
     "Si c'est trop tard, tu agis dans l'ordre."
    ],
    "cta": "La checklist gratuite est dans ma bio",
-   "guide": "mode-parano.com/guides/faux-conseiller-bancaire"
+   "guide": "mode-parano.com/guides/faux-conseiller-bancaire",
+   "cues": [
+    "Tu raccroches.",
+    "Tu rappelles par",
+    "Et si c'est déjà trop tard",
+    "la checklist gratuite"
+   ]
   }
  ]
 }

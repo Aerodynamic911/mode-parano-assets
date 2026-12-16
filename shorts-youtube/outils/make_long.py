@@ -150,11 +150,11 @@ def nb_elements(ch):
     if ch["scene"] == "outro": n += 1
     return n
 
-def alphas(ch, lt, dur):
+def alphas(ch, lt, dur, cues=None):
     """Alpha (0, 1/3, 2/3, 1) de chaque élément : le k-ième apparaît à la fraction (k+0.6)/(n+1) du chapitre (la voix annonce, puis la carte vient)."""
     n = nb_elements(ch); out = []
     for k in range(n):
-        t0 = dur * (k + 0.6) / (n + 1); a = clamp((lt - t0) / 0.3)
+        t0 = cues[k] if cues and k < len(cues) else dur * (k + 0.6) / (n + 1); a = clamp((lt - t0) / 0.3)
         out.append(round(a * 3) / 3)
     return out
 
@@ -162,7 +162,7 @@ def durees(spec, dossier, timings):
     script = (dossier / "script-voix-off.txt").read_text(encoding="utf-8")
     sections = re.split(r"\n(?=\[)", script); mots = [len(re.findall(r"\w+", s.split("\n", 1)[1])) for s in sections if "\n" in s]
     ids = [c["id"] for c in spec["chapitres"]]
-    if timings: return [float(timings[i]) for i in ids]
+    if timings: return [float(timings[i]) for i in ids]  # timings peut aussi porter "cues" {id: [secondes…]} (voir align_voix.py)
     if len(mots) != len(ids): sys.exit(f"{len(mots)} sections dans le script pour {len(ids)} chapitres du spec")
     return [m / spec.get("mots_par_seconde", 2.33) + 0.8 for m in mots]
 
@@ -184,7 +184,7 @@ def main():
     for n in range(n_frames):
         t = n / fps
         while idx + 1 < len(chapitres) and t >= starts[idx + 1]: idx += 1
-        ch = chapitres[idx]; lt = t - starts[idx]; al = alphas(ch, lt, du[idx])
+        ch = chapitres[idx]; lt = t - starts[idx]; al = alphas(ch, lt, du[idx], (timings or {}).get("cues", {}).get(ch["id"]))
         cle = (idx, tuple(al))
         if cle not in cache:
             im, d = base(ch["label"], spec["dossier_no"]); SCENES[ch["scene"]](im, d, ch, al)
