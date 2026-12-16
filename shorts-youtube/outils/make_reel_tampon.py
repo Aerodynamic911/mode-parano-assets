@@ -23,7 +23,7 @@ PAPIER, ENCRE, ROUGE, GRIS = DT.PAPIER, DT.ENCRE, DT.ROUGE, DT.GRIS
 VERT_ANCIEN, FOND_ANCIEN, TEXTE_ANCIEN = (0, 196, 106), (7, 13, 10), (245, 247, 246)
 TITRE, ETIQ, TEXTE = DT.police("titre"), DT.police("etiquette"), DT.police("texte")
 LABELS = {"fr": {"conf": "CONFIDENTIEL", "dossier": "DOSSIER N° ", "handle": "@mode.parano", "deja": "DÉJOUÉ", "caviarde": "CODE CAVIARDÉ", "exh": "PIÈCE À CONVICTION"},
-          "en": {"conf": "CONFIDENTIAL", "dossier": "CASE FILE No. ", "handle": "@modeparano.en", "deja": "BUSTED", "caviarde": "CODE REDACTED", "exh": "EXHIBIT"}}
+          "en": {"conf": "CONFIDENTIAL", "dossier": "CASE FILE No. ", "handle": "@modeparano.en", "deja": "BUSTED", "caviarde": "CODE REDACTED", "exh": "EXHIBIT A"}}
 L = LABELS["fr"]   # spec["lang"] = "en" pour le compte anglais
 POPPINS = str(pathlib.Path.home() / ".cache/mp-fonts/Poppins_700Bold.ttf")
 
@@ -60,9 +60,10 @@ def lignes(d, ls, font, y, base, accent, pas):
 def tampon(im, texte, cx, cy, angle, echelle=1.0, alpha=1.0, couleur=ROUGE, taille=118):
     k = f(TITRE, taille); tmp = Image.new("RGBA", (1000, 340), (0, 0, 0, 0)); td = ImageDraw.Draw(tmp)
     w = td.textlength(texte, font=k); bw = int(w + 110); x0 = (1000 - bw) // 2
-    td.rectangle((x0, 50, x0 + bw, 280), outline=couleur + (255,), width=14)
-    td.rectangle((x0 + 14, 64, x0 + bw - 14, 266), outline=couleur + (255,), width=3)
-    td.text((x0 + 55, 78), texte, font=k, fill=couleur + (255,))
+    h = 230 if taille >= 118 else int(230 * taille / 118)       # boîte proportionnelle pour les petits tampons
+    td.rectangle((x0, 50, x0 + bw, 50 + h), outline=couleur + (255,), width=14)
+    td.rectangle((x0 + 14, 64, x0 + bw - 14, 36 + h), outline=couleur + (255,), width=3)
+    td.text((x0 + 55, 78 if taille >= 118 else 50 + int((h - taille) / 2) - 8), texte, font=k, fill=couleur + (255,))
     tmp = tmp.rotate(angle, resample=Image.BICUBIC, expand=True)
     if echelle != 1.0: tmp = tmp.resize((int(tmp.width * echelle), int(tmp.height * echelle)), Image.BICUBIC)
     if alpha < 1.0: a = tmp.split()[3].point(lambda v: int(v * alpha)); tmp.putalpha(a)
@@ -80,7 +81,22 @@ def grille(d):
     for x in range(30, W, 60):
         for y in range(30, H, 60): d.point((x, y), fill=(232, 223, 204))
 
+def scene_accroche(sp, t):
+    """Début en nouvelle identité (spec "debut": "dossier") : accroche sur papier, tampon CONFIDENTIEL dessous."""
+    im = Image.new("RGB", (W, H), PAPIER); d = ImageDraw.Draw(im); grille(d)
+    k = f(ETIQ, 34); d.text((90, 175), f"{L['dossier']}{sp['dossier_no']}", font=k, fill=ENCRE)
+    wc = d.textlength(L["conf"], font=k); d.text((W - 90 - wc, 175), L["conf"], font=k, fill=ROUGE)
+    a = clamp(t / 0.3); rise = int(24 * (1 - a))
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+    lignes(ld, sp["ancien"], f(TITRE, 84), 700 + rise, ENCRE + (255,), ROUGE + (255,), 118)
+    lay.putalpha(lay.split()[3].point(lambda v: int(v * a))); im.paste(lay, (0, 0), lay)
+    s = slam(t, 2.0)
+    if s:
+        e, al, sec = s; tampon(im, L["conf"], W // 2 + sec, 1180 + sec, -9, e, al)
+    return im
+
 def scene_ancien(sp, t):
+    if sp.get("debut") == "dossier": return scene_accroche(sp, t)
     im = Image.new("RGB", (W, H), FOND_ANCIEN); d = ImageDraw.Draw(im)
     d.text((90, 175), sp["ancien_sous"].upper(), font=f(POPPINS, 30), fill=(130, 140, 135))
     a = clamp(t / 0.3); rise = int(24 * (1 - a))
@@ -89,7 +105,7 @@ def scene_ancien(sp, t):
     lay.putalpha(lay.split()[3].point(lambda v: int(v * a))); im.paste(lay, (0, 0), lay)
     s = slam(t, 2.0)
     if s:
-        e, al, sec = s; tampon(im, L["conf"], W // 2 + sec, 1130 + sec, -9, e, al)
+        e, al, sec = s; tampon(im, L["conf"], W // 2 + sec, 1230 + sec, -9, e, al)
     return im
 
 def code_bande(d, x, y, w, h):
@@ -99,9 +115,9 @@ def scene_dossier(sp, t, avec_tampon_t=None):
     im = Image.new("RGB", (W, H), PAPIER); d = ImageDraw.Draw(im); grille(d)
     k = f(ETIQ, 34); d.text((90, 175), f"{L['dossier']}{sp['dossier_no']}", font=k, fill=ENCRE)
     wc = d.textlength(L["conf"], font=k); d.text((W - 90 - wc, 175), L["conf"], font=k, fill=ROUGE)
-    d.text((90, 330), L["exh"], font=f(ETIQ, 34), fill=ROUGE)
+    d.text((90, 290), L["exh"], font=f(ETIQ, 34), fill=ROUGE)
     # faux écran d'appel entrant (générique)
-    a = ease_out(t / 0.45); y0 = int(420 + 30 * (1 - a))
+    a = ease_out(t / 0.45); y0 = int(380 + 30 * (1 - a))
     card = Image.new("RGBA", (W, 760), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
     cd.rounded_rectangle((90, 0, W - 90, 700), radius=36, fill=(255, 251, 240, 255), outline=ENCRE + (255,), width=5)
     cd.ellipse((W / 2 - 50, 40, W / 2 + 50, 140), outline=ENCRE + (255,), width=6)
@@ -126,13 +142,13 @@ def scene_dejoue(sp, t):
     d = ImageDraw.Draw(im)
     s = slam(t, 0.1)
     if s:
-        e, al, sec = s; tampon(im, L["deja"], W // 2 + sec, 1060 + sec, -7, e, al, taille=130)
+        e, al, sec = s; tampon(im, L["deja"], W // 2 + sec, 1002 + sec, -5, e, al, taille=76)
     if t > 1.7:
         a = ease_out((t - 1.7) / 0.35)
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
-        ld.rectangle((0, 1160, W, 1390), fill=PAPIER + (255,))
-        lignes(ld, sp["reflexe"], f(TITRE, 60), 1165 + int(20 * (1 - a)), ENCRE + (255,), ROUGE + (255,), 74)
-        lignes(ld, sp["reflexe_sous"], f(TEXTE, 34), 1305, ENCRE + (255,), ROUGE + (255,), 46)
+        ld.rectangle((0, 1132, W, 1385), fill=PAPIER + (255,))
+        lignes(ld, sp["reflexe"], f(TITRE, 56), 1140 + int(20 * (1 - a)), ENCRE + (255,), ROUGE + (255,), 68)
+        lignes(ld, sp["reflexe_sous"], f(TEXTE, 32), 1284, ENCRE + (255,), ROUGE + (255,), 42)
         lay.putalpha(lay.split()[3].point(lambda v: int(v * a))); im.paste(lay, (0, 0), lay)
     return im
 
@@ -181,12 +197,13 @@ def main(sortie, spec_path=None):
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE); cover = False
     for n in range(int(round(total * FPS))):
         t = n / FPS
-        if t < tA: im, vert = scene_ancien(sp, t), True
+        vert0 = sp.get("debut") != "dossier"
+        if t < tA: im, vert = scene_ancien(sp, t), vert0
         elif t < tB:
             lt = t - tA
             im, vert = (scene_ancien(sp, 99) if False else scene_dossier(sp, lt)), False
             if lt < 0.25:                                    # rideau : l'ancien écran se retire vers le haut
-                anc = scene_ancien(sp, 99.0); cut = int(H * (1 - lt / 0.25)); im.paste(anc.crop((0, 0, W, cut)), (0, 0)); vert = lt < 0.12
+                anc = scene_ancien(sp, 99.0); cut = int(H * (1 - lt / 0.25)); im.paste(anc.crop((0, 0, W, cut)), (0, 0)); vert = vert0 and lt < 0.12
         elif t < tC: im, vert = scene_dejoue(sp, t - tB), False
         else: im, vert = scene_appel(sp, t - tC), False
         pied(im, morceau, vert)
