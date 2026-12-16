@@ -12,7 +12,7 @@ Format du spec.json :
     ...
   ]
 }
-- « *mot* » met le mot en vert. « num » = numéro dans une pastille (1, 2, 3...).
+- « *mot* » met le mot en rouge (thème dossier, par défaut ; vert seulement en thème « ancien »). « num » = numéro dans une pastille (1, 2, 3...).
 - Musique (depuis le 27/11/2026) : chaque vidéo porte un passage de musique de Solauw Sound (dossier ../musique/, voir morceaux.json).
   Clé facultative « musique » du spec.json : "Eclipse" (un des 6 titres : Liftoff, Overload, Eclipse, Friction, Apogee, Flow) ou false pour une vidéo sans musique.
   Si la clé manque, le titre est choisi automatiquement (même vidéo = même titre). Fondu d'entrée 0,3 s, fondu de sortie 1,3 s, niveau -18 LUFS.
