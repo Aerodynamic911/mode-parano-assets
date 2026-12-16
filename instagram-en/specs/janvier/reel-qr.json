@@ -1,0 +1,63 @@
+{
+ "lang": "en",
+ "slug": "en-qr",
+ "dossier_no": "009",
+ "musique": "Flow",
+ "beats": [
+  {
+   "duree": 3.2,
+   "kicker": "SCAM IN REAL LIFE",
+   "lignes": [
+    "That QR code",
+    "could be a *sticker*."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "TRAP 1",
+   "lignes": [
+    "A fake QR *stuck over*",
+    "the real one"
+   ],
+   "sous": [
+    "Charging points, parking tickets, menus."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "STEP 1",
+   "lignes": [
+    "Read the *address*",
+    "before you open"
+   ],
+   "sous": [
+    "Is it the site you expect?"
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "STEP 2",
+   "lignes": [
+    "Never *pay* or sign in",
+    "straight from a scan"
+   ],
+   "sous": [
+    "Go to the official site yourself."
+   ]
+  },
+  {
+   "duree": 4.6,
+   "kicker": "NEXT STEP",
+   "lignes": [
+    "Comment *QR*",
+    "for the full guide"
+   ],
+   "sous": [
+    "The free checklist",
+    "is in my bio."
+   ],
+   "sceau": true,
+   "taille": 92
+  }
+ ]
+}

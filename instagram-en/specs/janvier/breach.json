@@ -1,0 +1,73 @@
+{
+ "lang": "en",
+ "dossier_no": "017",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "DATA BREACH",
+   "titre": [
+    "Your email is in a",
+    "*data breach*."
+   ],
+   "sous": "Almost everyone's is. Here is what to do first.",
+   "tampon": "CHECK IT"
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 1",
+   "titre": [
+    "*Check* it"
+   ],
+   "corps": [
+    "Have I Been Pwned (haveibeenpwned.com), created by Troy Hunt, tells you for free if an address appears in a known breach."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 2",
+   "titre": [
+    "Change the *password*"
+   ],
+   "corps": [
+    "Then change it on any other account that used it. Start with your main email."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 3",
+   "titre": [
+    "Turn on *two-factor*"
+   ],
+   "corps": [
+    "Wherever it exists."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 4",
+   "titre": [
+    "Expect *convincing* scams"
+   ],
+   "corps": [
+    "After a breach, scammers may know your name or the brands you use. Give no information over the phone to someone who called you."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "NEXT TIME",
+   "titre": [
+    "One *alias* per service"
+   ],
+   "corps": [
+    "It shows where a leak came from and lets you cut it off."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *LEAK*"
+   ],
+   "sous": "and I'll DM you the guide: how to check, and what to change first."
+  }
+ ]
+}

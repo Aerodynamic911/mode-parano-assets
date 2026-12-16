@@ -1,0 +1,74 @@
+{
+ "lang": "en",
+ "dossier_no": "011",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "HACKED?",
+   "titre": [
+    "Hacked?",
+    "Do this *in order*."
+   ],
+   "sous": "The order of the steps matters more than speed.",
+   "tampon": "IN ORDER"
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 1",
+   "titre": [
+    "Start with your *main email*"
+   ],
+   "corps": [
+    "It's what lets someone reset all your other accounts. Change its password, then turn on two-factor."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 2",
+   "titre": [
+    "*Log out* every device"
+   ],
+   "corps": [
+    "In the account's security settings (“Where you're logged in”)."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 3",
+   "titre": [
+    "Change *reused* passwords"
+   ],
+   "corps": [
+    "Change the password of any other account that used the same one."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 4",
+   "titre": [
+    "Use the *official*",
+    "recovery page"
+   ],
+   "corps": [
+    "Never a link received in a message. Google: g.co/recover. Instagram: instagram.com/hacked."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 5",
+   "titre": [
+    "*Warn* your contacts"
+   ],
+   "corps": [
+    "Through another channel: tell them not to click links from you and not to give any code."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *HACKED*"
+   ],
+   "sous": "and I'll DM you the full guide to save for the day you need it."
+  }
+ ]
+}

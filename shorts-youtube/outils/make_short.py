@@ -44,6 +44,9 @@ def choisir_morceau(spec):
 
 W, H, FPS = 1080, 1920, 30
 THEME = "dossier"; DOSSIER_NO = "000"
+LABELS = {"fr": {"conf": "CONFIDENTIEL", "dossier": "DOSSIER N° ", "handle": "@mode.parano"},
+          "en": {"conf": "CONFIDENTIAL", "dossier": "CASE FILE No. ", "handle": "@modeparano.en"}}
+L = LABELS["fr"]   # spec["lang"] = "en" pour le compte anglais
 
 def regle_theme(theme, dossier_no="000"):
     """Choisit les couleurs et polices (globales) : 'dossier' (nouvelle identité) ou 'ancien'."""
@@ -127,11 +130,11 @@ def dessine_note(d, x, y, h, couleur):
 def base_frame(morceau=None):
     im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im)
     if THEME == "dossier":                           # bandeau « DOSSIER N° … / CONFIDENTIEL » (zone haute, hors zone de sécurité du texte)
-        d.text((90, 175), f"DOSSIER N° {DOSSIER_NO}", font=ImageFont.truetype(BK, 34), fill=WH)
-        fc = ImageFont.truetype(BK, 34); wc = d.textlength("CONFIDENTIEL", font=fc)
-        d.text((W - 90 - wc, 175), "CONFIDENTIEL", font=fc, fill=GR)
-    w = d.textlength("@mode.parano", font=F_BRAND)
-    d.text(((W - w) / 2, 1450), "@mode.parano", font=F_BRAND, fill=GY)
+        d.text((90, 175), f"{L['dossier']}{DOSSIER_NO}", font=ImageFont.truetype(BK, 34), fill=WH)
+        fc = ImageFont.truetype(BK, 34); wc = d.textlength(L["conf"], font=fc)
+        d.text((W - 90 - wc, 175), L["conf"], font=fc, fill=GR)
+    w = d.textlength(L["handle"], font=F_BRAND)
+    d.text(((W - w) / 2, 1450), L["handle"], font=F_BRAND, fill=GY)
     if morceau:                                      # clin d'œil à l'artiste, discret, au-dessus du nom du compte
         t = credit_texte(morceau); w = d.textlength(t, font=F_CREDIT); ic = 30; gap = 12
         x0 = (W - (ic + gap + w)) / 2
@@ -142,6 +145,8 @@ def base_frame(morceau=None):
 def main(dossier, sortie="short.mp4"):
     dossier = pathlib.Path(dossier)
     spec = json.loads((dossier / "spec.json").read_text(encoding="utf-8"))
+    global L
+    L = LABELS[spec.get("lang", "fr")]
     regle_theme(spec.get("theme", "dossier"), spec.get("dossier_no", "000"))
     beats = spec["beats"]
     total = sum(b["duree"] for b in beats)

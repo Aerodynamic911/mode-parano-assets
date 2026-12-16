@@ -1,0 +1,75 @@
+{
+ "lang": "en",
+ "dossier_no": "018",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "3-MINUTE SETTING",
+   "titre": [
+    "Stop giving out",
+    "your *real email*."
+   ],
+   "sous": "An alias hides it. Here is how.",
+   "tampon": "3 MINUTES"
+  },
+  {
+   "type": "piece",
+   "kicker": "WHAT IT IS",
+   "titre": [
+    "A *relay* address"
+   ],
+   "corps": [
+    "An alias forwards messages to your real address and hides it from the site."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "ON YOUR PHONE",
+   "titre": [
+    "Tap *Hide my email*"
+   ],
+   "corps": [
+    "While signing up: tap the email field, then the Proton Pass icon, then Hide my email."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "ON A COMPUTER",
+   "titre": [
+    "Use the *extension*"
+   ],
+   "corps": [
+    "Click the Proton Pass logo in the email field and choose Hide my email."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "THE RULE",
+   "titre": [
+    "One alias *per site*"
+   ],
+   "corps": [
+    "You see which site passed your address on, and you can switch one off."
+   ]
+  },
+  {
+   "type": "limites",
+   "titre": [
+    "The *limits*"
+   ],
+   "items": [
+    "The free plan allows up to 10 aliases. More needs a paid plan.",
+    "Not for your bank, taxes or insurance: keep an address you're sure to keep.",
+    "Writing the first message from an alias needs a paid plan."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *ALIAS*"
+   ],
+   "sous": "and I'll DM you the step-by-step guide.",
+   "mention": "Partnership"
+  }
+ ]
+}

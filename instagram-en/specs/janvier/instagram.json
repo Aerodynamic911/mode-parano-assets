@@ -1,0 +1,74 @@
+{
+ "lang": "en",
+ "dossier_no": "008",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "5 SETTINGS, 5 MINUTES",
+   "titre": [
+    "Your Instagram",
+    "has *5 settings*",
+    "you never checked."
+   ],
+   "sous": "Check them tonight.",
+   "tampon": "TONIGHT"
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 1",
+   "titre": [
+    "Turn on *two-factor*"
+   ],
+   "corps": [
+    "Accounts Center, Password and security. Choose an authenticator app rather than SMS whenever possible."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 2",
+   "titre": [
+    "See where you're *logged in*"
+   ],
+   "corps": [
+    "Accounts Center, Password and security, “Where you're logged in”: log out of devices you don't recognize."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 3",
+   "titre": [
+    "Go *private*"
+   ],
+   "corps": [
+    "If your account isn't meant to grow, a private account limits who sees your posts and your followers."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 4",
+   "titre": [
+    "Limit *messages* from strangers"
+   ],
+   "corps": [
+    "Settings, Messages and story replies: limit messages from strangers and filter requests."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SETTING 5",
+   "titre": [
+    "Hide your *activity status*"
+   ],
+   "corps": [
+    "Turn off “Show activity status” so people can't see when you're online."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *INSTAGRAM*"
+   ],
+   "sous": "and I'll DM you the Instagram settings guide."
+  }
+ ]
+}

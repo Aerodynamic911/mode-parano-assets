@@ -1,0 +1,63 @@
+{
+ "lang": "en",
+ "slug": "en-wifi",
+ "dossier_no": "012",
+ "musique": "Apogee",
+ "beats": [
+  {
+   "duree": 3.2,
+   "kicker": "HOTEL, STATION, CAFE",
+   "lignes": [
+    "Free Wi-Fi?",
+    "Check *this* first."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "HABIT 1",
+   "lignes": [
+    "Ask staff for the *exact*",
+    "network name"
+   ],
+   "sous": [
+    "A fake lookalike network is a classic trap."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "HABIT 2",
+   "lignes": [
+    "Turn off *automatic*",
+    "connection"
+   ],
+   "sous": [
+    "In your Wi-Fi settings."
+   ]
+  },
+  {
+   "duree": 3.6,
+   "kicker": "HABIT 3",
+   "lignes": [
+    "No *banking* on public Wi-Fi",
+    "Use mobile data"
+   ],
+   "sous": [
+    "4G or 5G instead."
+   ]
+  },
+  {
+   "duree": 4.6,
+   "kicker": "NEXT STEP",
+   "lignes": [
+    "Comment *WIFI*",
+    "for the full guide"
+   ],
+   "sous": [
+    "The free checklist",
+    "is in my bio."
+   ],
+   "sceau": true,
+   "taille": 92
+  }
+ ]
+}
