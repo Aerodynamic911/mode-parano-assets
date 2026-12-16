@@ -1,3 +1,5 @@
+// GARDE DA (16/12/2026) : ancienne identité (vert/noir). Pour tout nouveau visuel : python3 da/gen_carrousel_dossier.py (voir da/README.md).
+if (process.env.ANCIENNE_IDENTITE_OK !== '1') { console.error("STOP : ce générateur est à l'ANCIENNE identité (vert/noir). Utilise da/gen_carrousel_dossier.py (identité Dossier confidentiel, da/README.md). Pour refaire un ancien visuel à l'identique : ANCIENNE_IDENTITE_OK=1."); process.exit(1); }
 // Carrousel post 69 « Proton Unlimited » (28/11/2026). Usage : NODE_PATH=$(npm root -g) node instagram-2026-11/gen_proton.js (depuis la racine du dépôt)
 const {chromium}=require('playwright');
 const dir='instagram-2026-11/69-proton-unlimited';
