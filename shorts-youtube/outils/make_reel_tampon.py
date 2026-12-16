@@ -22,6 +22,9 @@ W, H, FPS = 1080, 1920, 30
 PAPIER, ENCRE, ROUGE, GRIS = DT.PAPIER, DT.ENCRE, DT.ROUGE, DT.GRIS
 VERT_ANCIEN, FOND_ANCIEN, TEXTE_ANCIEN = (0, 196, 106), (7, 13, 10), (245, 247, 246)
 TITRE, ETIQ, TEXTE = DT.police("titre"), DT.police("etiquette"), DT.police("texte")
+LABELS = {"fr": {"conf": "CONFIDENTIEL", "dossier": "DOSSIER N° ", "handle": "@mode.parano", "deja": "DÉJOUÉ", "caviarde": "CODE CAVIARDÉ", "exh": "PIÈCE À CONVICTION"},
+          "en": {"conf": "CONFIDENTIAL", "dossier": "CASE FILE No. ", "handle": "@modeparano.en", "deja": "BUSTED", "caviarde": "CODE REDACTED", "exh": "EXHIBIT"}}
+L = LABELS["fr"]   # spec["lang"] = "en" pour le compte anglais
 POPPINS = str(pathlib.Path.home() / ".cache/mp-fonts/Poppins_700Bold.ttf")
 
 DEFAUT = {
@@ -86,7 +89,7 @@ def scene_ancien(sp, t):
     lay.putalpha(lay.split()[3].point(lambda v: int(v * a))); im.paste(lay, (0, 0), lay)
     s = slam(t, 2.0)
     if s:
-        e, al, sec = s; tampon(im, "CONFIDENTIEL", W // 2 + sec, 1130 + sec, -9, e, al)
+        e, al, sec = s; tampon(im, L["conf"], W // 2 + sec, 1130 + sec, -9, e, al)
     return im
 
 def code_bande(d, x, y, w, h):
@@ -94,9 +97,9 @@ def code_bande(d, x, y, w, h):
 
 def scene_dossier(sp, t, avec_tampon_t=None):
     im = Image.new("RGB", (W, H), PAPIER); d = ImageDraw.Draw(im); grille(d)
-    k = f(ETIQ, 34); d.text((90, 175), f"DOSSIER N° {sp['dossier_no']}", font=k, fill=ENCRE)
-    wc = d.textlength("CONFIDENTIEL", font=k); d.text((W - 90 - wc, 175), "CONFIDENTIEL", font=k, fill=ROUGE)
-    d.text((90, 330), "PIÈCE À CONVICTION", font=f(ETIQ, 34), fill=ROUGE)
+    k = f(ETIQ, 34); d.text((90, 175), f"{L['dossier']}{sp['dossier_no']}", font=k, fill=ENCRE)
+    wc = d.textlength(L["conf"], font=k); d.text((W - 90 - wc, 175), L["conf"], font=k, fill=ROUGE)
+    d.text((90, 330), L["exh"], font=f(ETIQ, 34), fill=ROUGE)
     # faux écran d'appel entrant (générique)
     a = ease_out(t / 0.45); y0 = int(420 + 30 * (1 - a))
     card = Image.new("RGBA", (W, 760), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
@@ -115,7 +118,7 @@ def scene_dossier(sp, t, avec_tampon_t=None):
     card.putalpha(card.split()[3].point(lambda v: int(v * clamp(a * 1.4)))); im.paste(card, (0, y0), card)
     k2 = f(ETIQ, 34)
     if t > 2.0:
-        centre(d, [("CODE CAVIARDÉ", False)], k2, y0 + 715, ROUGE, ROUGE)
+        centre(d, [(L["caviarde"], False)], k2, y0 + 715, ROUGE, ROUGE)
     return im
 
 def scene_dejoue(sp, t):
@@ -123,7 +126,7 @@ def scene_dejoue(sp, t):
     d = ImageDraw.Draw(im)
     s = slam(t, 0.1)
     if s:
-        e, al, sec = s; tampon(im, "DÉJOUÉ", W // 2 + sec, 1060 + sec, -7, e, al, taille=130)
+        e, al, sec = s; tampon(im, L["deja"], W // 2 + sec, 1060 + sec, -7, e, al, taille=130)
     if t > 1.7:
         a = ease_out((t - 1.7) / 0.35)
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
@@ -135,8 +138,8 @@ def scene_dejoue(sp, t):
 
 def scene_appel(sp, t):
     im = Image.new("RGB", (W, H), PAPIER); d = ImageDraw.Draw(im); grille(d)
-    k = f(ETIQ, 34); d.text((90, 175), f"DOSSIER N° {sp['dossier_no']}", font=k, fill=ENCRE)
-    wc = d.textlength("CONFIDENTIEL", font=k); d.text((W - 90 - wc, 175), "CONFIDENTIEL", font=k, fill=ROUGE)
+    k = f(ETIQ, 34); d.text((90, 175), f"{L['dossier']}{sp['dossier_no']}", font=k, fill=ENCRE)
+    wc = d.textlength(L["conf"], font=k); d.text((W - 90 - wc, 175), L["conf"], font=k, fill=ROUGE)
     a = ease_out(t / 0.35)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
     y = lignes(ld, sp["cta"], f(TITRE, 96), 640 + int(24 * (1 - a)), ENCRE + (255,), ROUGE + (255,), 120)
@@ -148,13 +151,15 @@ def scene_appel(sp, t):
 def pied(im, morceau, accent_vert):
     d = ImageDraw.Draw(im)
     couleur = (130, 140, 135) if accent_vert else GRIS
-    w = d.textlength("@mode.parano", font=f(TEXTE, 36)); d.text(((W - w) / 2, 1450), "@mode.parano", font=f(TEXTE, 36), fill=couleur)
+    w = d.textlength(L["handle"], font=f(TEXTE, 36)); d.text(((W - w) / 2, 1450), L["handle"], font=f(TEXTE, 36), fill=couleur)
     if morceau:
         tx = f"Solauw Sound · {morceau}"; fc = f(TEXTE, 30); w = d.textlength(tx, font=fc); ic = 30; x0 = (W - (ic + 12 + w)) / 2
         MS.dessine_note(d, x0, 1399, ic, couleur); d.text((x0 + ic + 12, 1398), tx, font=fc, fill=couleur)
 
 def main(sortie, spec_path=None):
     sp = json.loads(pathlib.Path(spec_path).read_text(encoding="utf-8")) if spec_path else DEFAUT
+    global L
+    L = LABELS[sp.get("lang", "fr")]
     sortie = pathlib.Path(sortie); sortie.mkdir(parents=True, exist_ok=True)
     du = sp["durees"]; total = sum(du.values())
     morceau = MS.choisir_morceau(sp); info = MS.morceaux()[morceau] if morceau else None

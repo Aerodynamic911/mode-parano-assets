@@ -1,0 +1,79 @@
+{
+ "lang": "en",
+ "dossier_no": "002",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "SCAM OF THE NIGHT",
+   "titre": [
+    "Your “bank” is",
+    "calling. *Hang up.*"
+   ],
+   "sous": "4 sentences a real advisor will never say to you.",
+   "tampon": "BUSTED"
+  },
+  {
+   "type": "piece",
+   "kicker": "SENTENCE 1",
+   "titre": [
+    "“Read me the *code*",
+    "we just texted you.”"
+   ],
+   "corps": [
+    "A real advisor never asks for your password or your confirmation codes."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SENTENCE 2",
+   "titre": [
+    "“Approve it to",
+    "*cancel* the transfer.”"
+   ],
+   "corps": [
+    "In your app, every approval authorizes THEIR transaction. Nothing gets cancelled."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SENTENCE 3",
+   "titre": [
+    "“Do it *now*, while",
+    "we're on the line.”"
+   ],
+   "corps": [
+    "Urgency is the trap. A real bank can wait while you call back."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "SENTENCE 4",
+   "titre": [
+    "“That number on your",
+    "screen is *ours*.”"
+   ],
+   "corps": [
+    "Phone numbers can be spoofed. What shows on your screen proves nothing."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "THE REFLEX",
+   "titre": [
+    "The *reflex*"
+   ],
+   "items": [
+    "Hang up. Don't argue.",
+    "Approve nothing in your banking app.",
+    "Call your bank back yourself, with the number on the back of your card."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *BANK*"
+   ],
+   "sous": "and I'll send you the full guide in a DM."
+  }
+ ]
+}

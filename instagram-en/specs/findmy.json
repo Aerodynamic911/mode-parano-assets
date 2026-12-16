@@ -1,0 +1,54 @@
+{
+ "lang": "en",
+ "dossier_no": "007",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "3-MINUTE SETTING",
+   "titre": [
+    "Lost iPhone?",
+    "Turn this on *tonight*."
+   ],
+   "sous": "The setting that lets you locate it or erase it from afar.",
+   "tampon": "BUSTED"
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 1",
+   "titre": [
+    "Open *Settings*"
+   ],
+   "corps": [
+    "Tap your name at the top."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 2",
+   "titre": [
+    "Go to *Find My*"
+   ],
+   "corps": [
+    "Then tap Find My iPhone."
+   ]
+  },
+  {
+   "type": "piece",
+   "kicker": "STEP 3",
+   "titre": [
+    "Switch it *on*"
+   ],
+   "corps": [
+    "If your phone is lost or stolen, you can locate it or erase it remotely.",
+    "Menu names can vary with your iOS version."
+   ]
+  },
+  {
+   "type": "cta",
+   "titre": [
+    "Comment *FINDMY*"
+   ],
+   "sous": "when it's on, and I'll send you the iPhone settings guide."
+  }
+ ]
+}

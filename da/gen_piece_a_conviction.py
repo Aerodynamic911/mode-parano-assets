@@ -26,6 +26,10 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "shorts-
 import dossier_theme as DT
 
 W, H, M = 1080, 1350, 90
+
+LABELS = {"fr": {"conf": "CONFIDENTIEL", "dossier": "DOSSIER N° ", "piece": "PIÈCE", "swipe": "SWIPE", "handle": "@mode.parano", "pc": "PIÈCE À CONVICTION N° ", "indices": "INDICES", "reflexe": "RÉFLEXE", "fin": "FIN", "deja": "DÉJOUÉ", "caviarde": "CODE CAVIARDÉ", "indices_titre": "Les *indices*"},
+          "en": {"conf": "CONFIDENTIAL", "dossier": "CASE FILE No. ", "piece": "EXHIBIT", "swipe": "SWIPE", "handle": "@modeparano.en", "pc": "EXHIBIT No. ", "indices": "CLUES", "reflexe": "REFLEX", "fin": "END", "deja": "BUSTED", "caviarde": "CODE REDACTED", "indices_titre": "The *clues*"}}
+L = LABELS["fr"]   # langue active : spec["lang"] = "en" pour le compte anglais (modeparano.en)
 PAPIER, ENCRE, ROUGE, GRIS = DT.PAPIER, DT.ENCRE, DT.ROUGE, DT.GRIS
 TITRE, ETIQ, TEXTE = DT.police("titre"), DT.police("etiquette"), DT.police("texte")
 FEUILLE = (255, 251, 240)
@@ -51,13 +55,13 @@ def fond():
     return im, d
 def entete(d, gauche):
     k = f(ETIQ, 28); d.text((M, 90), gauche, font=k, fill=ENCRE)
-    w = d.textlength("CONFIDENTIEL", font=k); d.text((W - M - w, 90), "CONFIDENTIEL", font=k, fill=ROUGE)
+    w = d.textlength(L["conf"], font=k); d.text((W - M - w, 90), L["conf"], font=k, fill=ROUGE)
 def pied(d, i, n):
     if i < n:
-        k = f(ETIQ, 32); d.text((M, 1240), "SWIPE", font=k, fill=ENCRE)
-        ax = M + d.textlength("SWIPE", font=k) + 22; ay = 1257
+        k = f(ETIQ, 32); d.text((M, 1240), L["swipe"], font=k, fill=ENCRE)
+        ax = M + d.textlength(L["swipe"], font=k) + 22; ay = 1257
         d.line((ax, ay, ax + 44, ay), fill=ENCRE, width=4); d.line((ax + 30, ay - 12, ax + 44, ay), fill=ENCRE, width=4); d.line((ax + 30, ay + 12, ax + 44, ay), fill=ENCRE, width=4)
-    else: d.text((M, 1240), "@mode.parano", font=f(ETIQ, 32), fill=ENCRE)
+    else: d.text((M, 1240), L["handle"], font=f(ETIQ, 32), fill=ENCRE)
 def tampon(im, texte, cx, cy, angle=-6, taille=70):
     taille = int(taille)
     k = f(TITRE, taille); tmp = Image.new("RGBA", (980, 300), (0, 0, 0, 0)); td = ImageDraw.Draw(tmp)
@@ -100,17 +104,19 @@ def facsimile(im, d, doc, y0, avec_indices, taille=38):
     return y0 + h
 
 def rendre(spec, out):
+    global L
+    L = LABELS[spec.get("lang", "fr")]
     out = pathlib.Path(out); out.mkdir(parents=True, exist_ok=True)
     no = spec.get("dossier_no", "000"); ep = spec.get("episode", 1); n = 4
     # 1 couverture : la pièce SANS repères
-    im, d = fond(); entete(d, f"DOSSIER N° {no}")
-    d.text((M, 170), f"PIÈCE À CONVICTION N° {ep}", font=f(ETIQ, 34), fill=ROUGE)
+    im, d = fond(); entete(d, f"{L['dossier']}{no}")
+    d.text((M, 170), f"{L['pc']}{ep}", font=f(ETIQ, 34), fill=ROUGE)
     d.text((M, 222), spec.get("kicker", "").upper(), font=f(ETIQ, 28), fill=GRIS)
     y = titre_bloc(d, spec["titre"], 280, 84)
     facsimile(im, d, spec["doc"], y + 36, False); pied(d, 1, n); im.save(out / "01.jpg", quality=92)
     # 2 la même pièce AVEC repères, puis la liste des indices
-    im, d = fond(); entete(d, f"PIÈCE {ep} / INDICES")
-    y = titre_bloc(d, ["Les *indices*"], 170, 76)
+    im, d = fond(); entete(d, f"{L['piece']} {ep} / {L['indices']}")
+    y = titre_bloc(d, [L["indices_titre"]], 170, 76)
     fin = facsimile(im, d, spec["doc"], y + 20, True, 30)
     fb, fk = f(TEXTE, 31), f(TITRE, 36); y = fin + 34
     for ind in spec["indices"]:
@@ -120,16 +126,16 @@ def rendre(spec, out):
         y += 14
     pied(d, 2, n); im.save(out / "02.jpg", quality=92)
     # 3 le réflexe + tampon
-    r = spec["reflexe"]; im, d = fond(); entete(d, f"PIÈCE {ep} / RÉFLEXE")
+    r = spec["reflexe"]; im, d = fond(); entete(d, f"{L['piece']} {ep} / {L['reflexe']}")
     y = titre_bloc(d, r["titre"], 260, 92) + 30
     fb = f(TEXTE, 42)
     for i, e in enumerate(r["etapes"], 1):
         d.text((M, y), f"{i:02d}", font=f(ETIQ, 42), fill=ROUGE)
         for l in wrap(d, e, fb, W - 2 * M - 100): d.text((M + 100, y), l, font=fb, fill=ENCRE); y += 60
         y += 24
-    tampon(im, r.get("tampon", "DÉJOUÉ"), 700, 960, -7, 120); pied(d, 3, n); im.save(out / "03.jpg", quality=92)
+    tampon(im, r.get("tampon", L["deja"]), 700, 960, -7, 120); pied(d, 3, n); im.save(out / "03.jpg", quality=92)
     # 4 appel final
-    c = spec["cta"]; im, d = fond(); entete(d, f"PIÈCE {ep} / FIN")
+    c = spec["cta"]; im, d = fond(); entete(d, f"{L['piece']} {ep} / {L['fin']}")
     y = titre_bloc(d, c["titre"], 380, 104) + 40
     for l in wrap(d, c["sous"], f(TEXTE, 44), W - 2 * M): d.text((M, y), l, font=f(TEXTE, 44), fill=ENCRE); y += 64
     pied(d, 4, n); im.save(out / "04.jpg", quality=92)
