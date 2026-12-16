@@ -1,11 +1,39 @@
-{"lang":"en","slug":"en-case-file-001-stamp","dossier_no":"001","musique":"Eclipse",
- "ancien":["Your bank calls?","You *read out* the code."],
- "ancien_sous":"modeparano, version 1",
- "appel_nom":"My Bank","appel_sous":"Fraud department",
- "phrase":["“Read me the code we","just texted you.”"],
- "code":"4 8 1 7 2 6",
- "reflexe":["A real advisor","*never* asks for your code."],
- "reflexe_sous":["Hang up. Call back yourself","with the number on your card."],
- "cta":["Comment *FILE*","to get the full","case file"],
- "cta_sous":"The free checklist is in my bio",
- "durees":{"A":3.6,"B":5.0,"C":4.6,"D":4.8}}
+{
+ "lang": "en",
+ "slug": "en-case-file-001-stamp",
+ "dossier_no": "001",
+ "musique": "Eclipse",
+ "ancien": [
+  "Your bank calls?",
+  "You *read out* the code."
+ ],
+ "appel_nom": "My Bank",
+ "appel_sous": "Fraud department",
+ "phrase": [
+  "“Read me the code we",
+  "just texted you.”"
+ ],
+ "code": "4 8 1 7 2 6",
+ "reflexe": [
+  "A real advisor",
+  "*never* asks for your code."
+ ],
+ "reflexe_sous": [
+  "Hang up. Call back yourself",
+  "with the number on your card."
+ ],
+ "cta": [
+  "Comment *FILE*",
+  "to get the full",
+  "case file"
+ ],
+ "cta_sous": "The free checklist is in my bio",
+ "durees": {
+  "A": 3.6,
+  "B": 5.0,
+  "C": 4.6,
+  "D": 4.8
+ },
+ "debut": "dossier",
+ "ancien_sous": ""
+}
