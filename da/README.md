@@ -12,3 +12,8 @@ Choix de Julien le 11/12/2026 (piste B). S'applique à TOUS les nouveaux visuels
 - **Shorts** : `shorts-youtube/outils/make_short.py` (thème « dossier » par défaut ; clé `dossier_no` facultative ; `"theme": "ancien"` seulement pour refaire un Short déjà publié) et `make_miniature.py` (option `--ancien`).
 - Les polices sont téléchargées au besoin (`npm pack @expo-google-fonts/...`, via `shorts-youtube/outils/dossier_theme.py`).
 - Reels : vidéo verticale 1080×1920 construite comme un Short (make_short.py).
+
+## Outils du lancement « Dossier confidentiel » (16/12/2026)
+- **Reel tampon** : `python3 shorts-youtube/outils/make_reel_tampon.py <sortie> [spec.json]` (ancienne identité tamponnée CONFIDENTIEL, puis pièce du dossier tamponnée DÉJOUÉ, appel « Commente DOSSIER », « La checklist gratuite est dans ma bio »).
+- **Série « Pièce à conviction »** : `python3 da/gen_piece_a_conviction.py <spec.json> <sortie>` (4 slides 1080x1350 : pièce, indices, réflexe + tampon, appel). Format du spec en tête du script. Fac-similés 100 % fictifs, génériques, sans vraie marque.
+- **Vidéo longue** : `python3 shorts-youtube/outils/make_long.py youtube/gros-dossier-001 [--voix voix.mp3 --timings timings.json] [--brouillon]` + `make_miniature_long.py` (miniatures 1280x720 et fond d'écran de fin).

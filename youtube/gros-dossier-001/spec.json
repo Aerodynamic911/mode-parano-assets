@@ -1,0 +1,250 @@
+{
+ "slug": "gros-dossier-001-faux-conseiller-bancaire",
+ "dossier_no": "002",
+ "titre_long": "Faux conseiller bancaire : comment ils te piègent",
+ "mots_par_seconde": 2.33,
+ "chapitres": [
+  {
+   "id": "accroche",
+   "label": "L'APPEL",
+   "scene": "appel",
+   "nom": "Ma Banque",
+   "sous": "SERVICE ANTI-FRAUDE",
+   "items": [
+    "« Bonjour, service anti-fraude. »",
+    "« Des virements suspects sont en cours. »",
+    "« Il faut agir tout de suite. »"
+   ],
+   "fin": "Ce n'est pas ta banque."
+  },
+  {
+   "id": "c1",
+   "label": "CHAPITRE 1 · LE SCÉNARIO",
+   "scene": "frise",
+   "titre": [
+    "Le scénario en *4 étapes*"
+   ],
+   "items": [
+    [
+     "Tes infos",
+     "fuient (phishing, fuite)"
+    ],
+    [
+     "L'appel",
+     "il se fait passer pour ta banque"
+    ],
+    [
+     "La fausse alerte",
+     "« il faut annuler »"
+    ],
+    [
+     "La validation",
+     "tu autorises SES opérations"
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "label": "CHAPITRE 2 · POURQUOI ÇA MARCHE",
+   "scene": "cartes",
+   "titre": [
+    "Trois ingrédients"
+   ],
+   "items": [
+    [
+     "URGENCE",
+     "« Chaque minute compte. » Sous pression, on réfléchit moins."
+    ],
+    [
+     "AUTORITÉ",
+     "Vocabulaire pro, ton rassurant, faux « numéro de dossier »."
+    ],
+    [
+     "NUMÉRO AFFICHÉ",
+     "Il peut être usurpé : le nom affiché ne prouve rien."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "label": "CHAPITRE 3 · UN APPEL TYPE",
+   "scene": "bulles",
+   "titre": [
+    "Dialogue *reconstitué*"
+   ],
+   "note": "Reconstitution, pas un vrai enregistrement",
+   "items": [
+    [
+     "lui",
+     "Nous avons détecté un paiement à l'étranger. C'est bien vous ?"
+    ],
+    [
+     "toi",
+     "Non, évidemment."
+    ],
+    [
+     "lui",
+     "On va l'annuler ensemble. Ouvrez votre application."
+    ],
+    [
+     "lui",
+     "Dictez-moi le code reçu par SMS."
+    ],
+    [
+     "lui",
+     "On passe vos économies sur un compte sécurisé."
+    ]
+   ],
+   "fin": "Une peur. Une aide. Un code. Un transfert."
+  },
+  {
+   "id": "c4",
+   "label": "CHAPITRE 4 · TES INFORMATIONS",
+   "scene": "cartes",
+   "titre": [
+    "Comment il connaît *ton nom*"
+   ],
+   "items": [
+    [
+     "HAMEÇONNAGE",
+     "Un faux message ou formulaire où tu as laissé tes coordonnées."
+    ],
+    [
+     "FUITE DE DONNÉES",
+     "Un site où tu as un compte se fait voler sa base."
+    ],
+    [
+     "CE QUE ÇA CHANGE",
+     "Un nom ou une adresse ne prouvent jamais une identité."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "label": "CHAPITRE 5 · LES VARIANTES",
+   "scene": "cartes",
+   "titre": [
+    "Trois *variantes*"
+   ],
+   "items": [
+    [
+     "PHISHING D'ABORD",
+     "Tu as saisi tes identifiants sur un faux site. L'appel suit."
+    ],
+    [
+     "NUMÉRO USURPÉ",
+     "L'appel semble venir de ta banque. Le plus courant."
+    ],
+    [
+     "FAUX ANTIFRAUDE",
+     "Compte « sécurisé », bénéficiaire ajouté, prise en main à distance."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "label": "CHAPITRE 6 · LES PHRASES INTERDITES",
+   "scene": "barrees",
+   "titre": [
+    "Un vrai conseiller ne dit *jamais*"
+   ],
+   "items": [
+    "« Donnez-moi le code reçu par SMS. »",
+    "« Validez dans votre appli pour annuler. »",
+    "« Virez votre argent vers ce compte sécurisé. »",
+    "« Installez ce logiciel pour que je vous aide. »",
+    "« Ne dites rien à personne. »"
+   ]
+  },
+  {
+   "id": "c7",
+   "label": "CHAPITRE 7 · LE RÉFLEXE",
+   "scene": "mot",
+   "mot": "RACCROCHE",
+   "items": [
+    "Tu ne discutes pas.",
+    "Tu ne valides rien pendant l'appel.",
+    "Tu rappelles avec le numéro au dos de ta carte."
+   ]
+  },
+  {
+   "id": "c8",
+   "label": "CHAPITRE 8 · LES ERREURS",
+   "scene": "liste",
+   "titre": [
+    "Les *4 erreurs* à éviter"
+   ],
+   "items": [
+    "Vouloir démasquer l'escroc.",
+    "Rappeler le numéro qui s'affiche.",
+    "Valider « juste pour voir ».",
+    "Ne rien dire par honte."
+   ]
+  },
+  {
+   "id": "c9",
+   "label": "CHAPITRE 9 · SI TU AS VALIDÉ",
+   "scene": "liste",
+   "titre": [
+    "Les *6 gestes*, dans l'ordre"
+   ],
+   "items": [
+    "Opposition à ta carte, puis préviens ta banque.",
+    "Change tes codes bancaires et le mot de passe de ta messagerie.",
+    "Garde les preuves : captures, appels, SMS.",
+    "Signale sur Perceval et internet-signalement.gouv.fr (SMS : 33700).",
+    "Dépose plainte (ou pré-plainte en ligne).",
+    "Demande par écrit le remboursement, copie de la plainte jointe."
+   ]
+  },
+  {
+   "id": "c10",
+   "label": "CHAPITRE 10 · LES QUESTIONS",
+   "scene": "cartes",
+   "titre": [
+    "Trois *questions* fréquentes"
+   ],
+   "items": [
+    [
+     "IL CONNAISSAIT MON NOM",
+     "Donc vrai conseiller ? Non. Le signe qui compte : la demande de codes."
+    ],
+    [
+     "LE NUMÉRO EST CELUI DE MA BANQUE",
+     "Il peut être usurpé. Raccroche et rappelle."
+    ],
+    [
+     "J'AI DONNÉ UN CODE",
+     "Opposition à ta carte tout de suite, puis les 6 gestes."
+    ]
+   ]
+  },
+  {
+   "id": "c11",
+   "label": "CHAPITRE 11 · TES PROCHES",
+   "scene": "mot",
+   "mot": "PARENTS",
+   "items": [
+    "Appelle-les ce week-end.",
+    "Une seule phrase : « Si on t'appelle de ta banque,",
+    "tu raccroches et tu rappelles toi-même. »"
+   ]
+  },
+  {
+   "id": "outro",
+   "label": "LA FIN",
+   "scene": "outro",
+   "titre": [
+    "Un vrai conseiller ne demande",
+    "*jamais* tes codes."
+   ],
+   "items": [
+    "Tu raccroches.",
+    "Tu rappelles par le numéro officiel.",
+    "Si c'est trop tard, tu agis dans l'ordre."
+   ],
+   "cta": "La checklist gratuite est dans ma bio",
+   "guide": "mode-parano.com/guides/faux-conseiller-bancaire"
+  }
+ ]
+}
